@@ -1,6 +1,89 @@
 {
-  "lastUpdated": "2026-11-29",
+  "lastUpdated": "2026-11-30",
   "papers": [
+    {
+      "id": "arxiv-2611-36866v1",
+      "title": "Reducing Hallucinations in Multimodal LLMs with Modality-Aware Sparse Autoencoders",
+      "authors": "Zhongyuan Liang, Thomas Hartvigsen, Irene Y. Chen, Ahmed Alaa",
+      "date": "2026-11-27",
+      "url": "https://arxiv.org/abs/2611.36866v1",
+      "abstract": "Multimodal large language models (MLLMs) often hallucinate visual content absent from input images. Preference optimization is a common post-training approach to mitigate hallucinations, but existing preference signals often rely on LLM judges that can favor linguistic style over visual grounding. We thus introduce Modality-Aware Sparse Autoencoders (MA-SAE), an SAE architecture that separates vision-specific, text-specific, and cross-modal features to provide a visual grounding signal for prefe",
+      "tags": [
+        "SAE",
+        "features",
+        "vision"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2611-36483v1",
+      "title": "iLens: Decoding and Editing Large Language and Vision-Language Model Representations through Isolated Computation",
+      "authors": "Mohammadali Banayeeanzade, Hosein Hasani, Reihaneh Zohrabi, Mahdieh Soleymani Baghshah",
+      "date": "2026-11-26",
+      "url": "https://arxiv.org/abs/2611.36483v1",
+      "abstract": "Readout tools play an important role in mechanistic interpretability by mapping intermediate transformer representations to interpretable concepts. Existing linear readouts may miss concepts recoverable through nonlinear computation, while unrestricted nonlinear decoding can retrieve additional information from other prompt positions. We introduce iLens, a training-free mechanistic interpretability tool for reading and editing concepts in intermediate transformer representations. By applying att",
+      "tags": [
+        "vision"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2611-36367v1",
+      "title": "Agentic Inference of Adsorbate Configurations on Catalyst Surfaces from Vibrational Spectra",
+      "authors": "Dong Hyeon Mok, Seungjun Cha, Jaekyum Kim, Seoin Back, Victor Fung, et al.",
+      "date": "2026-11-26",
+      "url": "https://arxiv.org/abs/2611.36367v1",
+      "abstract": "Identifying adsorbate configurations on catalyst surfaces from vibrational spectra is essential for understanding catalytic reaction mechanisms, yet remains challenging because multiple species and binding environments can produce overlapping spectral features. Here, we introduce Spectroscopy-Informed Reasoning for Electrocatalytic Networks (SIREN), a large language model-based agent framework that iteratively infers adsorbate configurations through structural proposals, vibrational calculations",
+      "tags": [
+        "features",
+        "reasoning"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2611-36612v1",
+      "title": "Local-Global Sparse Autoencoders for Multiscale Interpretability in Vision Models",
+      "authors": "Itay Benou, Tammy Riklin Raviv",
+      "date": "2026-11-26",
+      "url": "https://arxiv.org/abs/2611.36612v1",
+      "abstract": "Visual understanding is inherently hierarchical, as high-level semantic concepts are composed of fine-grained, spatially localized components. Yet existing interpretability methods typically focus on a single feature scale, either local or global, leaving a critical gap in understanding the compositional structure between them. Recovering this structure without supervision is particularly challenging, as the correspondence between local and global concepts is latent, varies across samples, and m",
+      "tags": [
+        "SAE",
+        "features",
+        "vision"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2611-35801v1",
+      "title": "What does the Particle Transformer know about QCD? Sparse autoencoders and concept erasure with null controls",
+      "authors": " Neeraj, Amal Sarkar",
+      "date": "2026-11-26",
+      "url": "https://arxiv.org/abs/2611.35801v1",
+      "abstract": "Transformer jet taggers such as the Particle Transformer (ParT) outperform analytic jet-substructure observables, but which QCD information they encode and use is not known. We put this question to the public kinematic ParT checkpoint (ParT_kin) on JetClass with two machine-learning interpretability tools, sparse autoencoders (SAEs) and linear concept erasure (LEACE), and test every claim against null controls that can fail. As a population, SAE latents of the trained model are far more often ca",
+      "tags": [
+        "SAE"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2611-36461v1",
+      "title": "Beyond the Vocabulary: Interpreting Visual Tokens in Large-Scale Vision-Language Models",
+      "authors": "Yuji Kitano, Yuto Nishida, Haruki Sakajo, Hidetaka Kamigaito, Taro Watanabe",
+      "date": "2026-11-26",
+      "url": "https://arxiv.org/abs/2611.36461v1",
+      "abstract": "Large-scale vision-language models (LVLMs) process visual and textual tokens through the shared Transformer layers that generate language, yet it remains unclear what visual information is represented inside the language model (LM) component and how these representations interact across layers. Prior work often interprets visual tokens through language-centric tools such as the logit lens, which decode visual representations as text tokens, whereas non-linguistic structure, such as token positio",
+      "tags": [
+        "vision"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
     {
       "id": "arxiv-2611-33640v1",
       "title": "Sparse-to-Sparse Feature Learning for Cross-Layer Analysis and Steering",
@@ -12,6 +95,31 @@
         "SAE",
         "features",
         "steering"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2611-35273v1",
+      "title": "Creativity and Hallucinations Share Mechanisms in LLMs",
+      "authors": "Neta Glazer, Hadas Orgad, Lenny Aharon, Ethan Fetaya",
+      "date": "2026-11-25",
+      "url": "https://arxiv.org/abs/2611.35273v1",
+      "abstract": "A potential connection between creativity and hallucinations in large language models has been previously discussed, but their relationship is still not well understood and current evidence is primarily correlational. In this work, we study this question using mechanistic interpretability and targeted internal interventions. We localize components associated with creativity by predicting creativity metrics across established creativity benchmarks. We then intervene on these components and measur",
+      "tags": [],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2611-35253v1",
+      "title": "Understanding Sparse Autoencoder Dictionary Size for Unlearning and Mechanistic Interpretability in LLMs",
+      "authors": "Amartya Hatua, Filip Cano, Badri Narayan Subudhi",
+      "date": "2026-11-25",
+      "url": "https://arxiv.org/abs/2611.35253v1",
+      "abstract": "Machine unlearning aims to remove targeted knowledge from language models while preserving retained capabilities. This paper studies how sparse autoencoder (SAE) design choices of dictionary size and layer placement affect SAE-guided unlearning and mechanistic interpretability. With task of ficticious unlearning for LLMs (TOFU) as our benchmark, we train SAEs across layers and dictionary sizes from 4K to 64K for GPT-2 Small, Medium, Large, and Llama 3.2 1B, then suppress features most specific t",
+      "tags": [
+        "SAE",
+        "features"
       ],
       "source": "arXiv",
       "featured": false
@@ -1035,6 +1143,19 @@
         "SAE",
         "features",
         "vision"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2611-05124v2",
+      "title": "The Right Source Is Not Enough: Understanding History Interference in Speech-LLM Memory",
+      "authors": "HongJin Song, Weiqiao Shan, Runwu Shi, Yifei Wu, Yujin Wang, et al.",
+      "date": "2026-11-03",
+      "url": "https://arxiv.org/abs/2611.05124v2",
+      "abstract": "Speech large language models retain past utterances to support multi-turn conversations. Yet remembering an event does not ensure that its information is used only when relevant. We investigate why irrelevant utterances in the dialogue history change answers even when the queried event remains represented. Using controlled changes to dialogue history, linear probes, and activation patching in MOSS-Audio and MiMo-Audio, we find that source associations remain decodable on most distractor errors. ",
+      "tags": [
+        "probing"
       ],
       "source": "arXiv",
       "featured": false
