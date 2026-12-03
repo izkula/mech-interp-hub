@@ -1,6 +1,234 @@
 {
-  "lastUpdated": "2026-12-02",
+  "lastUpdated": "2026-12-03",
   "papers": [
+    {
+      "id": "arxiv-2612-01593v1",
+      "title": "A Time Series is Worth 24 Features: Reading Time Series Shapes with Sparse Autoencoders",
+      "authors": "Ilya Kuleshov, Artyom Sabitov, Alexey Zaytsev",
+      "date": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.01593v1",
+      "abstract": "Plots let vision-language models answer questions about time series by reading patterns such as trends, cycles, and spikes. The model sees those patterns alongside the colors used to draw them, so a simple change of palette can alter its visual representation even when the underlying signal is identical. In fact, the very features that respond to a change in the signal often respond to recoloring as well. We use palette augmentations to train a sparse autoencoder to separate these two sources of",
+      "tags": [
+        "SAE",
+        "features",
+        "vision"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2612-02560v1",
+      "title": "Polysemanticity Persists Across Layers: Multi-Concept Feature Descriptions for Vision Models",
+      "authors": "Koray Tekin, Oliver Eberle, Laura Kopf",
+      "date": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.02560v1",
+      "abstract": "Automated interpretability methods use natural-language descriptions to characterize the concepts encoded by neural network features. However, methods for vision models typically assign a single description to each neuron, without accounting for neuron polysemanticity, which refers to neurons encoding multiple, potentially unrelated concepts. Existing single-description approaches therefore can provide an incomplete account of polysemantic neurons. We introduce PRISM-V, an unsupervised, architec",
+      "tags": [
+        "features",
+        "vision"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2611-41539v1",
+      "title": "LensLapse: In-Browser Logit Lens for Interactive Exploration of Language Model Training Dynamics",
+      "authors": "Tatsuki Okada, Yusuke Sakai, Taro Watanabe",
+      "date": "2026-11-30",
+      "url": "https://arxiv.org/abs/2611.41539v1",
+      "abstract": "The logit lens is a standard mechanistic interpretability tool for inspecting a Transformer's predictions across layers. However, existing logit lens tools typically focus on individual checkpoints rather than interactive exploration of a model's training history. In this study, we introduce LensLapse, an open-source web application for interactive exploration of a model's training history through token-level interpretability. Users can scrub a slider across public checkpoints from five model fa",
+      "tags": [],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2611-41523v1",
+      "title": "Interpreting Driving World Models with Spatial Block-Sparse Features",
+      "authors": "Yide Tao, Yichen Liu, Weize Cai, Maple Shao, Matthew Willaton, et al.",
+      "date": "2026-11-30",
+      "url": "https://arxiv.org/abs/2611.41523v1",
+      "abstract": "Driving world models (DWMs) unify scene prediction and action generation, but their internal representations remain opaque. Dictionary-based mechanistic interpretability (MI), including Sparse Autoencoders (SAEs), can disentangle language-model activations into interpretable concepts. However, visual driving scenes lack standardised object and relational descriptions that can be linked consistently to dictionary units. We introduce Ego-centric Attributed Road Scene Graph (EARS-Graph), a traceabl",
+      "tags": [
+        "SAE",
+        "features",
+        "vision"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2611-40293v1",
+      "title": "SteeringFrames: Innocuous Changes that Steer Multimodal Language Models",
+      "authors": "Sanzhar Bissenali, Raphi Kang, Georgia Gkioxari",
+      "date": "2026-11-30",
+      "url": "https://arxiv.org/abs/2611.40293v1",
+      "abstract": "Content Warning: this research paper includes hostile or harmful model outputs. Multimodal Large Language Models (MLLMs) extend LLMs to vision and audio, but these continuous input channels also expose them to adversarial attacks. We show that tools from mechanistic interpretability can be used to build targeted, innocuous perturbations that steer MLLM behavior. We introduce *SteeringFrames*, which encodes steering vectors into universal picture frames that change only an image's border and into",
+      "tags": [
+        "safety",
+        "steering",
+        "vision"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2612-00242v1",
+      "title": "Natural Language Dictionaries: Learning Interpretable Decompositions of LLM Behavior",
+      "authors": "Daniel Vennemeyer, Saptarshi Ghosh, Yidan Jin, Tommaso Giovannini, Tianyu Jiang",
+      "date": "2026-11-30",
+      "url": "https://arxiv.org/abs/2612.00242v1",
+      "abstract": "Large language model (LLM) research often treats broad behaviors such as sycophancy as a single unit. Yet responses that share a broad behavior can reflect separate underlying behaviors. One sycophantic response may agree with the user, while another praises them. These are more than differences in wording, since the model itself represents these behaviors separately. But splitting a broad behavior by hand may miss this internal structure, and methods such as PCA and sparse autoencoders (SAEs) p",
+      "tags": [
+        "SAE"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2612-00112v1",
+      "title": "One RING to Unlearn Them All: Concept Erasure from the Consensus of Unlearned Models",
+      "authors": "Lukasz Lenkiewicz, Wojciech Gromski, Kamil Deja, Bart\u0142omiej Twardowski, Maciej Zieba",
+      "date": "2026-11-30",
+      "url": "https://arxiv.org/abs/2612.00112v1",
+      "abstract": "Concept erasure methods prevent generative models from producing undesired concepts, yet none of them leaves unrelated content untouched. We show that sparse autoencoders (SAEs) expose these side effects as interpretable features. Each unlearned model suppresses tens of thousands of SAE features, most of which encode generic content rather than the erased concept, and the sets of any two models overlap by at most 30% (Jaccard index). Among the features that rarely fire on generic prompts, howeve",
+      "tags": [
+        "SAE",
+        "features"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2611-41299v1",
+      "title": "Sparse Autoencoders Reveal Interpretable Egocentric State-Change Features in Frozen V-JEPA Representations",
+      "authors": "Eduardus Tjitrahardja",
+      "date": "2026-11-30",
+      "url": "https://arxiv.org/abs/2611.41299v1",
+      "abstract": "Self-supervised video encoders produce transferable spatiotemporal representations, but their internal features remain difficult to inspect. We train a Top-$K$ sparse autoencoder (SAE) on frozen V-JEPA 2 token representations from 5,000 balanced clips sampled from Ego4D's Object State Change Classification benchmark. We evaluate the resulting sparse codes using linear probes and PNR-grounded qualitative analyses. SAE t32 achieves 0.751 AUROC and 0.682 balanced accuracy on one video-disjoint vali",
+      "tags": [
+        "SAE",
+        "features",
+        "probing"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2612-00450v1",
+      "title": "Espalier: Sparse Causal Interfaces from Joint First-Order Geometry",
+      "authors": "August Willoughby",
+      "date": "2026-11-30",
+      "url": "https://arxiv.org/abs/2612.00450v1",
+      "abstract": "Circuit discovery is conventionally evaluated by whether an ablated subgraph reproduces a behaviour on its own. Yet the machinery used to find circuits, including activation patching and its gradient-based approximations, measures something else: whether a retained set transmits a specified counterfactual change. We formalise transmission as a finite direct-mediation defect. Espalier scores sparse interfaces with the first-order limit of this defect, using the joint geometry of promptwise contri",
+      "tags": [
+        "circuits"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2611-41640v1",
+      "title": "Says Left, Reaches Right: Language and Action Diverge in a Hybrid VLA",
+      "authors": "Aadi Palnitkar, Dmytro Kurdydyk",
+      "date": "2026-11-30",
+      "url": "https://arxiv.org/abs/2611.41640v1",
+      "abstract": "Interpretability methods can now read what a model will say before it says it. The Jacobian lens (J-lens) reads representations that its authors argue constitute a global workspace in LLMs. However, whether this workspace extends to physical action remains unclear. If a robot policy shares a workspace for words and actions, reading and editing its verbal representations should let us predict and steer its behavior. We test this in Galaxea G0.5, a vision-language-action model (VLA) that writes a ",
+      "tags": [
+        "vision"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2611-41054v1",
+      "title": "Tracing LLM Bias across Training: an Empirical Study on Bias Emergence, Training Configurations, and Mechanisms",
+      "authors": "Omar Yahia, Xuran Zhou, Aaryan Gupta, Julian McAuley, Xin Xu",
+      "date": "2026-11-30",
+      "url": "https://arxiv.org/abs/2611.41054v1",
+      "abstract": "Large language models (LLMs) have been widely reported to exhibit social biases. While substantial work has studied how to evaluate or mitigate bias after training, how different biased behaviors arise, evolve, and are mechanistically shaped during LLM training remains underexplored. In this work, we present a systematic empirical study on LLM biases across pre-training, mid-training, and post-training, examining bias emergence, the effects of training configurations, and underlying mechanisms. ",
+      "tags": [],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2611-40375v1",
+      "title": "Clash of Languages: Political Neutrality of LLMs Shifts with the Prompting Language",
+      "authors": "Alfonso Amayuelas, Efstathios Siatras, Nikolas Belle, Dakota Barnes, Antonina Sinelnik, et al.",
+      "date": "2026-11-30",
+      "url": "https://arxiv.org/abs/2611.40375v1",
+      "abstract": "Large language models are used globally in dozens of languages, yet most studies of their political bias vary one factor at a time. In this work, we evaluate 11 models, developed in 5 countries, under 16 languages and 14 socio-political topics, generating $\\sim$74,000 passages and scoring each cell's neutral passages with a linear probe trained on that cell's own pro and con embeddings, so the measure is label-invariant. A variance decomposition shows that the prompting language explains roughly",
+      "tags": [
+        "probing"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2611-40069v1",
+      "title": "Optimizing Local Explanations in Private Tree Ensembles",
+      "authors": "Sonal Allana, Sam Fletcher, Rozita Dara, Pulei Xiong",
+      "date": "2026-11-29",
+      "url": "https://arxiv.org/abs/2611.40069v1",
+      "abstract": "Explainability, privacy and accuracy are three essential principles for achieving trustworthiness in AI systems. However, there exists an inherent conflict in achieving these principles simultaneously. In this research, inspired by the mechanistic interpretability approach for neural networks, we propose an explainability method that leverages intrinsic model components to build local post-hoc explanations for points of interest. We demonstrate the approach on tree-based ensemble models by apply",
+      "tags": [],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2611-39588v1",
+      "title": "Changing the Script Is Not Recovering the Answer: Donor-Content Controls for Multilingual OCR-VQA",
+      "authors": "Surapon Nonesung, Pakin Siwathammarat, Natapong Nitarach, Warit Sirichotedumrong, Pittawat Taveekitworachai, et al.",
+      "date": "2026-11-29",
+      "url": "https://arxiv.org/abs/2611.39588v1",
+      "abstract": "Multilingual vision-language models (VLMs) show large performance gaps in OCR-based visual question answering, raising questions about why they fail on languages such as Thai and Hindi. One possible explanation is language commitment: models may hold useful answer information but fail to express it in the target language. If so, shifting the model's language state might recover some failed answers. Activation patching can alter output-language behavior by replacing hidden states, but the English",
+      "tags": [
+        "vision"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2611-39455v2",
+      "title": "Say What You Know: Probe-Gated Steering for MLLMs",
+      "authors": "Pengfei Wei, Kei Yiu Kong, Sirui Chen, Wei Wang, Li Shen, et al.",
+      "date": "2026-11-29",
+      "url": "https://arxiv.org/abs/2611.39455v2",
+      "abstract": "The hidden states of multimodal large language models (MLLMs) often encode correct judgments absent from their generated answers: across video anomaly detection (VAD) and image-text understanding tasks, linear probes on these states generally outperform zero-shot outputs. Although activation steering can narrow this gap, uniform intervention risks overturning originally correct judgments. We propose Probe-Gated Steering (PGS), which freezes the backbone and intervenes only when the probe disagre",
+      "tags": [
+        "probing",
+        "steering",
+        "vision"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2611-39166v1",
+      "title": "What Can Activation Patching Actually Establish? Reachable-State Geometry and the Limits of Mechanistic Evidence",
+      "authors": "Ankush Kadu, Ananth Kalyanasundaram, Aswanth Krishnan",
+      "date": "2026-11-28",
+      "url": "https://arxiv.org/abs/2611.39166v1",
+      "abstract": "Activation patching is a central tool of mechanistic interpretability, and circuit explanations are often built from single-site measurements. Suppose patching a head moves a logit difference by +0.5. Does the head still contribute +0.5 after an upstream head changes? Explanations that reuse such effects assume it does, yet patching one site at a time generally cannot test this assumption. We give a framework that determines, from the internal states an experiment reaches and before any output i",
+      "tags": [
+        "circuits"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2611-38535v1",
+      "title": "Transformer Connectomics: Structural and Functional Connectivity as a Network-Level Lens on Attention Heads",
+      "authors": "Daming Li, Sophia Simeng Han, Wanyu Lei, Can Meng, Jialu Zhang",
+      "date": "2026-11-28",
+      "url": "https://arxiv.org/abs/2611.38535v1",
+      "abstract": "Mechanistic interpretability has made substantial progress in identifying circuits responsible for specific behaviors in transformer language models, but offers comparatively few tools for characterizing the global organization of a model before a task or circuit is known. In this work, we adapt techniques from network neuroscience and introduce transformer connectomics, a network-level framework that applies the statistical methodology of structural and functional connectomics to attention head",
+      "tags": [
+        "circuits",
+        "attention"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
     {
       "id": "arxiv-2611-36866v1",
       "title": "Reducing Hallucinations in Multimodal LLMs with Modality-Aware Sparse Autoencoders",
@@ -13,6 +241,17 @@
         "features",
         "vision"
       ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2611-38168v1",
+      "title": "Exact Solutions and Topological Phase Transitions to Boolean Logic in Minimal RNNs",
+      "authors": "Damiano Anselmi",
+      "date": "2026-11-27",
+      "url": "https://arxiv.org/abs/2611.38168v1",
+      "abstract": "The mechanistic interpretability of Recurrent Neural Networks (RNNs) executing exact algorithmic tasks remains challenging, as continuous latent spaces typically entangle logic within approximate, non-convex manifolds. We study continuous binary addition with carry using a minimal RNN with hyperbolic tangent activation. Introducing a saturated penalty---the repulsive dead-zone loss---on datasets of 256, 64, and even 16 additions, we show that the optimization landscape abruptly undergoes a topol",
+      "tags": [],
       "source": "arXiv",
       "featured": false
     },
@@ -645,6 +884,20 @@
       "url": "https://arxiv.org/abs/2611.15653v1",
       "abstract": "Foundation models are increasingly used across the sciences, but whether their internal computations correspond to known scientific operations or proceed through different mechanisms remains unclear. Understanding these mechanisms is essential for assessing reliability, identifying failure modes, and learning new science from the models. We present, to our knowledge, the first causal mechanistic interpretability study of an astronomy foundation model, AION-1, focusing on its multimodal advantage",
       "tags": [
+        "vision"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2611-15041v2",
+      "title": "AROMA: Adaptive Representation-Oriented Multimodal Actuation for Vision-Language Model Control",
+      "authors": "Zhaoning Zhang",
+      "date": "2026-11-11",
+      "url": "https://arxiv.org/abs/2611.15041v2",
+      "abstract": "Mechanistic interpretability can localize where a vision-language model (VLM) computes a behavior, but localization does not by itself yield control. We introduce AROMA (Adaptive Representation-Oriented Multimodal Actuation), a framework that turns a causally validated component of a frozen VLM into a controller, and use visual counting to identify and close three gaps between localization and useful control. Sensitivity is not energy: in a cross-attention head of Llama-3.2-11B-Vision-Instruct, ",
+      "tags": [
+        "attention",
         "vision"
       ],
       "source": "arXiv",
@@ -2361,6 +2614,21 @@
         "SAE",
         "features",
         "vision"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2610-12989v2",
+      "title": "Interpreting Narrative Mechanisms in Language Models",
+      "authors": "David Yiyang Liu, Aditya Joshi, Paul Dawson, Andrew Piper",
+      "date": "2026-10-09",
+      "url": "https://arxiv.org/abs/2610.12989v2",
+      "abstract": "Narratology is the field of study concerned with theorising properties of narrative communication. We propose extending its objects of study to include language models (LMs) and present a mechanistic study of how LMs represent narrativity, the degree to which a text exhibits narrative properties. Across GPT-2-Small, Gemma-2-2B, and Llama-3.1-8B, we identify attention heads, MLP neurons, and SAE features whose activations correlate with narrativity. Ablating these components disproportionately in",
+      "tags": [
+        "SAE",
+        "features",
+        "attention"
       ],
       "source": "arXiv",
       "featured": false
