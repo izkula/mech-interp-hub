@@ -5,9 +5,44 @@
     <link>https://izkula.github.io/cc</link>
     <description>Latest research in mechanistic interpretability - understanding how neural networks work internally</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://izkula.github.io/cc/feed.xml" rel="self" type="application/rss+xml"/>
 
+    <item>
+      <title>Sparse Autoencoder Features Causally Influence Active-Site Token Predictions</title>
+      <link>https://arxiv.org/abs/2612.07896v1</link>
+      <description><![CDATA[<p><strong>Authors:</strong> Amartya Hatua, Ashley Nicole Babjac, Adrienne Hoarfrost</p><p>Protein language models (PLMs) encode rich functional information, yet how this information is organized internally and whether specific features causally drive predictions remain unclear. We study enzyme-function representations in ESM-2 using layer-wise probing, sparse autoencoders (SAEs), and causal intervention. Functional information peaks at an intermediate layer rather than the final layer, suggesting that layer selection matters for downstream function prediction. A TopK SAE trained on t</p><p><strong>Tags:</strong> SAE, features, probing, biology</p>]]></description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.07896v1</guid>
+    </item>
+    <item>
+      <title>Say What You See: Interpretable Sparse Autoencoder Gating for Vision-Language Hallucination Reduction</title>
+      <link>https://arxiv.org/abs/2612.07587v1</link>
+      <description><![CDATA[<p><strong>Authors:</strong> Yiting Liu, Zhi-Hong Deng</p><p>Vision-language models hallucinate, emitting tokens whose semantics the image does not support. Existing decoding-time corrections rely on brittle contrastive signals and provide no explicit account of what the image contains. Such corrections require labeled data or an additional forward pass, leading to inefficiency, instability, and poor interpretability. We propose SaySee, a label-free single-pass approach that makes image content interpretable by training a sparse autoencoder on a frozen VL</p><p><strong>Tags:</strong> SAE, vision</p>]]></description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.07587v1</guid>
+    </item>
+    <item>
+      <title>HaarSAE: A Concept Is a Neighbourhood, Not an Atom</title>
+      <link>https://arxiv.org/abs/2612.07792v1</link>
+      <description><![CDATA[<p><strong>Authors:</strong> Andrzej Bedychaj, Adam Wróbel, Łukasz Struski, Marek Śmieja, Marcin Kurdziel, et al.</p><p>Sparse autoencoders (SAEs) report which dictionary atoms are active as a flat list of indices. Visual concepts, however, are often carried by neighbourhoods of correlated atoms, so two images of the same concept can activate disjoint index sets. We show that the dictionary of a flat top-$k$ SAE can be organised during training into a fixed binary tree with semantic locality, at negligible reconstruction cost and without altering the forward pass, decoder, sparsity rule, or inference code. HaarSA</p><p><strong>Tags:</strong> SAE, vision</p>]]></description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.07792v1</guid>
+    </item>
+    <item>
+      <title>Characterizing the Aesthetic Defaults of Generative Image Models</title>
+      <link>https://arxiv.org/abs/2612.07254v1</link>
+      <description><![CDATA[<p><strong>Authors:</strong> Maty Bohacek, Raina Panda, Daniel Fein, Arpita Singhal, Mark Fiore, et al.</p><p>Contemporary text-to-image (T2I) models are widely observed to exhibit a recognizable, model-specific look even when prompted without stylistic instruction (e.g., the so-called ``Midjourney look&#x27;&#x27;). However, this default aesthetic has not been explicitly characterized; existing T2I evaluations measure realism, prompt adherence, or pairwise preference, but do not describe what that look actually consists of. We address this with LouvreSAE, a sparse autoencoder over CLIP image embeddings with a vo</p><p><strong>Tags:</strong> SAE, vision</p>]]></description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.07254v1</guid>
+    </item>
+    <item>
+      <title>Cross-Model Circuit Discovery</title>
+      <link>https://arxiv.org/abs/2612.06811v1</link>
+      <description><![CDATA[<p><strong>Authors:</strong> Harrish Thasarathan, Matthew Kowal, Thomas Fel, Konstantinos G. Derpanis</p><p>Consider two large vision models. They process the same image and both correctly predict the class &quot;rabbit.&quot; How much of the circuit computation along the way was shared? Model diffing offers a natural lens on this question. So far, however, it has largely operated on a single layer and at the level of representations rather than circuits. In this work, we introduce Universal Circuits (UCs), enabling model diffing at the circuit level. Specifically, we extend cross-layer transcoders (CLTs) acros</p><p><strong>Tags:</strong> circuits, vision</p>]]></description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.06811v1</guid>
+    </item>
     <item>
       <title>A Time Series is Worth 24 Features: Reading Time Series Shapes with Sparse Autoencoders</title>
       <link>https://arxiv.org/abs/2612.01593v1</link>
@@ -182,41 +217,6 @@
       <description><![CDATA[<p><strong>Authors:</strong> Masahiro Kaneko, Ayana Niwa, Timothy Baldwin</p><p>Understanding how models internally represent information is a central challenge in interpretation and control. Sparse autoencoders (SAEs) decompose dense hidden representations into sparse features, and cross-layer methods capture structure spanning multiple layers. However, existing objectives do not explicitly train the sparse code at one layer to predict the sparse code at the next layer. We propose sparse-to-sparse feature learning (S2S), where sparse features at each intermediate layer are</p><p><strong>Tags:</strong> SAE, features, steering</p>]]></description>
       <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
       <guid>https://arxiv.org/abs/2611.33640v1</guid>
-    </item>
-    <item>
-      <title>Creativity and Hallucinations Share Mechanisms in LLMs</title>
-      <link>https://arxiv.org/abs/2611.35273v1</link>
-      <description><![CDATA[<p><strong>Authors:</strong> Neta Glazer, Hadas Orgad, Lenny Aharon, Ethan Fetaya</p><p>A potential connection between creativity and hallucinations in large language models has been previously discussed, but their relationship is still not well understood and current evidence is primarily correlational. In this work, we study this question using mechanistic interpretability and targeted internal interventions. We localize components associated with creativity by predicting creativity metrics across established creativity benchmarks. We then intervene on these components and measur</p>]]></description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <guid>https://arxiv.org/abs/2611.35273v1</guid>
-    </item>
-    <item>
-      <title>Understanding Sparse Autoencoder Dictionary Size for Unlearning and Mechanistic Interpretability in LLMs</title>
-      <link>https://arxiv.org/abs/2611.35253v1</link>
-      <description><![CDATA[<p><strong>Authors:</strong> Amartya Hatua, Filip Cano, Badri Narayan Subudhi</p><p>Machine unlearning aims to remove targeted knowledge from language models while preserving retained capabilities. This paper studies how sparse autoencoder (SAE) design choices of dictionary size and layer placement affect SAE-guided unlearning and mechanistic interpretability. With task of ficticious unlearning for LLMs (TOFU) as our benchmark, we train SAEs across layers and dictionary sizes from 4K to 64K for GPT-2 Small, Medium, Large, and Llama 3.2 1B, then suppress features most specific t</p><p><strong>Tags:</strong> SAE, features</p>]]></description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <guid>https://arxiv.org/abs/2611.35253v1</guid>
-    </item>
-    <item>
-      <title>Social Bias Neurons in Multilingual Language Models: A Mechanistic Interpretability Analysis</title>
-      <link>https://arxiv.org/abs/2611.32685v1</link>
-      <description><![CDATA[<p><strong>Authors:</strong> Lance Calvin Lim Gamboa, Yue Feng, Mark Lee</p><p>Multilingual models exhibit social bias when processing inputs pertaining to societal stereotypes. We adapt emerging mechanistic interpretability methods to pinpoint and characterize model components that encode this bias. We conduct our analysis across three instruction-tuned models, four languages, and seven bias dimensions. Specifically, we leverage multilingual bias benchmarks in implementing two methods for identifying social bias neurons: activation probability entropy and integrated gap g</p>]]></description>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-      <guid>https://arxiv.org/abs/2611.32685v1</guid>
-    </item>
-    <item>
-      <title>Constructive Causal Abstraction and a Case Study in Mechanistic Interpretability</title>
-      <link>https://arxiv.org/abs/2611.31795v1</link>
-      <description><![CDATA[<p><strong>Authors:</strong> Yuchen Zhu, Sergio Hernan Garrido Mejia, Dominik Janzing</p><p>Existing frameworks in causal abstraction first propose a high-level causal model, and then verify whether its interventional effects agree with those of a given micro-level model - the two models are declared causally consistent when the discrepancy is zero. However, proposing a consistent macro causal model is difficult, because macro causal relations are almost never well-defined, since distinct micro-level interventions associated with the same apparent macro intervention can produce differe</p>]]></description>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-      <guid>https://arxiv.org/abs/2611.31795v1</guid>
-    </item>
-    <item>
-      <title>Tokenization and Architecture Jointly Allocate Component Roles in Time Series Transformers</title>
-      <link>https://arxiv.org/abs/2611.31730v1</link>
-      <description><![CDATA[<p><strong>Authors:</strong> Mingyu Kim, Doguk Kim</p><p>Time series transformers have achieved strong forecasting performance, yet it remains unclear which of their components, attention or the feed-forward network (FFN), constructs temporal features, and how tokenization such as patching changes this. We propose a temporal probing framework that uses 15 token-level diagnostic tasks to measure feature construction as the gain in linear decodability of temporal properties from one sub-layer to the next (a matched MLP probe already saturates at the emb</p><p><strong>Tags:</strong> features, probing</p>]]></description>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-      <guid>https://arxiv.org/abs/2611.31730v1</guid>
     </item>
   </channel>
 </rss>
