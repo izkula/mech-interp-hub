@@ -1,6 +1,78 @@
 {
-  "lastUpdated": "2026-12-06",
+  "lastUpdated": "2026-12-07",
   "papers": [
+    {
+      "id": "arxiv-2612-07896v1",
+      "title": "Sparse Autoencoder Features Causally Influence Active-Site Token Predictions",
+      "authors": "Amartya Hatua, Ashley Nicole Babjac, Adrienne Hoarfrost",
+      "date": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.07896v1",
+      "abstract": "Protein language models (PLMs) encode rich functional information, yet how this information is organized internally and whether specific features causally drive predictions remain unclear. We study enzyme-function representations in ESM-2 using layer-wise probing, sparse autoencoders (SAEs), and causal intervention. Functional information peaks at an intermediate layer rather than the final layer, suggesting that layer selection matters for downstream function prediction. A TopK SAE trained on t",
+      "tags": [
+        "SAE",
+        "features",
+        "probing",
+        "biology"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2612-07587v1",
+      "title": "Say What You See: Interpretable Sparse Autoencoder Gating for Vision-Language Hallucination Reduction",
+      "authors": "Yiting Liu, Zhi-Hong Deng",
+      "date": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.07587v1",
+      "abstract": "Vision-language models hallucinate, emitting tokens whose semantics the image does not support. Existing decoding-time corrections rely on brittle contrastive signals and provide no explicit account of what the image contains. Such corrections require labeled data or an additional forward pass, leading to inefficiency, instability, and poor interpretability. We propose SaySee, a label-free single-pass approach that makes image content interpretable by training a sparse autoencoder on a frozen VL",
+      "tags": [
+        "SAE",
+        "vision"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2612-07792v1",
+      "title": "HaarSAE: A Concept Is a Neighbourhood, Not an Atom",
+      "authors": "Andrzej Bedychaj, Adam Wr\u00f3bel, \u0141ukasz Struski, Marek \u015amieja, Marcin Kurdziel, et al.",
+      "date": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.07792v1",
+      "abstract": "Sparse autoencoders (SAEs) report which dictionary atoms are active as a flat list of indices. Visual concepts, however, are often carried by neighbourhoods of correlated atoms, so two images of the same concept can activate disjoint index sets. We show that the dictionary of a flat top-$k$ SAE can be organised during training into a fixed binary tree with semantic locality, at negligible reconstruction cost and without altering the forward pass, decoder, sparsity rule, or inference code. HaarSA",
+      "tags": [
+        "SAE",
+        "vision"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2612-07254v1",
+      "title": "Characterizing the Aesthetic Defaults of Generative Image Models",
+      "authors": "Maty Bohacek, Raina Panda, Daniel Fein, Arpita Singhal, Mark Fiore, et al.",
+      "date": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.07254v1",
+      "abstract": "Contemporary text-to-image (T2I) models are widely observed to exhibit a recognizable, model-specific look even when prompted without stylistic instruction (e.g., the so-called ``Midjourney look''). However, this default aesthetic has not been explicitly characterized; existing T2I evaluations measure realism, prompt adherence, or pairwise preference, but do not describe what that look actually consists of. We address this with LouvreSAE, a sparse autoencoder over CLIP image embeddings with a vo",
+      "tags": [
+        "SAE",
+        "vision"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2612-06811v1",
+      "title": "Cross-Model Circuit Discovery",
+      "authors": "Harrish Thasarathan, Matthew Kowal, Thomas Fel, Konstantinos G. Derpanis",
+      "date": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.06811v1",
+      "abstract": "Consider two large vision models. They process the same image and both correctly predict the class \"rabbit.\" How much of the circuit computation along the way was shared? Model diffing offers a natural lens on this question. So far, however, it has largely operated on a single layer and at the level of representations rather than circuits. In this work, we introduce Universal Circuits (UCs), enabling model diffing at the circuit level. Specifically, we extend cross-layer transcoders (CLTs) acros",
+      "tags": [
+        "circuits",
+        "vision"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
     {
       "id": "arxiv-2612-01593v1",
       "title": "A Time Series is Worth 24 Features: Reading Time Series Shapes with Sparse Autoencoders",
@@ -649,6 +721,20 @@
       "date": "2026-11-18",
       "url": "https://arxiv.org/abs/2611.25119v1",
       "abstract": "Learned weather models are experimentally accessible computational systems whose internal representations can be inspected and manipulated. Using sparse autoencoder features from GraphCast, DeepMind's autoregressive weather forecasting model, we test whether causal relevance requires physical semantics, a question that matters for auditing whether AI forecasters used in high-assurance settings rely on reliable mechanisms. We also look at whether physically associated latent directions can be ste",
+      "tags": [
+        "SAE",
+        "features"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2612-06349v1",
+      "title": "Why Do Audio Deepfake Detectors Fail Out-of-Distribution? A Mechanistic Analysis Across Languages and Generators",
+      "authors": "Waleed Umar, Ayesha Sahar, Tahir Mustafa Madni, Tehseen Zia, Uzair Iqbal",
+      "date": "2026-11-18",
+      "url": "https://arxiv.org/abs/2612.06349v1",
+      "abstract": "Audio deepfake detectors perform well on in-distribution speech but often degrade under unseen languages and synthesis conditions. Whether these failures arise from insufficient representation of spoof evidence or an inability to use existing evidence remains unclear. We investigate this question using Top-K sparse autoencoders (SAEs) applied to intermediate representations of self-supervised speech encoders.   In a WavLM-based detector, we identify four SAE features associated with phase irregu",
       "tags": [
         "SAE",
         "features"
