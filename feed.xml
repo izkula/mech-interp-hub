@@ -5,9 +5,51 @@
     <link>https://izkula.github.io/cc</link>
     <description>Latest research in mechanistic interpretability - understanding how neural networks work internally</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://izkula.github.io/cc/feed.xml" rel="self" type="application/rss+xml"/>
 
+    <item>
+      <title>Compressed Yet More Agreeable? Evaluating and Understanding Impact of Quantization on Sycophancy in Large Language Models</title>
+      <link>https://arxiv.org/abs/2612.10185v1</link>
+      <description><![CDATA[<p><strong>Authors:</strong> Xiangpeng Deng, Jie Fu, Wendy Hui Wang</p><p>Quantization has been widely adopted to enable the efficient deployment of large language models (LLMs), yet its impact on alignment-related behaviors remains poorly understood. In this paper, we present SCALE, the first systematic framework for evaluating and understanding how quantization affects LLM sycophancy. Specifically, we investigate two forms of sycophancy: opinion-driven sycophancy and authority-driven sycophancy. Through extensive experiments on three representative LLMs and four sta</p><p><strong>Tags:</strong> safety</p>]]></description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.10185v1</guid>
+    </item>
+    <item>
+      <title>Knowledge Circuits for Knowledge Manipulation in Large Language Models</title>
+      <link>https://arxiv.org/abs/2612.09775v1</link>
+      <description><![CDATA[<p><strong>Authors:</strong> Yunzhi Yao, Ningyu Zhang, Buqiang Xu, Hao Deng, Xu Wang, et al.</p><p>Knowledge editing aims to update the factual knowledge of large language models (LLMs) without full retraining, while preserving unrelated knowledge and general capabilities. Recent methods inspired by the &#x27;FFN-as-memory&#x27; view have achieved promising results on single-hop factual editing. However, their edited knowledge often fails to generalize to downstream reasoning scenarios, particularly multi-hop questions that require the updated fact to be composed with other pieces of knowledge. In this</p><p><strong>Tags:</strong> circuits, editing, reasoning</p>]]></description>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.09775v1</guid>
+    </item>
+    <item>
+      <title>Words as Coordinates: Replacing Sparse Autoencoders with Counterfactual Lexical Bases</title>
+      <link>https://arxiv.org/abs/2612.09835v1</link>
+      <description><![CDATA[<p><strong>Authors:</strong> Kaixiang Shu</p><p>Across GPT-2 Small, Gemma-2-2B, and Llama-3.1-8B, replacing individual words in natural text induces layerwise hidden-state directions that generalize to unseen contexts (even sentences where those words never appear) and causally steer predictions. Building on this finding, we introduce the Counterfactual Lexical Basis (CLB), a zero-training, natively named coordinate system replacing train-then-label Sparse Autoencoders (SAEs). Using a frozen Transformer strictly in forward mode, a CLB separat</p><p><strong>Tags:</strong> SAE</p>]]></description>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.09835v1</guid>
+    </item>
+    <item>
+      <title>PI-SAE: Aligning Sparse Autoencoders with Shape-Part Concepts for 3D Multimodal Foundation Models</title>
+      <link>https://arxiv.org/abs/2612.08557v1</link>
+      <description><![CDATA[<p><strong>Authors:</strong> Jie Ma, Yi Zhu</p><p>Pretrained 3D multimodal foundation models learn rich point-cloud representations, yet their internal representations remain largely opaque. Sparse autoencoders (SAEs) offer a promising approach to concept-level interpretation by decomposing dense representations into sparse latent directions. Although SAEs have been studied in language and 2D vision foundation models, their application to 3D multimodal foundation models remains largely unexplored. For 3D multimodal models, shape-part concepts s</p><p><strong>Tags:</strong> SAE, vision</p>]]></description>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.08557v1</guid>
+    </item>
+    <item>
+      <title>Beyond Activation Snapshots: Interpreting Sparse Autoencoder Features through Natural Visual Trajectories</title>
+      <link>https://arxiv.org/abs/2612.09091v1</link>
+      <description><![CDATA[<p><strong>Authors:</strong> Jiayuan Zhang, Quanshi Zhang</p><p>Sparse autoencoders (SAEs) help interpret visual representations, but highly activating images often contain multiple correlated attributes, obscuring the meaning of individual features. We propose natural visual trajectories that reveal how image content changes with SAE responses within a shared context. Our key insight is that feature-related changes tend to recur across generations, while unrelated changes vary. We exploit this consistency by searching a pretrained diffusion model for images</p><p><strong>Tags:</strong> SAE, features, vision</p>]]></description>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.09091v1</guid>
+    </item>
+    <item>
+      <title>Personas Encode Attitudes, Demographics Encode Attributes: Probing Language Model Representations of Survey Respondents</title>
+      <link>https://arxiv.org/abs/2612.09065v1</link>
+      <description><![CDATA[<p><strong>Authors:</strong> Mao Li</p><p>Researchers ask a large language model to answer a survey as a particular person, giving it either the person&#x27;s demographic attributes or a narrative persona built from the person&#x27;s social media posts. Prior work finds models answer more accurately with the persona than with demographic attributes. To understand why, we ask what each makes the model represent. For 895 Ipsos survey respondents with self-reported answers and Twitter accounts, we give Gemma-3-27B their demographic attributes, a per</p><p><strong>Tags:</strong> probing, survey</p>]]></description>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.09065v1</guid>
+    </item>
     <item>
       <title>Sparse Autoencoder Features Causally Influence Active-Site Token Predictions</title>
       <link>https://arxiv.org/abs/2612.07896v1</link>
@@ -42,6 +84,13 @@
       <description><![CDATA[<p><strong>Authors:</strong> Harrish Thasarathan, Matthew Kowal, Thomas Fel, Konstantinos G. Derpanis</p><p>Consider two large vision models. They process the same image and both correctly predict the class &quot;rabbit.&quot; How much of the circuit computation along the way was shared? Model diffing offers a natural lens on this question. So far, however, it has largely operated on a single layer and at the level of representations rather than circuits. In this work, we introduce Universal Circuits (UCs), enabling model diffing at the circuit level. Specifically, we extend cross-layer transcoders (CLTs) acros</p><p><strong>Tags:</strong> circuits, vision</p>]]></description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <guid>https://arxiv.org/abs/2612.06811v1</guid>
+    </item>
+    <item>
+      <title>Separate supervision of semantic features in vision-language learning for lung nodules on computed tomography</title>
+      <link>https://arxiv.org/abs/2612.08171v1</link>
+      <description><![CDATA[<p><strong>Authors:</strong> Kento Sugimoto, Bowen Wang, Junya Sato, Naoki Mihara, Masatoshi Hori, et al.</p><p>Radiologists describe pulmonary nodules by findings such as spiculation and texture. Vision-language models typically align images with entire reports, so all findings share a single text representation. This study compared finding-level supervision with report-level alignment for nodules on computed tomography (CT), using the same expert ratings and architecture. Models were trained on radiologist ratings of seven findings and malignancy for 1,880 nodules in LIDC-IDRI. The proposed model matche</p><p><strong>Tags:</strong> features, safety, vision</p>]]></description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.08171v1</guid>
     </item>
     <item>
       <title>A Time Series is Worth 24 Features: Reading Time Series Shapes with Sparse Autoencoders</title>
@@ -163,60 +212,11 @@
       <guid>https://arxiv.org/abs/2611.38535v1</guid>
     </item>
     <item>
-      <title>Reducing Hallucinations in Multimodal LLMs with Modality-Aware Sparse Autoencoders</title>
-      <link>https://arxiv.org/abs/2611.36866v1</link>
-      <description><![CDATA[<p><strong>Authors:</strong> Zhongyuan Liang, Thomas Hartvigsen, Irene Y. Chen, Ahmed Alaa</p><p>Multimodal large language models (MLLMs) often hallucinate visual content absent from input images. Preference optimization is a common post-training approach to mitigate hallucinations, but existing preference signals often rely on LLM judges that can favor linguistic style over visual grounding. We thus introduce Modality-Aware Sparse Autoencoders (MA-SAE), an SAE architecture that separates vision-specific, text-specific, and cross-modal features to provide a visual grounding signal for prefe</p><p><strong>Tags:</strong> SAE, features, vision</p>]]></description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <guid>https://arxiv.org/abs/2611.36866v1</guid>
-    </item>
-    <item>
-      <title>Exact Solutions and Topological Phase Transitions to Boolean Logic in Minimal RNNs</title>
-      <link>https://arxiv.org/abs/2611.38168v1</link>
-      <description><![CDATA[<p><strong>Authors:</strong> Damiano Anselmi</p><p>The mechanistic interpretability of Recurrent Neural Networks (RNNs) executing exact algorithmic tasks remains challenging, as continuous latent spaces typically entangle logic within approximate, non-convex manifolds. We study continuous binary addition with carry using a minimal RNN with hyperbolic tangent activation. Introducing a saturated penalty---the repulsive dead-zone loss---on datasets of 256, 64, and even 16 additions, we show that the optimization landscape abruptly undergoes a topol</p>]]></description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <guid>https://arxiv.org/abs/2611.38168v1</guid>
-    </item>
-    <item>
-      <title>iLens: Decoding and Editing Large Language and Vision-Language Model Representations through Isolated Computation</title>
-      <link>https://arxiv.org/abs/2611.36483v1</link>
-      <description><![CDATA[<p><strong>Authors:</strong> Mohammadali Banayeeanzade, Hosein Hasani, Reihaneh Zohrabi, Mahdieh Soleymani Baghshah</p><p>Readout tools play an important role in mechanistic interpretability by mapping intermediate transformer representations to interpretable concepts. Existing linear readouts may miss concepts recoverable through nonlinear computation, while unrestricted nonlinear decoding can retrieve additional information from other prompt positions. We introduce iLens, a training-free mechanistic interpretability tool for reading and editing concepts in intermediate transformer representations. By applying att</p><p><strong>Tags:</strong> vision</p>]]></description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <guid>https://arxiv.org/abs/2611.36483v1</guid>
-    </item>
-    <item>
-      <title>Agentic Inference of Adsorbate Configurations on Catalyst Surfaces from Vibrational Spectra</title>
-      <link>https://arxiv.org/abs/2611.36367v1</link>
-      <description><![CDATA[<p><strong>Authors:</strong> Dong Hyeon Mok, Seungjun Cha, Jaekyum Kim, Seoin Back, Victor Fung, et al.</p><p>Identifying adsorbate configurations on catalyst surfaces from vibrational spectra is essential for understanding catalytic reaction mechanisms, yet remains challenging because multiple species and binding environments can produce overlapping spectral features. Here, we introduce Spectroscopy-Informed Reasoning for Electrocatalytic Networks (SIREN), a large language model-based agent framework that iteratively infers adsorbate configurations through structural proposals, vibrational calculations</p><p><strong>Tags:</strong> features, reasoning</p>]]></description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <guid>https://arxiv.org/abs/2611.36367v1</guid>
-    </item>
-    <item>
-      <title>Local-Global Sparse Autoencoders for Multiscale Interpretability in Vision Models</title>
-      <link>https://arxiv.org/abs/2611.36612v1</link>
-      <description><![CDATA[<p><strong>Authors:</strong> Itay Benou, Tammy Riklin Raviv</p><p>Visual understanding is inherently hierarchical, as high-level semantic concepts are composed of fine-grained, spatially localized components. Yet existing interpretability methods typically focus on a single feature scale, either local or global, leaving a critical gap in understanding the compositional structure between them. Recovering this structure without supervision is particularly challenging, as the correspondence between local and global concepts is latent, varies across samples, and m</p><p><strong>Tags:</strong> SAE, features, vision</p>]]></description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <guid>https://arxiv.org/abs/2611.36612v1</guid>
-    </item>
-    <item>
-      <title>What does the Particle Transformer know about QCD? Sparse autoencoders and concept erasure with null controls</title>
-      <link>https://arxiv.org/abs/2611.35801v1</link>
-      <description><![CDATA[<p><strong>Authors:</strong>  Neeraj, Amal Sarkar</p><p>Transformer jet taggers such as the Particle Transformer (ParT) outperform analytic jet-substructure observables, but which QCD information they encode and use is not known. We put this question to the public kinematic ParT checkpoint (ParT_kin) on JetClass with two machine-learning interpretability tools, sparse autoencoders (SAEs) and linear concept erasure (LEACE), and test every claim against null controls that can fail. As a population, SAE latents of the trained model are far more often ca</p><p><strong>Tags:</strong> SAE</p>]]></description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <guid>https://arxiv.org/abs/2611.35801v1</guid>
-    </item>
-    <item>
-      <title>Beyond the Vocabulary: Interpreting Visual Tokens in Large-Scale Vision-Language Models</title>
-      <link>https://arxiv.org/abs/2611.36461v1</link>
-      <description><![CDATA[<p><strong>Authors:</strong> Yuji Kitano, Yuto Nishida, Haruki Sakajo, Hidetaka Kamigaito, Taro Watanabe</p><p>Large-scale vision-language models (LVLMs) process visual and textual tokens through the shared Transformer layers that generate language, yet it remains unclear what visual information is represented inside the language model (LM) component and how these representations interact across layers. Prior work often interprets visual tokens through language-centric tools such as the logit lens, which decode visual representations as text tokens, whereas non-linguistic structure, such as token positio</p><p><strong>Tags:</strong> vision</p>]]></description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <guid>https://arxiv.org/abs/2611.36461v1</guid>
-    </item>
-    <item>
-      <title>Sparse-to-Sparse Feature Learning for Cross-Layer Analysis and Steering</title>
-      <link>https://arxiv.org/abs/2611.33640v1</link>
-      <description><![CDATA[<p><strong>Authors:</strong> Masahiro Kaneko, Ayana Niwa, Timothy Baldwin</p><p>Understanding how models internally represent information is a central challenge in interpretation and control. Sparse autoencoders (SAEs) decompose dense hidden representations into sparse features, and cross-layer methods capture structure spanning multiple layers. However, existing objectives do not explicitly train the sparse code at one layer to predict the sparse code at the next layer. We propose sparse-to-sparse feature learning (S2S), where sparse features at each intermediate layer are</p><p><strong>Tags:</strong> SAE, features, steering</p>]]></description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <guid>https://arxiv.org/abs/2611.33640v1</guid>
+      <title>Interpreting and Steering Visual Tokens through the Verbal Workspace of Vision-Language Models</title>
+      <link>https://arxiv.org/abs/2612.08118v1</link>
+      <description><![CDATA[<p><strong>Authors:</strong> Noah Stäuble, Tommaso Felice Banfi, Stefano Marin</p><p>Interpretability tools read and steer language models in their own vocabulary, but the visual tokens of vision-language models (VLMs) have remained opaque to them. We show that a Jacobian lens (J-lens) fitted on text alone decodes the visual tokens of four VLMs. From the early-middle layers on, a patch reads out much like a word, more often than with the logit lens or multimodal neurons. Its J-space, the model&#x27;s verbal workspace, holds local concepts, present in the patch, or global concepts tha</p><p><strong>Tags:</strong> steering, vision</p>]]></description>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.08118v1</guid>
     </item>
   </channel>
 </rss>
