@@ -1,6 +1,90 @@
 {
-  "lastUpdated": "2026-12-07",
+  "lastUpdated": "2026-12-08",
   "papers": [
+    {
+      "id": "arxiv-2612-10185v1",
+      "title": "Compressed Yet More Agreeable? Evaluating and Understanding Impact of Quantization on Sycophancy in Large Language Models",
+      "authors": "Xiangpeng Deng, Jie Fu, Wendy Hui Wang",
+      "date": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.10185v1",
+      "abstract": "Quantization has been widely adopted to enable the efficient deployment of large language models (LLMs), yet its impact on alignment-related behaviors remains poorly understood. In this paper, we present SCALE, the first systematic framework for evaluating and understanding how quantization affects LLM sycophancy. Specifically, we investigate two forms of sycophancy: opinion-driven sycophancy and authority-driven sycophancy. Through extensive experiments on three representative LLMs and four sta",
+      "tags": [
+        "safety"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2612-09775v1",
+      "title": "Knowledge Circuits for Knowledge Manipulation in Large Language Models",
+      "authors": "Yunzhi Yao, Ningyu Zhang, Buqiang Xu, Hao Deng, Xu Wang, et al.",
+      "date": "2026-12-06",
+      "url": "https://arxiv.org/abs/2612.09775v1",
+      "abstract": "Knowledge editing aims to update the factual knowledge of large language models (LLMs) without full retraining, while preserving unrelated knowledge and general capabilities. Recent methods inspired by the 'FFN-as-memory' view have achieved promising results on single-hop factual editing. However, their edited knowledge often fails to generalize to downstream reasoning scenarios, particularly multi-hop questions that require the updated fact to be composed with other pieces of knowledge. In this",
+      "tags": [
+        "circuits",
+        "editing",
+        "reasoning"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2612-09835v1",
+      "title": "Words as Coordinates: Replacing Sparse Autoencoders with Counterfactual Lexical Bases",
+      "authors": "Kaixiang Shu",
+      "date": "2026-12-06",
+      "url": "https://arxiv.org/abs/2612.09835v1",
+      "abstract": "Across GPT-2 Small, Gemma-2-2B, and Llama-3.1-8B, replacing individual words in natural text induces layerwise hidden-state directions that generalize to unseen contexts (even sentences where those words never appear) and causally steer predictions. Building on this finding, we introduce the Counterfactual Lexical Basis (CLB), a zero-training, natively named coordinate system replacing train-then-label Sparse Autoencoders (SAEs). Using a frozen Transformer strictly in forward mode, a CLB separat",
+      "tags": [
+        "SAE"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2612-08557v1",
+      "title": "PI-SAE: Aligning Sparse Autoencoders with Shape-Part Concepts for 3D Multimodal Foundation Models",
+      "authors": "Jie Ma, Yi Zhu",
+      "date": "2026-12-05",
+      "url": "https://arxiv.org/abs/2612.08557v1",
+      "abstract": "Pretrained 3D multimodal foundation models learn rich point-cloud representations, yet their internal representations remain largely opaque. Sparse autoencoders (SAEs) offer a promising approach to concept-level interpretation by decomposing dense representations into sparse latent directions. Although SAEs have been studied in language and 2D vision foundation models, their application to 3D multimodal foundation models remains largely unexplored. For 3D multimodal models, shape-part concepts s",
+      "tags": [
+        "SAE",
+        "vision"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2612-09091v1",
+      "title": "Beyond Activation Snapshots: Interpreting Sparse Autoencoder Features through Natural Visual Trajectories",
+      "authors": "Jiayuan Zhang, Quanshi Zhang",
+      "date": "2026-12-05",
+      "url": "https://arxiv.org/abs/2612.09091v1",
+      "abstract": "Sparse autoencoders (SAEs) help interpret visual representations, but highly activating images often contain multiple correlated attributes, obscuring the meaning of individual features. We propose natural visual trajectories that reveal how image content changes with SAE responses within a shared context. Our key insight is that feature-related changes tend to recur across generations, while unrelated changes vary. We exploit this consistency by searching a pretrained diffusion model for images",
+      "tags": [
+        "SAE",
+        "features",
+        "vision"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2612-09065v1",
+      "title": "Personas Encode Attitudes, Demographics Encode Attributes: Probing Language Model Representations of Survey Respondents",
+      "authors": "Mao Li",
+      "date": "2026-12-05",
+      "url": "https://arxiv.org/abs/2612.09065v1",
+      "abstract": "Researchers ask a large language model to answer a survey as a particular person, giving it either the person's demographic attributes or a narrative persona built from the person's social media posts. Prior work finds models answer more accurately with the persona than with demographic attributes. To understand why, we ask what each makes the model represent. For 895 Ipsos survey respondents with self-reported answers and Twitter accounts, we give Gemma-3-27B their demographic attributes, a per",
+      "tags": [
+        "probing",
+        "survey"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
     {
       "id": "arxiv-2612-07896v1",
       "title": "Sparse Autoencoder Features Causally Influence Active-Site Token Predictions",
@@ -68,6 +152,21 @@
       "abstract": "Consider two large vision models. They process the same image and both correctly predict the class \"rabbit.\" How much of the circuit computation along the way was shared? Model diffing offers a natural lens on this question. So far, however, it has largely operated on a single layer and at the level of representations rather than circuits. In this work, we introduce Universal Circuits (UCs), enabling model diffing at the circuit level. Specifically, we extend cross-layer transcoders (CLTs) acros",
       "tags": [
         "circuits",
+        "vision"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2612-08171v1",
+      "title": "Separate supervision of semantic features in vision-language learning for lung nodules on computed tomography",
+      "authors": "Kento Sugimoto, Bowen Wang, Junya Sato, Naoki Mihara, Masatoshi Hori, et al.",
+      "date": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.08171v1",
+      "abstract": "Radiologists describe pulmonary nodules by findings such as spiculation and texture. Vision-language models typically align images with entire reports, so all findings share a single text representation. This study compared finding-level supervision with report-level alignment for nodules on computed tomography (CT), using the same expert ratings and architecture. Models were trained on radiologist ratings of seven findings and malignancy for 1,880 nodules in LIDC-IDRI. The proposed model matche",
+      "tags": [
+        "features",
+        "safety",
         "vision"
       ],
       "source": "arXiv",
@@ -297,6 +396,20 @@
       "tags": [
         "circuits",
         "attention"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2612-08118v1",
+      "title": "Interpreting and Steering Visual Tokens through the Verbal Workspace of Vision-Language Models",
+      "authors": "Noah St\u00e4uble, Tommaso Felice Banfi, Stefano Marin",
+      "date": "2026-11-28",
+      "url": "https://arxiv.org/abs/2612.08118v1",
+      "abstract": "Interpretability tools read and steer language models in their own vocabulary, but the visual tokens of vision-language models (VLMs) have remained opaque to them. We show that a Jacobian lens (J-lens) fitted on text alone decodes the visual tokens of four VLMs. From the early-middle layers on, a patch reads out much like a word, more often than with the logit lens or multimodal neurons. Its J-space, the model's verbal workspace, holds local concepts, present in the patch, or global concepts tha",
+      "tags": [
+        "steering",
+        "vision"
       ],
       "source": "arXiv",
       "featured": false
