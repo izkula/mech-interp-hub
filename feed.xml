@@ -5,9 +5,37 @@
     <link>https://izkula.github.io/cc</link>
     <description>Latest research in mechanistic interpretability - understanding how neural networks work internally</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://izkula.github.io/cc/feed.xml" rel="self" type="application/rss+xml"/>
 
+    <item>
+      <title>Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models</title>
+      <link>https://arxiv.org/abs/2612.13645v1</link>
+      <description><![CDATA[<p><strong>Authors:</strong> Sweta Jena, Shruthi Muthukumar, Adithya Casichetty Addepalli, Likhit Bhogadi, Ronit Jalihal, et al.</p><p>Vision Language Action (VLA) models map multimodal inputs to robot actions, yet their interpretability remains critically underexplored (unlike in LLMs and VLMs) despite the direct physical consequences of failures. Furthermore, the scarcity of robotics data constrains conventional interpretability methods. We address both challenges via inference-time steering. We apply a Sparse Autoencoder (SAE) based steering method that operates directly on weight vectors rather than activations, disentangli</p><p><strong>Tags:</strong> SAE, steering, vision</p>]]></description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.13645v1</guid>
+    </item>
+    <item>
+      <title>RiboLoop: A parameter-efficient and interpretable RNA foundation Model</title>
+      <link>https://arxiv.org/abs/2612.12434v1</link>
+      <description><![CDATA[<p><strong>Authors:</strong> Jiahao Zhang, Shiyu Jiang, Xinyue Xu, Jiayuan Ding, Hao Wang, et al.</p><p>RNA language models learn from unlabeled sequences to predict RNA structure, interactions, and function. However, how these different types of biological information emerge during computation remains unclear. Here, we introduce RiboLoop, a family of RNA foundation models that repeatedly apply shared Transformer layers, enabling greater computational depth without additional parameters while allowing representations traceable across successive loops. Across 31 non-coding RNA assays, RiboLoop mode</p><p><strong>Tags:</strong> biology</p>]]></description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.12434v1</guid>
+    </item>
+    <item>
+      <title>The PFAD Not Taken: Characterizing Polysemanticity via Feature Affine Decomposition</title>
+      <link>https://arxiv.org/abs/2612.12690v1</link>
+      <description><![CDATA[<p><strong>Authors:</strong> Kirill Bykov, María A. Bravo, Laura Kopf, Zeynep Akata</p><p>Polysemanticity refers to a neural feature responding to several apparently unrelated patterns. Inspecting only the inputs that activate it most strongly can miss patterns that elicit moderate responses. We introduce PFAD (Polysemanticity via Feature Affine Decomposition), which fits a hard-routed mixture of affine models to a feature&#x27;s responses across a sampled dataset. Each component is described through representative images and, when available, aligned text labels. We summarize component pr</p><p><strong>Tags:</strong> features, vision</p>]]></description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.12690v1</guid>
+    </item>
+    <item>
+      <title>Nothing to Attend To: Redundancy, Not Synergy, in Multimodal Molecular Property Prediction</title>
+      <link>https://arxiv.org/abs/2612.12678v1</link>
+      <description><![CDATA[<p><strong>Authors:</strong> Abrar Zahin Raihan, Aurchi Chowdhury, Md Toki Tahmid, Tanjeem Azwad Zaman, Sanjida Islam Era, et al.</p><p>Multimodal molecular property predictors typically assume that different views of a molecule carry complementary information, and that exploiting it requires a fusion mechanism that models interactions between modalities. We test both assumptions for frozen encoders combined by late fusion: a pretrained chemical language model and two graph autoencoders, evaluated on all eleven MoleculeNet benchmarks over twenty seeds, each with its own scaffold split, using paired significance tests. Adding the</p><p><strong>Tags:</strong> vision</p>]]></description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.12678v1</guid>
+    </item>
     <item>
       <title>Compressed Yet More Agreeable? Evaluating and Understanding Impact of Quantization on Sycophancy in Large Language Models</title>
       <link>https://arxiv.org/abs/2612.10185v1</link>
@@ -189,34 +217,6 @@
       <description><![CDATA[<p><strong>Authors:</strong> Surapon Nonesung, Pakin Siwathammarat, Natapong Nitarach, Warit Sirichotedumrong, Pittawat Taveekitworachai, et al.</p><p>Multilingual vision-language models (VLMs) show large performance gaps in OCR-based visual question answering, raising questions about why they fail on languages such as Thai and Hindi. One possible explanation is language commitment: models may hold useful answer information but fail to express it in the target language. If so, shifting the model&#x27;s language state might recover some failed answers. Activation patching can alter output-language behavior by replacing hidden states, but the English</p><p><strong>Tags:</strong> vision</p>]]></description>
       <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
       <guid>https://arxiv.org/abs/2611.39588v1</guid>
-    </item>
-    <item>
-      <title>Say What You Know: Probe-Gated Steering for MLLMs</title>
-      <link>https://arxiv.org/abs/2611.39455v2</link>
-      <description><![CDATA[<p><strong>Authors:</strong> Pengfei Wei, Kei Yiu Kong, Sirui Chen, Wei Wang, Li Shen, et al.</p><p>The hidden states of multimodal large language models (MLLMs) often encode correct judgments absent from their generated answers: across video anomaly detection (VAD) and image-text understanding tasks, linear probes on these states generally outperform zero-shot outputs. Although activation steering can narrow this gap, uniform intervention risks overturning originally correct judgments. We propose Probe-Gated Steering (PGS), which freezes the backbone and intervenes only when the probe disagre</p><p><strong>Tags:</strong> probing, steering, vision</p>]]></description>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
-      <guid>https://arxiv.org/abs/2611.39455v2</guid>
-    </item>
-    <item>
-      <title>What Can Activation Patching Actually Establish? Reachable-State Geometry and the Limits of Mechanistic Evidence</title>
-      <link>https://arxiv.org/abs/2611.39166v1</link>
-      <description><![CDATA[<p><strong>Authors:</strong> Ankush Kadu, Ananth Kalyanasundaram, Aswanth Krishnan</p><p>Activation patching is a central tool of mechanistic interpretability, and circuit explanations are often built from single-site measurements. Suppose patching a head moves a logit difference by +0.5. Does the head still contribute +0.5 after an upstream head changes? Explanations that reuse such effects assume it does, yet patching one site at a time generally cannot test this assumption. We give a framework that determines, from the internal states an experiment reaches and before any output i</p><p><strong>Tags:</strong> circuits</p>]]></description>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-      <guid>https://arxiv.org/abs/2611.39166v1</guid>
-    </item>
-    <item>
-      <title>Transformer Connectomics: Structural and Functional Connectivity as a Network-Level Lens on Attention Heads</title>
-      <link>https://arxiv.org/abs/2611.38535v1</link>
-      <description><![CDATA[<p><strong>Authors:</strong> Daming Li, Sophia Simeng Han, Wanyu Lei, Can Meng, Jialu Zhang</p><p>Mechanistic interpretability has made substantial progress in identifying circuits responsible for specific behaviors in transformer language models, but offers comparatively few tools for characterizing the global organization of a model before a task or circuit is known. In this work, we adapt techniques from network neuroscience and introduce transformer connectomics, a network-level framework that applies the statistical methodology of structural and functional connectomics to attention head</p><p><strong>Tags:</strong> circuits, attention</p>]]></description>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-      <guid>https://arxiv.org/abs/2611.38535v1</guid>
-    </item>
-    <item>
-      <title>Interpreting and Steering Visual Tokens through the Verbal Workspace of Vision-Language Models</title>
-      <link>https://arxiv.org/abs/2612.08118v1</link>
-      <description><![CDATA[<p><strong>Authors:</strong> Noah Stäuble, Tommaso Felice Banfi, Stefano Marin</p><p>Interpretability tools read and steer language models in their own vocabulary, but the visual tokens of vision-language models (VLMs) have remained opaque to them. We show that a Jacobian lens (J-lens) fitted on text alone decodes the visual tokens of four VLMs. From the early-middle layers on, a patch reads out much like a word, more often than with the logit lens or multimodal neurons. Its J-space, the model&#x27;s verbal workspace, holds local concepts, present in the patch, or global concepts tha</p><p><strong>Tags:</strong> steering, vision</p>]]></description>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-      <guid>https://arxiv.org/abs/2612.08118v1</guid>
     </item>
   </channel>
 </rss>
