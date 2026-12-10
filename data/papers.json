@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09",
+  "lastUpdated": "2026-12-10",
   "papers": [
     {
       "id": "arxiv-2612-13645v1",
@@ -559,6 +559,19 @@
       "abstract": "Large-scale vision-language models (LVLMs) process visual and textual tokens through the shared Transformer layers that generate language, yet it remains unclear what visual information is represented inside the language model (LM) component and how these representations interact across layers. Prior work often interprets visual tokens through language-centric tools such as the logit lens, which decode visual representations as text tokens, whereas non-linguistic structure, such as token positio",
       "tags": [
         "vision"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2611-35801v2",
+      "title": "What does the Particle Transformer know about QCD? Interpreting jet physics and infrared-collinear response",
+      "authors": " Neeraj, Amal Sarkar",
+      "date": "2026-11-26",
+      "url": "https://arxiv.org/abs/2611.35801v2",
+      "abstract": "Transformer jet taggers such as the Particle Transformer (ParT) outperform analytic jet-substructure observables, but it is not known which QCD information they use. We study the public kinematic ParT checkpoint (ParT_kin) on simulated JetClass jets with linear concept erasure, sparse autoencoders (SAEs) and infrared and collinear (IRC) perturbations, testing every claim against null controls that can fail. Erasing the energy flow polynomials, the Sudakov-safe ratios $\u03c4_{21}$ and $\u03c4_{32}$ or the",
+      "tags": [
+        "SAE"
       ],
       "source": "arXiv",
       "featured": false
