@@ -1,6 +1,72 @@
 {
-  "lastUpdated": "2026-12-10",
+  "lastUpdated": "2026-12-11",
   "papers": [
+    {
+      "id": "arxiv-2612-16837v1",
+      "title": "Opening the Black-Box Operator: Mechanistic Interpretability for LLM-Driven Algorithm Design",
+      "authors": "Niki van Stein",
+      "date": "2026-12-10",
+      "url": "https://arxiv.org/abs/2612.16837v1",
+      "abstract": "Large language models made it possible to design metaheuristics automatically. These automated algorithm design methods use these language models as a black-box variation operator. Unlike classical evolutionary operators, we do not know what information it uses or how to control it. In this work, we open this operator with mechanistic interpretability, reading and editing the model's activations while it generates optimization heuristics. We investigate what it knows, what it listens to and how ",
+      "tags": [],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2612-16273v1",
+      "title": "Linguistic and Orientation Anchoring: Diagnosing VLM Failures in Fine-Grained Visual Matching",
+      "authors": "Shuyue Feng, Cedric Caremel, Shintaro Shiba, Yoshihiro Kawahara",
+      "date": "2026-12-10",
+      "url": "https://arxiv.org/abs/2612.16273v1",
+      "abstract": "Vision-language models (VLMs) excel across many multimodal tasks but still struggle with fine-grained visual comparison. Prior work attributes this weakness to linguistic anchoring: models map visual tokens to interpretable linguistic representations and reason in the linguistic space, potentially overlooking details that are difficult to verbalize. We first analyze frontier proprietary VLMs on paired matching. We select these latest and most capable models to determine whether the problem persi",
+      "tags": [
+        "vision"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2612-16160v1",
+      "title": "Can we intervene in a Deep Learning Weather Prediction Model? --- Opportunities and Perspectives",
+      "authors": "Philine L. Bommer, Marlene Kretschmer, Anna Hedstr\u00f6m, Emma Kasteleyn, Ana Lucic, et al.",
+      "date": "2026-12-10",
+      "url": "https://arxiv.org/abs/2612.16160v1",
+      "abstract": "Deep learning weather prediction (DLWP) models achieve competitive global skill compared to numerical weather prediction, yet their opacity limits verification of underlying physical dynamics. Explainable AI techniques, such as Integrated Gradients, approximate input-output sensitivities or partial gradients without revealing internal concepts or enabling internal model adaptation. In contrast, mechanistic interpretability research on large language models uses linear probes to read out internal",
+      "tags": [
+        "probing"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2612-17128v1",
+      "title": "Natural Emergence of Cross-Modal Features in VLM Residual Streams",
+      "authors": "Zelal \u00c7i\u00e7ek Ta\u00e7y\u0131ld\u0131z \u00d6zt\u00fcrk, Ruben H\u00e4rle, Antonia W\u00fcst, Kristian Kersting",
+      "date": "2026-12-10",
+      "url": "https://arxiv.org/abs/2612.17128v1",
+      "abstract": "Vision-language models process image and text tokens in a shared residual stream, raising the question of whether multimodal concepts are also encoded in the same internal direction across both modalities. We show that this is actually the case by demonstrating that standard Top-K reconstruction-only sparse autoencoders recover cross-modal features selective for the same object category in image patches and caption tokens. To identify and evaluate these features, we introduce an annotation-groun",
+      "tags": [
+        "SAE",
+        "features",
+        "vision"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2612-17119v1",
+      "title": "CAFE: Cost-efficient Agentic Explanation of SAE Features via Stagnation-aware Early Stopping",
+      "authors": "Jiaojiao Han, Zhenjie Wan, Xiujin Liu, Jinman Zhao, Minghao Guo, et al.",
+      "date": "2026-12-10",
+      "url": "https://arxiv.org/abs/2612.17119v1",
+      "abstract": "Sparse Autoencoders (SAEs) have improved the interpretability of large language models (LLMs) by decomposing dense representations into sparse features, but explaining these features remains a significant challenge. Recent agentic explainers tackle this problem by iterative hypothesis refinement and activation-based tests. However, refinement can continue even when additional tests yield only marginal improvements, resulting in substantial token consumption. To address this inefficiency, we prop",
+      "tags": [
+        "SAE",
+        "features"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
     {
       "id": "arxiv-2612-13645v1",
       "title": "Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models",
