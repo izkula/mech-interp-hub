@@ -5,9 +5,30 @@
     <link>https://izkula.github.io/cc</link>
     <description>Latest research in mechanistic interpretability - understanding how neural networks work internally</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 13 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://izkula.github.io/cc/feed.xml" rel="self" type="application/rss+xml"/>
 
+    <item>
+      <title>MechAudit: Mechanistic Auditing of Gender Bias in AI-assisted Asylum Adjudication using Sparse Autoencoders</title>
+      <link>https://arxiv.org/abs/2612.18756v1</link>
+      <description><![CDATA[<p><strong>Authors:</strong> Strahinja Klem, Stergios Aidinlis, Noura Al Moubayed</p><p>The integration of automated processing systems into asylum adjudication introduces severe risks of embedding historical prejudices within algorithmic &quot;black boxes&quot;. Whilst existing mitigation strategies attempt to mask protected characteristics, they frequently fail to disentangle highly non-linear biases from predictive outcomes, leaving vulnerable applicants at risk of procedural harm. To overcome the auditing limitations of current methods, we introduce Mechanistic Interpretability to AI-ass</p><p><strong>Tags:</strong> SAE</p>]]></description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.18756v1</guid>
+    </item>
+    <item>
+      <title>A Two-Axis Evaluation Metric for Trustworthiness in Sparse Autoencoders for Mechanistic Interpretability</title>
+      <link>https://arxiv.org/abs/2612.18644v1</link>
+      <description><![CDATA[<p><strong>Authors:</strong> Bill Kay, Bhaskarjit Sarmah, Stefano Pasquali</p><p>Sparse autoencoders (SAEs) supply \emph{reason-codes}: the justifications an agentic system attaches to an automated decision, which in regulated settings a model-risk analyst must validate. Current U.S.\ model-risk guidance asks for \emph{interpretability measures} in validation and concedes that a deployer may never receive the vendor&#x27;s code, data, or methodology. We make two axes of reason-code trustworthiness operational and \emph{source-free}, needing no ground-truth feature dictionary. Axi</p><p><strong>Tags:</strong> SAE, features</p>]]></description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.18644v1</guid>
+    </item>
+    <item>
+      <title>Where Does 4-Bit Quantization Break the Safety of Vision-Language Models?</title>
+      <link>https://arxiv.org/abs/2612.17862v1</link>
+      <description><![CDATA[<p><strong>Authors:</strong> Oitijhya Hoque, Tasinul Islam Ahon, Sheikh Azizul Hakim</p><p>Vision-language models (VLMs) are widely deployed with 4-bit weights to satisfy memory constraints, but their safety is typically evaluated on unquantized 16-bit models. We investigate whether 4-bit quantization degrades visual representations or the language backbone&#x27;s refusal mechanisms, and identify which multimodal inputs are most susceptible to failure. Across four VLMs and two safety benchmarks, post-training 4-bit methods (FP4, NF4, AWQ, and GPTQ) significantly increase unsafe response ra</p><p><strong>Tags:</strong> safety, vision</p>]]></description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.17862v1</guid>
+    </item>
     <item>
       <title>Opening the Black-Box Operator: Mechanistic Interpretability for LLM-Driven Algorithm Design</title>
       <link>https://arxiv.org/abs/2612.16837v1</link>
@@ -196,27 +217,6 @@
       <description><![CDATA[<p><strong>Authors:</strong> Daniel Vennemeyer, Saptarshi Ghosh, Yidan Jin, Tommaso Giovannini, Tianyu Jiang</p><p>Large language model (LLM) research often treats broad behaviors such as sycophancy as a single unit. Yet responses that share a broad behavior can reflect separate underlying behaviors. One sycophantic response may agree with the user, while another praises them. These are more than differences in wording, since the model itself represents these behaviors separately. But splitting a broad behavior by hand may miss this internal structure, and methods such as PCA and sparse autoencoders (SAEs) p</p><p><strong>Tags:</strong> SAE</p>]]></description>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
       <guid>https://arxiv.org/abs/2612.00242v1</guid>
-    </item>
-    <item>
-      <title>One RING to Unlearn Them All: Concept Erasure from the Consensus of Unlearned Models</title>
-      <link>https://arxiv.org/abs/2612.00112v1</link>
-      <description><![CDATA[<p><strong>Authors:</strong> Lukasz Lenkiewicz, Wojciech Gromski, Kamil Deja, Bartłomiej Twardowski, Maciej Zieba</p><p>Concept erasure methods prevent generative models from producing undesired concepts, yet none of them leaves unrelated content untouched. We show that sparse autoencoders (SAEs) expose these side effects as interpretable features. Each unlearned model suppresses tens of thousands of SAE features, most of which encode generic content rather than the erased concept, and the sets of any two models overlap by at most 30% (Jaccard index). Among the features that rarely fire on generic prompts, howeve</p><p><strong>Tags:</strong> SAE, features</p>]]></description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <guid>https://arxiv.org/abs/2612.00112v1</guid>
-    </item>
-    <item>
-      <title>Sparse Autoencoders Reveal Interpretable Egocentric State-Change Features in Frozen V-JEPA Representations</title>
-      <link>https://arxiv.org/abs/2611.41299v1</link>
-      <description><![CDATA[<p><strong>Authors:</strong> Eduardus Tjitrahardja</p><p>Self-supervised video encoders produce transferable spatiotemporal representations, but their internal features remain difficult to inspect. We train a Top-$K$ sparse autoencoder (SAE) on frozen V-JEPA 2 token representations from 5,000 balanced clips sampled from Ego4D&#x27;s Object State Change Classification benchmark. We evaluate the resulting sparse codes using linear probes and PNR-grounded qualitative analyses. SAE t32 achieves 0.751 AUROC and 0.682 balanced accuracy on one video-disjoint vali</p><p><strong>Tags:</strong> SAE, features, probing</p>]]></description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <guid>https://arxiv.org/abs/2611.41299v1</guid>
-    </item>
-    <item>
-      <title>Espalier: Sparse Causal Interfaces from Joint First-Order Geometry</title>
-      <link>https://arxiv.org/abs/2612.00450v1</link>
-      <description><![CDATA[<p><strong>Authors:</strong> August Willoughby</p><p>Circuit discovery is conventionally evaluated by whether an ablated subgraph reproduces a behaviour on its own. Yet the machinery used to find circuits, including activation patching and its gradient-based approximations, measures something else: whether a retained set transmits a specified counterfactual change. We formalise transmission as a finite direct-mediation defect. Espalier scores sparse interfaces with the first-order limit of this defect, using the joint geometry of promptwise contri</p><p><strong>Tags:</strong> circuits</p>]]></description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <guid>https://arxiv.org/abs/2612.00450v1</guid>
     </item>
   </channel>
 </rss>
