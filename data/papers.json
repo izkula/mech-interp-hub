@@ -77,6 +77,19 @@
       "featured": false
     },
     {
+      "id": "arxiv-2612-24307v1",
+      "title": "SIEVE: Scalable Interpretability & EValuation Engine",
+      "authors": "Jonathan F. Jao, Victoria R. Li, Yuxin Xie, Edward Sun, Nattaput Namchittai, et al.",
+      "date": "2026-12-14",
+      "url": "https://arxiv.org/abs/2612.24307v1",
+      "abstract": "Studying, developing, and deploying large language models (LLMs) requires analyzing their behavior and internal representations. As LLMs are deployed widely, even rare model failure modes can have outsized impact, and researchers need scalable systems for LLM safety and alignment research. We present SIEVE (Scalable Interpretability \\& EValuation Engine): open source infrastructure that supports diverse research workflows, ranging from red-team LLM auditing to real-time model observability. SIEV",
+      "tags": [
+        "safety"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
       "id": "arxiv-2612-20402v1",
       "title": "CircuitPERTURB: certifying circuit claims in LLMs beyond their prompt set",
       "authors": "Lang Liu, Minghui Lu, Xin Heng",
