@@ -44,6 +44,13 @@
       <guid>https://arxiv.org/abs/2612.21710v1</guid>
     </item>
     <item>
+      <title>SIEVE: Scalable Interpretability &amp; EValuation Engine</title>
+      <link>https://arxiv.org/abs/2612.24307v1</link>
+      <description><![CDATA[<p><strong>Authors:</strong> Jonathan F. Jao, Victoria R. Li, Yuxin Xie, Edward Sun, Nattaput Namchittai, et al.</p><p>Studying, developing, and deploying large language models (LLMs) requires analyzing their behavior and internal representations. As LLMs are deployed widely, even rare model failure modes can have outsized impact, and researchers need scalable systems for LLM safety and alignment research. We present SIEVE (Scalable Interpretability \&amp; EValuation Engine): open source infrastructure that supports diverse research workflows, ranging from red-team LLM auditing to real-time model observability. SIEV</p><p><strong>Tags:</strong> safety</p>]]></description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.24307v1</guid>
+    </item>
+    <item>
       <title>CircuitPERTURB: certifying circuit claims in LLMs beyond their prompt set</title>
       <link>https://arxiv.org/abs/2612.20402v1</link>
       <description><![CDATA[<p><strong>Authors:</strong> Lang Liu, Minghui Lu, Xin Heng</p><p>Mechanistic interpretability explains LLM behavior through circuit claims, such as ``attention head 9.9 matters more than head 10.0&#x27;&#x27;. Existing techniques give each component one importance score, measured on one prompt set. Yet on an LLM&#x27;s real traffic, a different component can matter more. CircuitPERTURB checks a claim on every traffic mix the request logs allow. It certifies the claim, or abstains and names what to log next. With perturbation theory from quantum physics, it predicts how the </p><p><strong>Tags:</strong> circuits, attention, theory</p>]]></description>
@@ -210,13 +217,6 @@
       <description><![CDATA[<p><strong>Authors:</strong> Mao Li</p><p>Researchers ask a large language model to answer a survey as a particular person, giving it either the person&#x27;s demographic attributes or a narrative persona built from the person&#x27;s social media posts. Prior work finds models answer more accurately with the persona than with demographic attributes. To understand why, we ask what each makes the model represent. For 895 Ipsos survey respondents with self-reported answers and Twitter accounts, we give Gemma-3-27B their demographic attributes, a per</p><p><strong>Tags:</strong> probing, survey</p>]]></description>
       <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
       <guid>https://arxiv.org/abs/2612.09065v1</guid>
-    </item>
-    <item>
-      <title>Sparse Autoencoder Features Causally Influence Active-Site Token Predictions</title>
-      <link>https://arxiv.org/abs/2612.07896v1</link>
-      <description><![CDATA[<p><strong>Authors:</strong> Amartya Hatua, Ashley Nicole Babjac, Adrienne Hoarfrost</p><p>Protein language models (PLMs) encode rich functional information, yet how this information is organized internally and whether specific features causally drive predictions remain unclear. We study enzyme-function representations in ESM-2 using layer-wise probing, sparse autoencoders (SAEs), and causal intervention. Functional information peaks at an intermediate layer rather than the final layer, suggesting that layer selection matters for downstream function prediction. A TopK SAE trained on t</p><p><strong>Tags:</strong> SAE, features, probing, biology</p>]]></description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://arxiv.org/abs/2612.07896v1</guid>
     </item>
   </channel>
 </rss>
