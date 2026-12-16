@@ -1,6 +1,154 @@
 {
-  "lastUpdated": "2026-12-15",
+  "lastUpdated": "2026-12-16",
   "papers": [
+    {
+      "id": "arxiv-2612-22864v1",
+      "title": "Interpretability (Propositional and Mechanistic) Needs Behavior",
+      "authors": "Daniel C. Friedman, Eamon Duede",
+      "date": "2026-12-14",
+      "url": "https://arxiv.org/abs/2612.22864v1",
+      "abstract": "As LLMs become more capable, researchers have turned to ``under-the-hood'' methods, using mechanistic interpretability techniques to test whether LLMs learn and maintain internal representations that function as beliefs, desires, or intentions. We argue that, as currently practiced, attitude attributions drawn from these methods rest on insevere tests. By probing LLM representations in isolation, they remain insensitive to the ecological contexts in which such states are actually deployed, and s",
+      "tags": [
+        "probing"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2612-21282v1",
+      "title": "Matryoshka Transcoders and Hierarchy Misalignment: When SAE Absorption Protection Does Not Transfer",
+      "authors": "Quoc Dat Ngo, Hung Nguyen",
+      "date": "2026-12-14",
+      "url": "https://arxiv.org/abs/2612.21282v1",
+      "abstract": "Sparse autoencoders (SAEs) decompose activations into sparse, interpretable features and have become a central tool for mechanistic interpretability. Transcoders extend this approach to computation by mapping MLP inputs to MLP outputs, making them attractive for circuit-level analysis. We ask whether a prominent SAE reliability fix, Matryoshka nested-prefix training, transfers to transcoders. In SAEs, Matryoshka training reduces feature absorption by encouraging broad features to appear in early",
+      "tags": [
+        "SAE",
+        "circuits",
+        "features",
+        "safety"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2612-21562v1",
+      "title": "SAEVoting: Auditable Feature-Level Cross-Lingual Safety Alignment via Sparse Autoencoders",
+      "authors": "Han Zheng, Jiaqi Weng, Xuekun Zhang, Jialing Tao, Yitong Yang, et al.",
+      "date": "2026-12-14",
+      "url": "https://arxiv.org/abs/2612.21562v1",
+      "abstract": "Safety alignment of large language models remains inconsistent across languages: while attack success rates in English stay near zero, the same models can exceed 50% ASR in low-resource languages such as Swahili. Prior approaches mitigate this gap through output-level objectives or multilingual collinearity of hidden states, while recent work studies sparse weight editing and shared safety neurons. We introduce SAEVoting, which makes multilingual safety alignment auditable at the feature level. ",
+      "tags": [
+        "SAE",
+        "features",
+        "safety"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2612-21288v1",
+      "title": "Looped Transformers Share One Feature Space and Repair Removed Features",
+      "authors": "Anqi Li, Zhixuan Ge, Jiarong Qian, Wei Qiu",
+      "date": "2026-12-14",
+      "url": "https://arxiv.org/abs/2612.21288v1",
+      "abstract": "Looped transformers run the same block of layers several times, and pretrained looped models now exist for text (Ouro) and proteins (recAMPLIFY). Sparse autoencoders (SAEs), which split activations into interpretable features, are usually trained separately for each layer and tested by removing a feature at one layer. In a looped model the same layers run at every iteration, which raises two questions: do the iterations need separate SAEs, and does a removed feature stay removed? Comparing Ouro-",
+      "tags": [
+        "SAE",
+        "features",
+        "biology"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2612-21710v1",
+      "title": "Sparse-Probe Activation Steering for Capability-Preserving Sycophancy Mitigation in LLMs",
+      "authors": "Yangfu Zhu, Hang Feng, Pengpeng Zhou, Yuan Xie, Jiachen Tan, et al.",
+      "date": "2026-12-14",
+      "url": "https://arxiv.org/abs/2612.21710v1",
+      "abstract": "Sycophancy is a tendency of Large Language Models (LLMs) to cater to users at the expense of truthfulness. LLM activation steering is emerging as a prominent sycophancy-mitigation approach that modifies internal activations at inference time. Yet due to superposition and polysemanticity of neurons in LLMs, sycophancy and capabilities-relevant signals can overlap in the same activation components, so suppressing sycophancy by activation steering inevitably disrupts other task-relevant representat",
+      "tags": [
+        "superposition",
+        "features",
+        "probing",
+        "steering"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2612-20402v1",
+      "title": "CircuitPERTURB: certifying circuit claims in LLMs beyond their prompt set",
+      "authors": "Lang Liu, Minghui Lu, Xin Heng",
+      "date": "2026-12-13",
+      "url": "https://arxiv.org/abs/2612.20402v1",
+      "abstract": "Mechanistic interpretability explains LLM behavior through circuit claims, such as ``attention head 9.9 matters more than head 10.0''. Existing techniques give each component one importance score, measured on one prompt set. Yet on an LLM's real traffic, a different component can matter more. CircuitPERTURB checks a claim on every traffic mix the request logs allow. It certifies the claim, or abstains and names what to log next. With perturbation theory from quantum physics, it predicts how the ",
+      "tags": [
+        "circuits",
+        "attention",
+        "theory"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2612-20996v1",
+      "title": "Audio Event Retrieval using Latent Sparse Terms",
+      "authors": "Reihaneh Iranmanesh, Debashish Chakraborty, Andrew Yates, Eugene Yang, William Walden, et al.",
+      "date": "2026-12-13",
+      "url": "https://arxiv.org/abs/2612.20996v1",
+      "abstract": "Text-to-audio event retrieval matches natural-language queries against audio recordings. Current systems rely on dense embeddings, which standard inverted-index search cannot serve. We introduce Retrieval Over Audio using latent Sparse Terms, a post-hoc method that extracts a shared sparse vocabulary from a frozen audio-text encoder. We train a top-k sparse autoencoder (SAE) on the encoder's embeddings and read each active feature as a latent term for BM25 retrieval. Despite training only on tex",
+      "tags": [
+        "SAE",
+        "features"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2612-19921v1",
+      "title": "Predictive Sparse Autoencoders: A JEPA Objective for Mechanistic Interpretability of Time-Series Foundation Models",
+      "authors": "Mohamed Zaouidi, Amel Bouzeghoub, Sophie Chabridon",
+      "date": "2026-12-12",
+      "url": "https://arxiv.org/abs/2612.19921v1",
+      "abstract": "Time-series foundation models (TSFMs) are powerful zero-shot forecasters, yet their internal mechanisms remain poorly understood. Sparse autoencoders (SAEs) are a promising method to decompose the internal activations of a large model into human-interpretable features. Existing SAEs, however, fail to uncover all TSFMs' representations as they reconstruct activations one position at a time, ignoring the temporal structure that a forecaster's internal state is designed to carry. We introduce JEPA-",
+      "tags": [
+        "SAE",
+        "features"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2612-19611v1",
+      "title": "Turning AI success on human benchmarks into cognitive discovery",
+      "authors": "Vanessa Hadid, Antoine Bellemare-P\u00e9pin, Thomas L. Griffiths, Karim Jerbi",
+      "date": "2026-12-12",
+      "url": "https://arxiv.org/abs/2612.19611v1",
+      "abstract": "AI systems are increasingly succeeding on tests of mathematics, reasoning and creativity, while the urgent need to understand their behaviour is driving advances in mechanistic interpretability. This convergence creates an opportunity for behavioural science and cognitive neuroscience. A high score records an outcome, but does not by itself reveal the process that generated it, as identical solutions may arise through different routes. We argue that by combining tools for probing model computati",
+      "tags": [
+        "probing",
+        "reasoning"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2612-19760v1",
+      "title": "Towards Traceable Reasoning for MLLM-based Segmentation via Sparse Circuit Attribution",
+      "authors": "Zhenyu Lu, Liupeng Li, Haoqian Kang, Ying Luo, Ke Chen, et al.",
+      "date": "2026-12-12",
+      "url": "https://arxiv.org/abs/2612.19760v1",
+      "abstract": "While Multimodal Large Language Models (MLLMs) demonstrate strong reasoning through explicit chains of thought, their textual rationales remain weakly connected to dense perception, making it difficult to determine how reasoning contributes to spatial localization. Existing reasoning segmentation methods either rely on opaque latent alignment or generate CoT rationales without an explicit link to mask prediction. We propose Spark-Seg, a traceable reasoning framework that discovers task-aware spa",
+      "tags": [
+        "circuits",
+        "safety",
+        "vision",
+        "reasoning"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
     {
       "id": "arxiv-2612-18756v1",
       "title": "MechAudit: Mechanistic Auditing of Gender Bias in AI-assisted Asylum Adjudication using Sparse Autoencoders",
@@ -38,6 +186,20 @@
       "tags": [
         "safety",
         "vision"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2612-19410v1",
+      "title": "To Be or Not To Be: Mutually Exclusive Features in Language Models",
+      "authors": "Cameron McNamee, Hadas Orgad, Gaia Grosso, Naomi Saphra, Demba Ba",
+      "date": "2026-12-11",
+      "url": "https://arxiv.org/abs/2612.19410v1",
+      "abstract": "Sparse autoencoders have become a widespread tool for discovering interpretable and causally relevant features in language models. Standard practice treats these features in isolation, leaving the structure of their relationships unexplored. We study these relationships through feature co-activation graphs, focusing on a particular suppressive relationship that we call mutual exclusivity: features that occur in similar contexts but not together. Across a wide range of models varying in size, we ",
+      "tags": [
+        "SAE",
+        "features"
       ],
       "source": "arXiv",
       "featured": false
