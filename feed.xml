@@ -5,9 +5,79 @@
     <link>https://izkula.github.io/cc</link>
     <description>Latest research in mechanistic interpretability - understanding how neural networks work internally</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://izkula.github.io/cc/feed.xml" rel="self" type="application/rss+xml"/>
 
+    <item>
+      <title>Interpretability (Propositional and Mechanistic) Needs Behavior</title>
+      <link>https://arxiv.org/abs/2612.22864v1</link>
+      <description><![CDATA[<p><strong>Authors:</strong> Daniel C. Friedman, Eamon Duede</p><p>As LLMs become more capable, researchers have turned to ``under-the-hood&#x27;&#x27; methods, using mechanistic interpretability techniques to test whether LLMs learn and maintain internal representations that function as beliefs, desires, or intentions. We argue that, as currently practiced, attitude attributions drawn from these methods rest on insevere tests. By probing LLM representations in isolation, they remain insensitive to the ecological contexts in which such states are actually deployed, and s</p><p><strong>Tags:</strong> probing</p>]]></description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.22864v1</guid>
+    </item>
+    <item>
+      <title>Matryoshka Transcoders and Hierarchy Misalignment: When SAE Absorption Protection Does Not Transfer</title>
+      <link>https://arxiv.org/abs/2612.21282v1</link>
+      <description><![CDATA[<p><strong>Authors:</strong> Quoc Dat Ngo, Hung Nguyen</p><p>Sparse autoencoders (SAEs) decompose activations into sparse, interpretable features and have become a central tool for mechanistic interpretability. Transcoders extend this approach to computation by mapping MLP inputs to MLP outputs, making them attractive for circuit-level analysis. We ask whether a prominent SAE reliability fix, Matryoshka nested-prefix training, transfers to transcoders. In SAEs, Matryoshka training reduces feature absorption by encouraging broad features to appear in early</p><p><strong>Tags:</strong> SAE, circuits, features, safety</p>]]></description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.21282v1</guid>
+    </item>
+    <item>
+      <title>SAEVoting: Auditable Feature-Level Cross-Lingual Safety Alignment via Sparse Autoencoders</title>
+      <link>https://arxiv.org/abs/2612.21562v1</link>
+      <description><![CDATA[<p><strong>Authors:</strong> Han Zheng, Jiaqi Weng, Xuekun Zhang, Jialing Tao, Yitong Yang, et al.</p><p>Safety alignment of large language models remains inconsistent across languages: while attack success rates in English stay near zero, the same models can exceed 50% ASR in low-resource languages such as Swahili. Prior approaches mitigate this gap through output-level objectives or multilingual collinearity of hidden states, while recent work studies sparse weight editing and shared safety neurons. We introduce SAEVoting, which makes multilingual safety alignment auditable at the feature level. </p><p><strong>Tags:</strong> SAE, features, safety</p>]]></description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.21562v1</guid>
+    </item>
+    <item>
+      <title>Looped Transformers Share One Feature Space and Repair Removed Features</title>
+      <link>https://arxiv.org/abs/2612.21288v1</link>
+      <description><![CDATA[<p><strong>Authors:</strong> Anqi Li, Zhixuan Ge, Jiarong Qian, Wei Qiu</p><p>Looped transformers run the same block of layers several times, and pretrained looped models now exist for text (Ouro) and proteins (recAMPLIFY). Sparse autoencoders (SAEs), which split activations into interpretable features, are usually trained separately for each layer and tested by removing a feature at one layer. In a looped model the same layers run at every iteration, which raises two questions: do the iterations need separate SAEs, and does a removed feature stay removed? Comparing Ouro-</p><p><strong>Tags:</strong> SAE, features, biology</p>]]></description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.21288v1</guid>
+    </item>
+    <item>
+      <title>Sparse-Probe Activation Steering for Capability-Preserving Sycophancy Mitigation in LLMs</title>
+      <link>https://arxiv.org/abs/2612.21710v1</link>
+      <description><![CDATA[<p><strong>Authors:</strong> Yangfu Zhu, Hang Feng, Pengpeng Zhou, Yuan Xie, Jiachen Tan, et al.</p><p>Sycophancy is a tendency of Large Language Models (LLMs) to cater to users at the expense of truthfulness. LLM activation steering is emerging as a prominent sycophancy-mitigation approach that modifies internal activations at inference time. Yet due to superposition and polysemanticity of neurons in LLMs, sycophancy and capabilities-relevant signals can overlap in the same activation components, so suppressing sycophancy by activation steering inevitably disrupts other task-relevant representat</p><p><strong>Tags:</strong> superposition, features, probing, steering</p>]]></description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.21710v1</guid>
+    </item>
+    <item>
+      <title>CircuitPERTURB: certifying circuit claims in LLMs beyond their prompt set</title>
+      <link>https://arxiv.org/abs/2612.20402v1</link>
+      <description><![CDATA[<p><strong>Authors:</strong> Lang Liu, Minghui Lu, Xin Heng</p><p>Mechanistic interpretability explains LLM behavior through circuit claims, such as ``attention head 9.9 matters more than head 10.0&#x27;&#x27;. Existing techniques give each component one importance score, measured on one prompt set. Yet on an LLM&#x27;s real traffic, a different component can matter more. CircuitPERTURB checks a claim on every traffic mix the request logs allow. It certifies the claim, or abstains and names what to log next. With perturbation theory from quantum physics, it predicts how the </p><p><strong>Tags:</strong> circuits, attention, theory</p>]]></description>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.20402v1</guid>
+    </item>
+    <item>
+      <title>Audio Event Retrieval using Latent Sparse Terms</title>
+      <link>https://arxiv.org/abs/2612.20996v1</link>
+      <description><![CDATA[<p><strong>Authors:</strong> Reihaneh Iranmanesh, Debashish Chakraborty, Andrew Yates, Eugene Yang, William Walden, et al.</p><p>Text-to-audio event retrieval matches natural-language queries against audio recordings. Current systems rely on dense embeddings, which standard inverted-index search cannot serve. We introduce Retrieval Over Audio using latent Sparse Terms, a post-hoc method that extracts a shared sparse vocabulary from a frozen audio-text encoder. We train a top-k sparse autoencoder (SAE) on the encoder&#x27;s embeddings and read each active feature as a latent term for BM25 retrieval. Despite training only on tex</p><p><strong>Tags:</strong> SAE, features</p>]]></description>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.20996v1</guid>
+    </item>
+    <item>
+      <title>Predictive Sparse Autoencoders: A JEPA Objective for Mechanistic Interpretability of Time-Series Foundation Models</title>
+      <link>https://arxiv.org/abs/2612.19921v1</link>
+      <description><![CDATA[<p><strong>Authors:</strong> Mohamed Zaouidi, Amel Bouzeghoub, Sophie Chabridon</p><p>Time-series foundation models (TSFMs) are powerful zero-shot forecasters, yet their internal mechanisms remain poorly understood. Sparse autoencoders (SAEs) are a promising method to decompose the internal activations of a large model into human-interpretable features. Existing SAEs, however, fail to uncover all TSFMs&#x27; representations as they reconstruct activations one position at a time, ignoring the temporal structure that a forecaster&#x27;s internal state is designed to carry. We introduce JEPA-</p><p><strong>Tags:</strong> SAE, features</p>]]></description>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.19921v1</guid>
+    </item>
+    <item>
+      <title>Turning AI success on human benchmarks into cognitive discovery</title>
+      <link>https://arxiv.org/abs/2612.19611v1</link>
+      <description><![CDATA[<p><strong>Authors:</strong> Vanessa Hadid, Antoine Bellemare-Pépin, Thomas L. Griffiths, Karim Jerbi</p><p>AI systems are increasingly succeeding on tests of mathematics, reasoning and creativity, while the urgent need to understand their behaviour is driving advances in mechanistic interpretability. This convergence creates an opportunity for behavioural science and cognitive neuroscience. A high score records an outcome, but does not by itself reveal the process that generated it, as identical solutions may arise through different routes. We argue that by combining tools for probing model computati</p><p><strong>Tags:</strong> probing, reasoning</p>]]></description>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.19611v1</guid>
+    </item>
+    <item>
+      <title>Towards Traceable Reasoning for MLLM-based Segmentation via Sparse Circuit Attribution</title>
+      <link>https://arxiv.org/abs/2612.19760v1</link>
+      <description><![CDATA[<p><strong>Authors:</strong> Zhenyu Lu, Liupeng Li, Haoqian Kang, Ying Luo, Ke Chen, et al.</p><p>While Multimodal Large Language Models (MLLMs) demonstrate strong reasoning through explicit chains of thought, their textual rationales remain weakly connected to dense perception, making it difficult to determine how reasoning contributes to spatial localization. Existing reasoning segmentation methods either rely on opaque latent alignment or generate CoT rationales without an explicit link to mask prediction. We propose Spark-Seg, a traceable reasoning framework that discovers task-aware spa</p><p><strong>Tags:</strong> circuits, safety, vision, reasoning</p>]]></description>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.19760v1</guid>
+    </item>
     <item>
       <title>MechAudit: Mechanistic Auditing of Gender Bias in AI-assisted Asylum Adjudication using Sparse Autoencoders</title>
       <link>https://arxiv.org/abs/2612.18756v1</link>
@@ -28,6 +98,13 @@
       <description><![CDATA[<p><strong>Authors:</strong> Oitijhya Hoque, Tasinul Islam Ahon, Sheikh Azizul Hakim</p><p>Vision-language models (VLMs) are widely deployed with 4-bit weights to satisfy memory constraints, but their safety is typically evaluated on unquantized 16-bit models. We investigate whether 4-bit quantization degrades visual representations or the language backbone&#x27;s refusal mechanisms, and identify which multimodal inputs are most susceptible to failure. Across four VLMs and two safety benchmarks, post-training 4-bit methods (FP4, NF4, AWQ, and GPTQ) significantly increase unsafe response ra</p><p><strong>Tags:</strong> safety, vision</p>]]></description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <guid>https://arxiv.org/abs/2612.17862v1</guid>
+    </item>
+    <item>
+      <title>To Be or Not To Be: Mutually Exclusive Features in Language Models</title>
+      <link>https://arxiv.org/abs/2612.19410v1</link>
+      <description><![CDATA[<p><strong>Authors:</strong> Cameron McNamee, Hadas Orgad, Gaia Grosso, Naomi Saphra, Demba Ba</p><p>Sparse autoencoders have become a widespread tool for discovering interpretable and causally relevant features in language models. Standard practice treats these features in isolation, leaving the structure of their relationships unexplored. We study these relationships through feature co-activation graphs, focusing on a particular suppressive relationship that we call mutual exclusivity: features that occur in similar contexts but not together. Across a wide range of models varying in size, we </p><p><strong>Tags:</strong> SAE, features</p>]]></description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.19410v1</guid>
     </item>
     <item>
       <title>Opening the Black-Box Operator: Mechanistic Interpretability for LLM-Driven Algorithm Design</title>
@@ -140,83 +217,6 @@
       <description><![CDATA[<p><strong>Authors:</strong> Amartya Hatua, Ashley Nicole Babjac, Adrienne Hoarfrost</p><p>Protein language models (PLMs) encode rich functional information, yet how this information is organized internally and whether specific features causally drive predictions remain unclear. We study enzyme-function representations in ESM-2 using layer-wise probing, sparse autoencoders (SAEs), and causal intervention. Functional information peaks at an intermediate layer rather than the final layer, suggesting that layer selection matters for downstream function prediction. A TopK SAE trained on t</p><p><strong>Tags:</strong> SAE, features, probing, biology</p>]]></description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <guid>https://arxiv.org/abs/2612.07896v1</guid>
-    </item>
-    <item>
-      <title>Say What You See: Interpretable Sparse Autoencoder Gating for Vision-Language Hallucination Reduction</title>
-      <link>https://arxiv.org/abs/2612.07587v1</link>
-      <description><![CDATA[<p><strong>Authors:</strong> Yiting Liu, Zhi-Hong Deng</p><p>Vision-language models hallucinate, emitting tokens whose semantics the image does not support. Existing decoding-time corrections rely on brittle contrastive signals and provide no explicit account of what the image contains. Such corrections require labeled data or an additional forward pass, leading to inefficiency, instability, and poor interpretability. We propose SaySee, a label-free single-pass approach that makes image content interpretable by training a sparse autoencoder on a frozen VL</p><p><strong>Tags:</strong> SAE, vision</p>]]></description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://arxiv.org/abs/2612.07587v1</guid>
-    </item>
-    <item>
-      <title>HaarSAE: A Concept Is a Neighbourhood, Not an Atom</title>
-      <link>https://arxiv.org/abs/2612.07792v1</link>
-      <description><![CDATA[<p><strong>Authors:</strong> Andrzej Bedychaj, Adam Wróbel, Łukasz Struski, Marek Śmieja, Marcin Kurdziel, et al.</p><p>Sparse autoencoders (SAEs) report which dictionary atoms are active as a flat list of indices. Visual concepts, however, are often carried by neighbourhoods of correlated atoms, so two images of the same concept can activate disjoint index sets. We show that the dictionary of a flat top-$k$ SAE can be organised during training into a fixed binary tree with semantic locality, at negligible reconstruction cost and without altering the forward pass, decoder, sparsity rule, or inference code. HaarSA</p><p><strong>Tags:</strong> SAE, vision</p>]]></description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://arxiv.org/abs/2612.07792v1</guid>
-    </item>
-    <item>
-      <title>Characterizing the Aesthetic Defaults of Generative Image Models</title>
-      <link>https://arxiv.org/abs/2612.07254v1</link>
-      <description><![CDATA[<p><strong>Authors:</strong> Maty Bohacek, Raina Panda, Daniel Fein, Arpita Singhal, Mark Fiore, et al.</p><p>Contemporary text-to-image (T2I) models are widely observed to exhibit a recognizable, model-specific look even when prompted without stylistic instruction (e.g., the so-called ``Midjourney look&#x27;&#x27;). However, this default aesthetic has not been explicitly characterized; existing T2I evaluations measure realism, prompt adherence, or pairwise preference, but do not describe what that look actually consists of. We address this with LouvreSAE, a sparse autoencoder over CLIP image embeddings with a vo</p><p><strong>Tags:</strong> SAE, vision</p>]]></description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://arxiv.org/abs/2612.07254v1</guid>
-    </item>
-    <item>
-      <title>Cross-Model Circuit Discovery</title>
-      <link>https://arxiv.org/abs/2612.06811v1</link>
-      <description><![CDATA[<p><strong>Authors:</strong> Harrish Thasarathan, Matthew Kowal, Thomas Fel, Konstantinos G. Derpanis</p><p>Consider two large vision models. They process the same image and both correctly predict the class &quot;rabbit.&quot; How much of the circuit computation along the way was shared? Model diffing offers a natural lens on this question. So far, however, it has largely operated on a single layer and at the level of representations rather than circuits. In this work, we introduce Universal Circuits (UCs), enabling model diffing at the circuit level. Specifically, we extend cross-layer transcoders (CLTs) acros</p><p><strong>Tags:</strong> circuits, vision</p>]]></description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://arxiv.org/abs/2612.06811v1</guid>
-    </item>
-    <item>
-      <title>Separate supervision of semantic features in vision-language learning for lung nodules on computed tomography</title>
-      <link>https://arxiv.org/abs/2612.08171v1</link>
-      <description><![CDATA[<p><strong>Authors:</strong> Kento Sugimoto, Bowen Wang, Junya Sato, Naoki Mihara, Masatoshi Hori, et al.</p><p>Radiologists describe pulmonary nodules by findings such as spiculation and texture. Vision-language models typically align images with entire reports, so all findings share a single text representation. This study compared finding-level supervision with report-level alignment for nodules on computed tomography (CT), using the same expert ratings and architecture. Models were trained on radiologist ratings of seven findings and malignancy for 1,880 nodules in LIDC-IDRI. The proposed model matche</p><p><strong>Tags:</strong> features, safety, vision</p>]]></description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://arxiv.org/abs/2612.08171v1</guid>
-    </item>
-    <item>
-      <title>A Time Series is Worth 24 Features: Reading Time Series Shapes with Sparse Autoencoders</title>
-      <link>https://arxiv.org/abs/2612.01593v1</link>
-      <description><![CDATA[<p><strong>Authors:</strong> Ilya Kuleshov, Artyom Sabitov, Alexey Zaytsev</p><p>Plots let vision-language models answer questions about time series by reading patterns such as trends, cycles, and spikes. The model sees those patterns alongside the colors used to draw them, so a simple change of palette can alter its visual representation even when the underlying signal is identical. In fact, the very features that respond to a change in the signal often respond to recoloring as well. We use palette augmentations to train a sparse autoencoder to separate these two sources of</p><p><strong>Tags:</strong> SAE, features, vision</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://arxiv.org/abs/2612.01593v1</guid>
-    </item>
-    <item>
-      <title>Polysemanticity Persists Across Layers: Multi-Concept Feature Descriptions for Vision Models</title>
-      <link>https://arxiv.org/abs/2612.02560v1</link>
-      <description><![CDATA[<p><strong>Authors:</strong> Koray Tekin, Oliver Eberle, Laura Kopf</p><p>Automated interpretability methods use natural-language descriptions to characterize the concepts encoded by neural network features. However, methods for vision models typically assign a single description to each neuron, without accounting for neuron polysemanticity, which refers to neurons encoding multiple, potentially unrelated concepts. Existing single-description approaches therefore can provide an incomplete account of polysemantic neurons. We introduce PRISM-V, an unsupervised, architec</p><p><strong>Tags:</strong> features, vision</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://arxiv.org/abs/2612.02560v1</guid>
-    </item>
-    <item>
-      <title>LensLapse: In-Browser Logit Lens for Interactive Exploration of Language Model Training Dynamics</title>
-      <link>https://arxiv.org/abs/2611.41539v1</link>
-      <description><![CDATA[<p><strong>Authors:</strong> Tatsuki Okada, Yusuke Sakai, Taro Watanabe</p><p>The logit lens is a standard mechanistic interpretability tool for inspecting a Transformer&#x27;s predictions across layers. However, existing logit lens tools typically focus on individual checkpoints rather than interactive exploration of a model&#x27;s training history. In this study, we introduce LensLapse, an open-source web application for interactive exploration of a model&#x27;s training history through token-level interpretability. Users can scrub a slider across public checkpoints from five model fa</p>]]></description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <guid>https://arxiv.org/abs/2611.41539v1</guid>
-    </item>
-    <item>
-      <title>Interpreting Driving World Models with Spatial Block-Sparse Features</title>
-      <link>https://arxiv.org/abs/2611.41523v1</link>
-      <description><![CDATA[<p><strong>Authors:</strong> Yide Tao, Yichen Liu, Weize Cai, Maple Shao, Matthew Willaton, et al.</p><p>Driving world models (DWMs) unify scene prediction and action generation, but their internal representations remain opaque. Dictionary-based mechanistic interpretability (MI), including Sparse Autoencoders (SAEs), can disentangle language-model activations into interpretable concepts. However, visual driving scenes lack standardised object and relational descriptions that can be linked consistently to dictionary units. We introduce Ego-centric Attributed Road Scene Graph (EARS-Graph), a traceabl</p><p><strong>Tags:</strong> SAE, features, vision</p>]]></description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <guid>https://arxiv.org/abs/2611.41523v1</guid>
-    </item>
-    <item>
-      <title>SteeringFrames: Innocuous Changes that Steer Multimodal Language Models</title>
-      <link>https://arxiv.org/abs/2611.40293v1</link>
-      <description><![CDATA[<p><strong>Authors:</strong> Sanzhar Bissenali, Raphi Kang, Georgia Gkioxari</p><p>Content Warning: this research paper includes hostile or harmful model outputs. Multimodal Large Language Models (MLLMs) extend LLMs to vision and audio, but these continuous input channels also expose them to adversarial attacks. We show that tools from mechanistic interpretability can be used to build targeted, innocuous perturbations that steer MLLM behavior. We introduce *SteeringFrames*, which encodes steering vectors into universal picture frames that change only an image&#x27;s border and into</p><p><strong>Tags:</strong> safety, steering, vision</p>]]></description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <guid>https://arxiv.org/abs/2611.40293v1</guid>
-    </item>
-    <item>
-      <title>Natural Language Dictionaries: Learning Interpretable Decompositions of LLM Behavior</title>
-      <link>https://arxiv.org/abs/2612.00242v1</link>
-      <description><![CDATA[<p><strong>Authors:</strong> Daniel Vennemeyer, Saptarshi Ghosh, Yidan Jin, Tommaso Giovannini, Tianyu Jiang</p><p>Large language model (LLM) research often treats broad behaviors such as sycophancy as a single unit. Yet responses that share a broad behavior can reflect separate underlying behaviors. One sycophantic response may agree with the user, while another praises them. These are more than differences in wording, since the model itself represents these behaviors separately. But splitting a broad behavior by hand may miss this internal structure, and methods such as PCA and sparse autoencoders (SAEs) p</p><p><strong>Tags:</strong> SAE</p>]]></description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <guid>https://arxiv.org/abs/2612.00242v1</guid>
     </item>
   </channel>
 </rss>
