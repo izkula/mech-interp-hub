@@ -1,6 +1,43 @@
 {
-  "lastUpdated": "2026-12-16",
+  "lastUpdated": "2026-12-17",
   "papers": [
+    {
+      "id": "arxiv-2612-26960v1",
+      "title": "Generative Artificial Intelligence",
+      "authors": "Rapha\u00ebl Milli\u00e8re, Cameron Buckner",
+      "date": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.26960v1",
+      "abstract": "This Element offers a philosophical analysis of generative artificial intelligence, with a focus on language models and their variants. Rather than meeting these systems with uncritical enthusiasm or blanket dismissal, we evaluate them against explicit criteria, drawing on three sources of evidence: facts about how generative models are built and trained, behavioral evidence about what they can and cannot do across tasks, and mechanistic evidence about the internal causal structures that produce",
+      "tags": [],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2612-25911v1",
+      "title": "Grounding One Object at a Time: History Heads Read Generated Boxes to Avoid Repeating Objects in Vision-Language Models",
+      "authors": "Yuya Masuda, Tatsuya Harada",
+      "date": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.25911v1",
+      "abstract": "Recent vision-language models (VLMs) ground all objects of a given category by writing bounding boxes as text, one box at a time. They have no explicit step for removing duplicates, such as non-maximum suppression. On images with many objects, they sometimes fail to stop and keep writing the same box. Mechanistic interpretability studies have found localization heads that read object locations from the image. But the image does not change during generation, and the same heads are used for every ",
+      "tags": [
+        "vision"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2612-27167v1",
+      "title": "Object-side Representation Engineering: Social Representations and their Function in Large Language Models",
+      "authors": "Jiaxing Wu, Wenqi Zhang, Yucheng Wang, Rui Lin, Guancheng Zhou, et al.",
+      "date": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.27167v1",
+      "abstract": "Large language models increasingly interact with humans and other AI agents, raising concerns for multi-agent safety. Yet little is known about how they internally represent their social counterparts and how such representations shape their behavior. We study social representations: a model's internal social impressions of other entities. We introduce object-side representation engineering (ORepE), which extracts linear directions in activation space that encode how models perceive a given objec",
+      "tags": [
+        "safety"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
     {
       "id": "arxiv-2612-22864v1",
       "title": "Interpretability (Propositional and Mechanistic) Needs Behavior",
