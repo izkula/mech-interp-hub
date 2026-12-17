@@ -5,9 +5,30 @@
     <link>https://izkula.github.io/cc</link>
     <description>Latest research in mechanistic interpretability - understanding how neural networks work internally</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://izkula.github.io/cc/feed.xml" rel="self" type="application/rss+xml"/>
 
+    <item>
+      <title>Generative Artificial Intelligence</title>
+      <link>https://arxiv.org/abs/2612.26960v1</link>
+      <description><![CDATA[<p><strong>Authors:</strong> Raphaël Millière, Cameron Buckner</p><p>This Element offers a philosophical analysis of generative artificial intelligence, with a focus on language models and their variants. Rather than meeting these systems with uncritical enthusiasm or blanket dismissal, we evaluate them against explicit criteria, drawing on three sources of evidence: facts about how generative models are built and trained, behavioral evidence about what they can and cannot do across tasks, and mechanistic evidence about the internal causal structures that produce</p>]]></description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.26960v1</guid>
+    </item>
+    <item>
+      <title>Grounding One Object at a Time: History Heads Read Generated Boxes to Avoid Repeating Objects in Vision-Language Models</title>
+      <link>https://arxiv.org/abs/2612.25911v1</link>
+      <description><![CDATA[<p><strong>Authors:</strong> Yuya Masuda, Tatsuya Harada</p><p>Recent vision-language models (VLMs) ground all objects of a given category by writing bounding boxes as text, one box at a time. They have no explicit step for removing duplicates, such as non-maximum suppression. On images with many objects, they sometimes fail to stop and keep writing the same box. Mechanistic interpretability studies have found localization heads that read object locations from the image. But the image does not change during generation, and the same heads are used for every </p><p><strong>Tags:</strong> vision</p>]]></description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.25911v1</guid>
+    </item>
+    <item>
+      <title>Object-side Representation Engineering: Social Representations and their Function in Large Language Models</title>
+      <link>https://arxiv.org/abs/2612.27167v1</link>
+      <description><![CDATA[<p><strong>Authors:</strong> Jiaxing Wu, Wenqi Zhang, Yucheng Wang, Rui Lin, Guancheng Zhou, et al.</p><p>Large language models increasingly interact with humans and other AI agents, raising concerns for multi-agent safety. Yet little is known about how they internally represent their social counterparts and how such representations shape their behavior. We study social representations: a model&#x27;s internal social impressions of other entities. We introduce object-side representation engineering (ORepE), which extracts linear directions in activation space that encode how models perceive a given objec</p><p><strong>Tags:</strong> safety</p>]]></description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.27167v1</guid>
+    </item>
     <item>
       <title>Interpretability (Propositional and Mechanistic) Needs Behavior</title>
       <link>https://arxiv.org/abs/2612.22864v1</link>
@@ -196,27 +217,6 @@
       <description><![CDATA[<p><strong>Authors:</strong> Kaixiang Shu</p><p>Across GPT-2 Small, Gemma-2-2B, and Llama-3.1-8B, replacing individual words in natural text induces layerwise hidden-state directions that generalize to unseen contexts (even sentences where those words never appear) and causally steer predictions. Building on this finding, we introduce the Counterfactual Lexical Basis (CLB), a zero-training, natively named coordinate system replacing train-then-label Sparse Autoencoders (SAEs). Using a frozen Transformer strictly in forward mode, a CLB separat</p><p><strong>Tags:</strong> SAE</p>]]></description>
       <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
       <guid>https://arxiv.org/abs/2612.09835v1</guid>
-    </item>
-    <item>
-      <title>PI-SAE: Aligning Sparse Autoencoders with Shape-Part Concepts for 3D Multimodal Foundation Models</title>
-      <link>https://arxiv.org/abs/2612.08557v1</link>
-      <description><![CDATA[<p><strong>Authors:</strong> Jie Ma, Yi Zhu</p><p>Pretrained 3D multimodal foundation models learn rich point-cloud representations, yet their internal representations remain largely opaque. Sparse autoencoders (SAEs) offer a promising approach to concept-level interpretation by decomposing dense representations into sparse latent directions. Although SAEs have been studied in language and 2D vision foundation models, their application to 3D multimodal foundation models remains largely unexplored. For 3D multimodal models, shape-part concepts s</p><p><strong>Tags:</strong> SAE, vision</p>]]></description>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://arxiv.org/abs/2612.08557v1</guid>
-    </item>
-    <item>
-      <title>Beyond Activation Snapshots: Interpreting Sparse Autoencoder Features through Natural Visual Trajectories</title>
-      <link>https://arxiv.org/abs/2612.09091v1</link>
-      <description><![CDATA[<p><strong>Authors:</strong> Jiayuan Zhang, Quanshi Zhang</p><p>Sparse autoencoders (SAEs) help interpret visual representations, but highly activating images often contain multiple correlated attributes, obscuring the meaning of individual features. We propose natural visual trajectories that reveal how image content changes with SAE responses within a shared context. Our key insight is that feature-related changes tend to recur across generations, while unrelated changes vary. We exploit this consistency by searching a pretrained diffusion model for images</p><p><strong>Tags:</strong> SAE, features, vision</p>]]></description>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://arxiv.org/abs/2612.09091v1</guid>
-    </item>
-    <item>
-      <title>Personas Encode Attitudes, Demographics Encode Attributes: Probing Language Model Representations of Survey Respondents</title>
-      <link>https://arxiv.org/abs/2612.09065v1</link>
-      <description><![CDATA[<p><strong>Authors:</strong> Mao Li</p><p>Researchers ask a large language model to answer a survey as a particular person, giving it either the person&#x27;s demographic attributes or a narrative persona built from the person&#x27;s social media posts. Prior work finds models answer more accurately with the persona than with demographic attributes. To understand why, we ask what each makes the model represent. For 895 Ipsos survey respondents with self-reported answers and Twitter accounts, we give Gemma-3-27B their demographic attributes, a per</p><p><strong>Tags:</strong> probing, survey</p>]]></description>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://arxiv.org/abs/2612.09065v1</guid>
     </item>
   </channel>
 </rss>
