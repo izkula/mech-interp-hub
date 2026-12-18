@@ -1,6 +1,71 @@
 {
-  "lastUpdated": "2026-12-17",
+  "lastUpdated": "2026-12-18",
   "papers": [
+    {
+      "id": "arxiv-2612-29416v1",
+      "title": "Executable annotations of SAE features",
+      "authors": "Aditya N. Singh",
+      "date": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.29416v1",
+      "abstract": "Sparse autoencoder (SAE) features are used in practice through their descriptions. While features fire at a prevalence of $10^{-4}$, LLM descriptions are evaluated on balanced accuracy. Rescored at natural prevalence, descriptions collapse to 0.01-0.05 $F_1$ and describe concepts that are 40-200$\\times$ more prevalent than the feature. In this work, we show that annotating a feature is equivalent to learning a Boolean function over the one-hot encoding of a token and its context. We annotate eve",
+      "tags": [
+        "SAE",
+        "features"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2612-28320v1",
+      "title": "Where Does the Alignment Lie? What Language Models and Reading Brains Actually Share",
+      "authors": "Maria K. Tzevelekou, Alexandros Barmperis, George K. Matsopoulos",
+      "date": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.28320v1",
+      "abstract": "Language models can predict neural activity recorded during reading, and this is frequently interpreted as evidence that models and human brains process language in similar ways. However, prediction alone does not explain what is being shared. We therefore ask which model features are responsible for this predictive alignment, testing the question at the word level where semantic effects can be distinguished from sentence-level topic. We evaluate Pythia and Gemma-3 against word-level EEG recorde",
+      "tags": [
+        "features",
+        "safety"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2612-28526v1",
+      "title": "Interpretable backdoor detection using sparse concept representations",
+      "authors": "Eirik Reiestad, Jacob Lysn\u00e6s-Larsen, Inga Str\u00fcmke",
+      "date": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.28526v1",
+      "abstract": "Inference-time backdoor detection methods aim to identify model inputs that contain a hidden trigger. However, few explain why an input is flagged as poisoned. Without such explanations, the detector's decisions are difficult to audit, contest, and learn from. To address this, we propose VARDE (Verdict Attribution via Representation DEcomposition), a backdoor detection method that uses human-interpretable concepts. VARDE transforms the activations into such concepts using a sparse autoencoder at",
+      "tags": [
+        "SAE"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2612-29082v1",
+      "title": "Specific or Generic? Localising Order Effects in LLM Judgements Across Two Cognitive Paradigms",
+      "authors": "Sagar Uprety, Amit Kumar Jaiswal, Prayag Tiwari, Haiming Liu, Dawei Song",
+      "date": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.29082v1",
+      "abstract": "Large Language Models are reported to reproduce human cognitive biases, but far less is known about how. We study this question through order effects: cases where a judgement changes when the same information is presented in a different order. A model whose behaviour matches a human order effect may be computing something like the human mechanism, or may simply be exhibiting a generic order effect unrelated to it. We examine two independent paradigms: Tversky and Gati's similarity judgements, wh",
+      "tags": [],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2612-28147v1",
+      "title": "Ungrounded Spans and Unverified Claims: Auditing and Aligning Explain-then-Decide Models for Partial Audio Deepfake Detection",
+      "authors": "Yunlong Wang, Zengqiang Shang, Li Wang, Pengyuan Zhang",
+      "date": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.28147v1",
+      "abstract": "Standard metrics for partial speech deepfake detection do not assess whether models can recognize a mismatch between reported and actual edit locations. We audited two explain-then-decide audio-language models, VeriSpoof and ThinkOmni. Linear probes distinguished edited from unedited regions using final-layer audio-token representations. Yet on PartialSpoof, even when the first edit lasting at least 200 ms began after 150 ms, over 91% of timestamped reports placed the first edit onset within 50 ",
+      "tags": [
+        "probing"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
     {
       "id": "arxiv-2612-26960v1",
       "title": "Generative Artificial Intelligence",
@@ -34,6 +99,20 @@
       "abstract": "Large language models increasingly interact with humans and other AI agents, raising concerns for multi-agent safety. Yet little is known about how they internally represent their social counterparts and how such representations shape their behavior. We study social representations: a model's internal social impressions of other entities. We introduce object-side representation engineering (ORepE), which extracts linear directions in activation space that encode how models perceive a given objec",
       "tags": [
         "safety"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2612-27330v1",
+      "title": "SAEarth: Interpreting Earth Embeddings with Sparse Representations and LLM Agents",
+      "authors": "Wenrui Xu, Gabriel Agostini, Joshua Blumenstock, Lu Liang, Emma Pierson",
+      "date": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.27330v1",
+      "abstract": "Earth embeddings encode rich geospatial information, but their dimensions are not interpretable, hampering downstream applications. Here, we translate Earth embeddings into interpretable, sparse representations by (1) training a sparse autoencoder on the embeddings and (2) developing an agentic approach to describe each sparse dimension from satellite imagery (e.g., fields crossed by \"dark, winding hedgerows\"). We show, on two widely used Earth embeddings (AlphaEarth and TESSERA), that our spars",
+      "tags": [
+        "SAE",
+        "vision"
       ],
       "source": "arXiv",
       "featured": false
@@ -2307,6 +2386,20 @@
       "abstract": "Histopathology foundation models learn rich embedding representations, but their internal structure remains difficult to inspect. Concept-level interpretability is particularly relevant in computational pathology because pathologists reason through recurring morphological and tissue-level patterns, including tissue architecture, cellular morphology, staining variation, and artifacts. In this work, we investigate whether sparse autoencoders (SAEs) can decompose embeddings from histopathology foun",
       "tags": [
         "SAE"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2612-27275v1",
+      "title": "Monosemantic Retrieval",
+      "authors": "Aishik Nagar, Bryan Wilder",
+      "date": "2026-10-29",
+      "url": "https://arxiv.org/abs/2612.27275v1",
+      "abstract": "A retrieval system fundamentally pairs a representation method with a similarity metric that compares them to retrieve relevant documents. Polysemanticity in LLMs is a representational constraint for such systems, leaving the features of the relevant documents superpositioned with others that may not be relevant to the query. At the same time, cosine similarity in high dimensions of the embeddings dilutes the weight of components that decide nuanced relevance during retrieval. Interpretability r",
+      "tags": [
+        "superposition",
+        "features"
       ],
       "source": "arXiv",
       "featured": false
