@@ -5,9 +5,86 @@
     <link>https://izkula.github.io/cc</link>
     <description>Latest research in mechanistic interpretability - understanding how neural networks work internally</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://izkula.github.io/cc/feed.xml" rel="self" type="application/rss+xml"/>
 
+    <item>
+      <title>Revisiting and Expanding Circuit Overlap Metrics via a Compositional Penguins Task</title>
+      <link>https://arxiv.org/abs/2612.35319v1</link>
+      <description><![CDATA[<p><strong>Authors:</strong> Daniel Palamarchuk, Zhongzheng Xu, Sarah Wiegreffe</p><p>Understanding whether large language models (LLMs) reuse circuit components/mechanisms across tasks is a central question in mechanistic interpretability. However, circuit overlap does not always predict the ability for one task to perform another, known as cross-task faithfulness (CTF), and comparisons across disparate tasks obscure whether this discrepancy reflects differences between task families, between tasks within a family, or variants of the same task. We introduce a novel penguin track</p><p><strong>Tags:</strong> circuits</p>]]></description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.35319v1</guid>
+    </item>
+    <item>
+      <title>Reconstruct What Matters: Representation Cleaning for Sparse Autoencoders</title>
+      <link>https://arxiv.org/abs/2612.35258v1</link>
+      <description><![CDATA[<p><strong>Authors:</strong> Robin Hesse, Amin Parchami-Araghi, Umut Kaan Kavaklı, Bernt Schiele</p><p>Mechanistic interpretability aims to uncover how deep neural networks (DNNs) represent and process information, for example, by mapping neural representations to semantically meaningful concepts. In this context, sparse autoencoders (SAEs) have emerged as popular tools for learning more monosemantic features by reconstructing neural activations as sparse combinations of features. While the resulting features can be more interpretable, the reconstruction objective does not consider how the downst</p><p><strong>Tags:</strong> SAE, features</p>]]></description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.35258v1</guid>
+    </item>
+    <item>
+      <title>Are Feature Discovery Algorithms Geometrically Biased?</title>
+      <link>https://arxiv.org/abs/2612.35140v1</link>
+      <description><![CDATA[<p><strong>Authors:</strong> Se Eun Choi, Paul Breiding</p><p>When feature discovery algorithms in mechanistic interpretability decompose neural activations, does the recovered geometry reflect the structure learned by the network or the geometric preferences of the algorithm? We study this question in synthetic configurations with known features, explore known feature discovery failures, and connect our findings to the condition number of join decompositions by Breiding-Vannieuwenhoven. Our experiments are guided by the geometry of that condition number. </p><p><strong>Tags:</strong> features</p>]]></description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.35140v1</guid>
+    </item>
+    <item>
+      <title>Mechanistic interpretability of a Gray--Scott emulator with sparse autoencoders</title>
+      <link>https://arxiv.org/abs/2612.34948v1</link>
+      <description><![CDATA[<p><strong>Authors:</strong> Simone Ciarella, Federica Riti</p><p>Neural networks can reproduce complex physical dynamics, but how they represent these dynamics internally is usually unknown. Sparse autoencoders (SAEs) address this by rewriting the activations of a network as a sum of a few features, each of which can be interpreted and tested on its own. We apply this approach to a convolutional emulator of the Gray--Scott reaction--diffusion model, which predicts the state of the system 100 simulation steps ahead. An SAE trained on the last layer of the emul</p><p><strong>Tags:</strong> SAE, features, reasoning</p>]]></description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.34948v1</guid>
+    </item>
+    <item>
+      <title>CoSAE: Teaching Sparse Autoencoders a Trick for Semantic Consistency</title>
+      <link>https://arxiv.org/abs/2612.34516v1</link>
+      <description><![CDATA[<p><strong>Authors:</strong> Eyad Alshami, Ada Görgün, Robin Hesse, Jonas Fischer, Wolfgang Stammer, et al.</p><p>Sparse autoencoders (SAEs) learn sparse decompositions of neural network activations through reconstruction and sparsity objectives, supporting concept discovery, model interpretation, and steering through feature interventions. A common limitation of SAEs is that they can learn different codes for semantically related regions. To account for this problem, we introduce Consistent SAE (CoSAE), which augments patch-level SAE training with a semantic contrastive objective. Using patch affinities fr</p><p><strong>Tags:</strong> SAE, features, steering</p>]]></description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.34516v1</guid>
+    </item>
+    <item>
+      <title>NetPilot: A Tool-Augmented LLM Agent for Gate-Level Netlist Analysis and Transformation</title>
+      <link>https://arxiv.org/abs/2612.35246v1</link>
+      <description><![CDATA[<p><strong>Authors:</strong> Yonghao Wang, Zebang Zhou, Yutao Wang, Chengxi Li</p><p>Large language models (LLMs) have demonstrated considerable potential in automating complex engineering tasks through natural language interaction and tool-assisted reasoning. However, applying LLM-based agents to electronic design automation (EDA) remains challenging due to the structural complexity of gate-level netlists, the need for precise circuit manipulation, and the dependencies among multi-step instructions. In this work, we present a tool-augmented LLM agent for netlist question answer</p><p><strong>Tags:</strong> circuits, reasoning</p>]]></description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.35246v1</guid>
+    </item>
+    <item>
+      <title>Beyond Visual Recognition: Image-Defined Traversal in Vision-Language Models</title>
+      <link>https://arxiv.org/abs/2612.33940v1</link>
+      <description><![CDATA[<p><strong>Authors:</strong> Clara Petrova, Marin Soljačić</p><p>We investigate image-defined traversal through tasks that vary in how readily their visual instructions can be verbalized and how far their processing orders depart from conventional spatial traversal. Our behavioral tasks range from glyph-conditioned branching to visual-key retrieval, symbolic traversal, and non-raster processing of natural-image grids. In behavioral evaluations, Gemini 3.1 Pro exhibits traversal failures despite strong recognition of individual visual elements. Mechanistic exp</p><p><strong>Tags:</strong> vision</p>]]></description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.33940v1</guid>
+    </item>
+    <item>
+      <title>Graph2Rule: Learning Behavioral Rules from Transformer Computation Graphs</title>
+      <link>https://arxiv.org/abs/2612.35501v1</link>
+      <description><![CDATA[<p><strong>Authors:</strong> Homaira Huda Shomee, Dong Cao, Sourav Medya</p><p>Large language models (LLMs) exhibit distinct internal computation patterns across different input types, yet these patterns remain difficult to characterize due to complex interactions among distributed attention heads and feed-forward neurons. Our goal is to understand whether these component interactions contain behavior-specific patterns and whether these patterns can be expressed in an interpretable form. To achieve this, we propose Graph2Rule, a framework to represent the computation of a </p><p><strong>Tags:</strong> attention</p>]]></description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.35501v1</guid>
+    </item>
+    <item>
+      <title>Towards Scalable Discovery and Explanation of Sparse Neurons That Shape Model Behavior</title>
+      <link>https://arxiv.org/abs/2612.31979v1</link>
+      <description><![CDATA[<p><strong>Authors:</strong> Yuejia Li, Chenhao Yang, Xiyuan Yang</p><p>Fine-tuning is widely used to adapt large language models to specific domains and downstream tasks. Yet even fine-tuning on seemingly benign data can induce unexpected behaviors in settings unrelated to the training task. Existing mechanistic approaches typically characterize these behavioral shifts using coarse layer-wise residual vectors or rely on costly sparse autoencoders trained separately for each checkpoint. An open question is whether these unintended side effects can be localized, cont</p><p><strong>Tags:</strong> SAE</p>]]></description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.31979v1</guid>
+    </item>
+    <item>
+      <title>A Neuron Is Not a Feature, and a Feature Has No Edge: Building Elements in One Block of FLUX.2</title>
+      <link>https://arxiv.org/abs/2612.31026v1</link>
+      <description><![CDATA[<p><strong>Authors:</strong> Daniel Koehler</p><p>Whether the hidden neurons of a large network can be read one by one is disputed: one account, superposition, holds that features are directions shared among polysemantic neurons, another that most neurons have one job. We put both to the native MLP neurons of an image generator, FLUX.2 [dev], in one early block, with a building element that can be marked in the image from outside the model: the chimney. Read from its strongest images, a neuron looks like a chimney neuron; counted from 503 marke</p><p><strong>Tags:</strong> superposition, features, vision</p>]]></description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.31026v1</guid>
+    </item>
+    <item>
+      <title>EditForensics: Detection and Extraction of Edits in LLMs</title>
+      <link>https://arxiv.org/abs/2612.30760v1</link>
+      <description><![CDATA[<p><strong>Authors:</strong> Tommaso Paladini, Marc Damie, Federico Mazzone, Andrea Continella, Thijs van Ede</p><p>As Large Language Models (LLMs) are increasingly trusted by users and companies, and employed in automated pipelines, undisclosed modifications to their parameters can have serious consequences. In particular, recent model editing techniques enable low-cost, targeted modifications to an LLM&#x27;s behavior, making them an attractive mechanism for injecting misinformation or triggering targeted outputs upon specific queries. Existing countermeasures rely on prior knowledge about the editing process th</p><p><strong>Tags:</strong> editing</p>]]></description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.30760v1</guid>
+    </item>
     <item>
       <title>Executable annotations of SAE features</title>
       <link>https://arxiv.org/abs/2612.29416v1</link>
@@ -140,83 +217,6 @@
       <description><![CDATA[<p><strong>Authors:</strong> Vanessa Hadid, Antoine Bellemare-Pépin, Thomas L. Griffiths, Karim Jerbi</p><p>AI systems are increasingly succeeding on tests of mathematics, reasoning and creativity, while the urgent need to understand their behaviour is driving advances in mechanistic interpretability. This convergence creates an opportunity for behavioural science and cognitive neuroscience. A high score records an outcome, but does not by itself reveal the process that generated it, as identical solutions may arise through different routes. We argue that by combining tools for probing model computati</p><p><strong>Tags:</strong> probing, reasoning</p>]]></description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
       <guid>https://arxiv.org/abs/2612.19611v1</guid>
-    </item>
-    <item>
-      <title>Towards Traceable Reasoning for MLLM-based Segmentation via Sparse Circuit Attribution</title>
-      <link>https://arxiv.org/abs/2612.19760v1</link>
-      <description><![CDATA[<p><strong>Authors:</strong> Zhenyu Lu, Liupeng Li, Haoqian Kang, Ying Luo, Ke Chen, et al.</p><p>While Multimodal Large Language Models (MLLMs) demonstrate strong reasoning through explicit chains of thought, their textual rationales remain weakly connected to dense perception, making it difficult to determine how reasoning contributes to spatial localization. Existing reasoning segmentation methods either rely on opaque latent alignment or generate CoT rationales without an explicit link to mask prediction. We propose Spark-Seg, a traceable reasoning framework that discovers task-aware spa</p><p><strong>Tags:</strong> circuits, safety, vision, reasoning</p>]]></description>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://arxiv.org/abs/2612.19760v1</guid>
-    </item>
-    <item>
-      <title>MechAudit: Mechanistic Auditing of Gender Bias in AI-assisted Asylum Adjudication using Sparse Autoencoders</title>
-      <link>https://arxiv.org/abs/2612.18756v1</link>
-      <description><![CDATA[<p><strong>Authors:</strong> Strahinja Klem, Stergios Aidinlis, Noura Al Moubayed</p><p>The integration of automated processing systems into asylum adjudication introduces severe risks of embedding historical prejudices within algorithmic &quot;black boxes&quot;. Whilst existing mitigation strategies attempt to mask protected characteristics, they frequently fail to disentangle highly non-linear biases from predictive outcomes, leaving vulnerable applicants at risk of procedural harm. To overcome the auditing limitations of current methods, we introduce Mechanistic Interpretability to AI-ass</p><p><strong>Tags:</strong> SAE</p>]]></description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://arxiv.org/abs/2612.18756v1</guid>
-    </item>
-    <item>
-      <title>A Two-Axis Evaluation Metric for Trustworthiness in Sparse Autoencoders for Mechanistic Interpretability</title>
-      <link>https://arxiv.org/abs/2612.18644v1</link>
-      <description><![CDATA[<p><strong>Authors:</strong> Bill Kay, Bhaskarjit Sarmah, Stefano Pasquali</p><p>Sparse autoencoders (SAEs) supply \emph{reason-codes}: the justifications an agentic system attaches to an automated decision, which in regulated settings a model-risk analyst must validate. Current U.S.\ model-risk guidance asks for \emph{interpretability measures} in validation and concedes that a deployer may never receive the vendor&#x27;s code, data, or methodology. We make two axes of reason-code trustworthiness operational and \emph{source-free}, needing no ground-truth feature dictionary. Axi</p><p><strong>Tags:</strong> SAE, features</p>]]></description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://arxiv.org/abs/2612.18644v1</guid>
-    </item>
-    <item>
-      <title>Where Does 4-Bit Quantization Break the Safety of Vision-Language Models?</title>
-      <link>https://arxiv.org/abs/2612.17862v1</link>
-      <description><![CDATA[<p><strong>Authors:</strong> Oitijhya Hoque, Tasinul Islam Ahon, Sheikh Azizul Hakim</p><p>Vision-language models (VLMs) are widely deployed with 4-bit weights to satisfy memory constraints, but their safety is typically evaluated on unquantized 16-bit models. We investigate whether 4-bit quantization degrades visual representations or the language backbone&#x27;s refusal mechanisms, and identify which multimodal inputs are most susceptible to failure. Across four VLMs and two safety benchmarks, post-training 4-bit methods (FP4, NF4, AWQ, and GPTQ) significantly increase unsafe response ra</p><p><strong>Tags:</strong> safety, vision</p>]]></description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://arxiv.org/abs/2612.17862v1</guid>
-    </item>
-    <item>
-      <title>To Be or Not To Be: Mutually Exclusive Features in Language Models</title>
-      <link>https://arxiv.org/abs/2612.19410v1</link>
-      <description><![CDATA[<p><strong>Authors:</strong> Cameron McNamee, Hadas Orgad, Gaia Grosso, Naomi Saphra, Demba Ba</p><p>Sparse autoencoders have become a widespread tool for discovering interpretable and causally relevant features in language models. Standard practice treats these features in isolation, leaving the structure of their relationships unexplored. We study these relationships through feature co-activation graphs, focusing on a particular suppressive relationship that we call mutual exclusivity: features that occur in similar contexts but not together. Across a wide range of models varying in size, we </p><p><strong>Tags:</strong> SAE, features</p>]]></description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://arxiv.org/abs/2612.19410v1</guid>
-    </item>
-    <item>
-      <title>Opening the Black-Box Operator: Mechanistic Interpretability for LLM-Driven Algorithm Design</title>
-      <link>https://arxiv.org/abs/2612.16837v1</link>
-      <description><![CDATA[<p><strong>Authors:</strong> Niki van Stein</p><p>Large language models made it possible to design metaheuristics automatically. These automated algorithm design methods use these language models as a black-box variation operator. Unlike classical evolutionary operators, we do not know what information it uses or how to control it. In this work, we open this operator with mechanistic interpretability, reading and editing the model&#x27;s activations while it generates optimization heuristics. We investigate what it knows, what it listens to and how </p>]]></description>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://arxiv.org/abs/2612.16837v1</guid>
-    </item>
-    <item>
-      <title>Linguistic and Orientation Anchoring: Diagnosing VLM Failures in Fine-Grained Visual Matching</title>
-      <link>https://arxiv.org/abs/2612.16273v1</link>
-      <description><![CDATA[<p><strong>Authors:</strong> Shuyue Feng, Cedric Caremel, Shintaro Shiba, Yoshihiro Kawahara</p><p>Vision-language models (VLMs) excel across many multimodal tasks but still struggle with fine-grained visual comparison. Prior work attributes this weakness to linguistic anchoring: models map visual tokens to interpretable linguistic representations and reason in the linguistic space, potentially overlooking details that are difficult to verbalize. We first analyze frontier proprietary VLMs on paired matching. We select these latest and most capable models to determine whether the problem persi</p><p><strong>Tags:</strong> vision</p>]]></description>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://arxiv.org/abs/2612.16273v1</guid>
-    </item>
-    <item>
-      <title>Can we intervene in a Deep Learning Weather Prediction Model? --- Opportunities and Perspectives</title>
-      <link>https://arxiv.org/abs/2612.16160v1</link>
-      <description><![CDATA[<p><strong>Authors:</strong> Philine L. Bommer, Marlene Kretschmer, Anna Hedström, Emma Kasteleyn, Ana Lucic, et al.</p><p>Deep learning weather prediction (DLWP) models achieve competitive global skill compared to numerical weather prediction, yet their opacity limits verification of underlying physical dynamics. Explainable AI techniques, such as Integrated Gradients, approximate input-output sensitivities or partial gradients without revealing internal concepts or enabling internal model adaptation. In contrast, mechanistic interpretability research on large language models uses linear probes to read out internal</p><p><strong>Tags:</strong> probing</p>]]></description>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://arxiv.org/abs/2612.16160v1</guid>
-    </item>
-    <item>
-      <title>Natural Emergence of Cross-Modal Features in VLM Residual Streams</title>
-      <link>https://arxiv.org/abs/2612.17128v1</link>
-      <description><![CDATA[<p><strong>Authors:</strong> Zelal Çiçek Taçyıldız Öztürk, Ruben Härle, Antonia Wüst, Kristian Kersting</p><p>Vision-language models process image and text tokens in a shared residual stream, raising the question of whether multimodal concepts are also encoded in the same internal direction across both modalities. We show that this is actually the case by demonstrating that standard Top-K reconstruction-only sparse autoencoders recover cross-modal features selective for the same object category in image patches and caption tokens. To identify and evaluate these features, we introduce an annotation-groun</p><p><strong>Tags:</strong> SAE, features, vision</p>]]></description>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://arxiv.org/abs/2612.17128v1</guid>
-    </item>
-    <item>
-      <title>CAFE: Cost-efficient Agentic Explanation of SAE Features via Stagnation-aware Early Stopping</title>
-      <link>https://arxiv.org/abs/2612.17119v1</link>
-      <description><![CDATA[<p><strong>Authors:</strong> Jiaojiao Han, Zhenjie Wan, Xiujin Liu, Jinman Zhao, Minghao Guo, et al.</p><p>Sparse Autoencoders (SAEs) have improved the interpretability of large language models (LLMs) by decomposing dense representations into sparse features, but explaining these features remains a significant challenge. Recent agentic explainers tackle this problem by iterative hypothesis refinement and activation-based tests. However, refinement can continue even when additional tests yield only marginal improvements, resulting in substantial token consumption. To address this inefficiency, we prop</p><p><strong>Tags:</strong> SAE, features</p>]]></description>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://arxiv.org/abs/2612.17119v1</guid>
-    </item>
-    <item>
-      <title>Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models</title>
-      <link>https://arxiv.org/abs/2612.13645v1</link>
-      <description><![CDATA[<p><strong>Authors:</strong> Sweta Jena, Shruthi Muthukumar, Adithya Casichetty Addepalli, Likhit Bhogadi, Ronit Jalihal, et al.</p><p>Vision Language Action (VLA) models map multimodal inputs to robot actions, yet their interpretability remains critically underexplored (unlike in LLMs and VLMs) despite the direct physical consequences of failures. Furthermore, the scarcity of robotics data constrains conventional interpretability methods. We address both challenges via inference-time steering. We apply a Sparse Autoencoder (SAE) based steering method that operates directly on weight vectors rather than activations, disentangli</p><p><strong>Tags:</strong> SAE, steering, vision</p>]]></description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://arxiv.org/abs/2612.13645v1</guid>
     </item>
   </channel>
 </rss>
