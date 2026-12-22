@@ -1,6 +1,157 @@
 {
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-22",
   "papers": [
+    {
+      "id": "arxiv-2612-35319v1",
+      "title": "Revisiting and Expanding Circuit Overlap Metrics via a Compositional Penguins Task",
+      "authors": "Daniel Palamarchuk, Zhongzheng Xu, Sarah Wiegreffe",
+      "date": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.35319v1",
+      "abstract": "Understanding whether large language models (LLMs) reuse circuit components/mechanisms across tasks is a central question in mechanistic interpretability. However, circuit overlap does not always predict the ability for one task to perform another, known as cross-task faithfulness (CTF), and comparisons across disparate tasks obscure whether this discrepancy reflects differences between task families, between tasks within a family, or variants of the same task. We introduce a novel penguin track",
+      "tags": [
+        "circuits"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2612-35258v1",
+      "title": "Reconstruct What Matters: Representation Cleaning for Sparse Autoencoders",
+      "authors": "Robin Hesse, Amin Parchami-Araghi, Umut Kaan Kavakl\u0131, Bernt Schiele",
+      "date": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.35258v1",
+      "abstract": "Mechanistic interpretability aims to uncover how deep neural networks (DNNs) represent and process information, for example, by mapping neural representations to semantically meaningful concepts. In this context, sparse autoencoders (SAEs) have emerged as popular tools for learning more monosemantic features by reconstructing neural activations as sparse combinations of features. While the resulting features can be more interpretable, the reconstruction objective does not consider how the downst",
+      "tags": [
+        "SAE",
+        "features"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2612-35140v1",
+      "title": "Are Feature Discovery Algorithms Geometrically Biased?",
+      "authors": "Se Eun Choi, Paul Breiding",
+      "date": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.35140v1",
+      "abstract": "When feature discovery algorithms in mechanistic interpretability decompose neural activations, does the recovered geometry reflect the structure learned by the network or the geometric preferences of the algorithm? We study this question in synthetic configurations with known features, explore known feature discovery failures, and connect our findings to the condition number of join decompositions by Breiding-Vannieuwenhoven. Our experiments are guided by the geometry of that condition number. ",
+      "tags": [
+        "features"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2612-34948v1",
+      "title": "Mechanistic interpretability of a Gray--Scott emulator with sparse autoencoders",
+      "authors": "Simone Ciarella, Federica Riti",
+      "date": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.34948v1",
+      "abstract": "Neural networks can reproduce complex physical dynamics, but how they represent these dynamics internally is usually unknown. Sparse autoencoders (SAEs) address this by rewriting the activations of a network as a sum of a few features, each of which can be interpreted and tested on its own. We apply this approach to a convolutional emulator of the Gray--Scott reaction--diffusion model, which predicts the state of the system 100 simulation steps ahead. An SAE trained on the last layer of the emul",
+      "tags": [
+        "SAE",
+        "features",
+        "reasoning"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2612-34516v1",
+      "title": "CoSAE: Teaching Sparse Autoencoders a Trick for Semantic Consistency",
+      "authors": "Eyad Alshami, Ada G\u00f6rg\u00fcn, Robin Hesse, Jonas Fischer, Wolfgang Stammer, et al.",
+      "date": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.34516v1",
+      "abstract": "Sparse autoencoders (SAEs) learn sparse decompositions of neural network activations through reconstruction and sparsity objectives, supporting concept discovery, model interpretation, and steering through feature interventions. A common limitation of SAEs is that they can learn different codes for semantically related regions. To account for this problem, we introduce Consistent SAE (CoSAE), which augments patch-level SAE training with a semantic contrastive objective. Using patch affinities fr",
+      "tags": [
+        "SAE",
+        "features",
+        "steering"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2612-35246v1",
+      "title": "NetPilot: A Tool-Augmented LLM Agent for Gate-Level Netlist Analysis and Transformation",
+      "authors": "Yonghao Wang, Zebang Zhou, Yutao Wang, Chengxi Li",
+      "date": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.35246v1",
+      "abstract": "Large language models (LLMs) have demonstrated considerable potential in automating complex engineering tasks through natural language interaction and tool-assisted reasoning. However, applying LLM-based agents to electronic design automation (EDA) remains challenging due to the structural complexity of gate-level netlists, the need for precise circuit manipulation, and the dependencies among multi-step instructions. In this work, we present a tool-augmented LLM agent for netlist question answer",
+      "tags": [
+        "circuits",
+        "reasoning"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2612-33940v1",
+      "title": "Beyond Visual Recognition: Image-Defined Traversal in Vision-Language Models",
+      "authors": "Clara Petrova, Marin Solja\u010di\u0107",
+      "date": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.33940v1",
+      "abstract": "We investigate image-defined traversal through tasks that vary in how readily their visual instructions can be verbalized and how far their processing orders depart from conventional spatial traversal. Our behavioral tasks range from glyph-conditioned branching to visual-key retrieval, symbolic traversal, and non-raster processing of natural-image grids. In behavioral evaluations, Gemini 3.1 Pro exhibits traversal failures despite strong recognition of individual visual elements. Mechanistic exp",
+      "tags": [
+        "vision"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2612-35501v1",
+      "title": "Graph2Rule: Learning Behavioral Rules from Transformer Computation Graphs",
+      "authors": "Homaira Huda Shomee, Dong Cao, Sourav Medya",
+      "date": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.35501v1",
+      "abstract": "Large language models (LLMs) exhibit distinct internal computation patterns across different input types, yet these patterns remain difficult to characterize due to complex interactions among distributed attention heads and feed-forward neurons. Our goal is to understand whether these component interactions contain behavior-specific patterns and whether these patterns can be expressed in an interpretable form. To achieve this, we propose Graph2Rule, a framework to represent the computation of a ",
+      "tags": [
+        "attention"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2612-31979v1",
+      "title": "Towards Scalable Discovery and Explanation of Sparse Neurons That Shape Model Behavior",
+      "authors": "Yuejia Li, Chenhao Yang, Xiyuan Yang",
+      "date": "2026-12-19",
+      "url": "https://arxiv.org/abs/2612.31979v1",
+      "abstract": "Fine-tuning is widely used to adapt large language models to specific domains and downstream tasks. Yet even fine-tuning on seemingly benign data can induce unexpected behaviors in settings unrelated to the training task. Existing mechanistic approaches typically characterize these behavioral shifts using coarse layer-wise residual vectors or rely on costly sparse autoencoders trained separately for each checkpoint. An open question is whether these unintended side effects can be localized, cont",
+      "tags": [
+        "SAE"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2612-31026v1",
+      "title": "A Neuron Is Not a Feature, and a Feature Has No Edge: Building Elements in One Block of FLUX.2",
+      "authors": "Daniel Koehler",
+      "date": "2026-12-18",
+      "url": "https://arxiv.org/abs/2612.31026v1",
+      "abstract": "Whether the hidden neurons of a large network can be read one by one is disputed: one account, superposition, holds that features are directions shared among polysemantic neurons, another that most neurons have one job. We put both to the native MLP neurons of an image generator, FLUX.2 [dev], in one early block, with a building element that can be marked in the image from outside the model: the chimney. Read from its strongest images, a neuron looks like a chimney neuron; counted from 503 marke",
+      "tags": [
+        "superposition",
+        "features",
+        "vision"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2612-30760v1",
+      "title": "EditForensics: Detection and Extraction of Edits in LLMs",
+      "authors": "Tommaso Paladini, Marc Damie, Federico Mazzone, Andrea Continella, Thijs van Ede",
+      "date": "2026-12-18",
+      "url": "https://arxiv.org/abs/2612.30760v1",
+      "abstract": "As Large Language Models (LLMs) are increasingly trusted by users and companies, and employed in automated pipelines, undisclosed modifications to their parameters can have serious consequences. In particular, recent model editing techniques enable low-cost, targeted modifications to an LLM's behavior, making them an attractive mechanism for injecting misinformation or triggering targeted outputs upon specific queries. Existing countermeasures rely on prior knowledge about the editing process th",
+      "tags": [
+        "editing"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
     {
       "id": "arxiv-2612-29416v1",
       "title": "Executable annotations of SAE features",
@@ -890,6 +1041,21 @@
       "url": "https://arxiv.org/abs/2611.38168v1",
       "abstract": "The mechanistic interpretability of Recurrent Neural Networks (RNNs) executing exact algorithmic tasks remains challenging, as continuous latent spaces typically entangle logic within approximate, non-convex manifolds. We study continuous binary addition with carry using a minimal RNN with hyperbolic tangent activation. Introducing a saturated penalty---the repulsive dead-zone loss---on datasets of 256, 64, and even 16 additions, we show that the optimization landscape abruptly undergoes a topol",
       "tags": [],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2611-36917v3",
+      "title": "Which State Should Prediction Read? A Mechanistic Analysis of State-Prediction Separation",
+      "authors": "Ryan Kim",
+      "date": "2026-11-27",
+      "url": "https://arxiv.org/abs/2611.36917v3",
+      "abstract": "Each hidden state in a decoder-only Transformer stores context for later tokens and predicts the next token. To isolate these roles, we split them into separate-weight towers and trace how information flows between them. Attention patterns, head ablations, activation patching, and linear probes reveal a clear division of labor: the state tower retains each position's previous token through its final layer, while the prediction tower matches against distant, late-layer state. We therefore introdu",
+      "tags": [
+        "probing",
+        "attention",
+        "vision"
+      ],
       "source": "arXiv",
       "featured": false
     },
@@ -1980,6 +2146,22 @@
         "SAE",
         "features",
         "probing"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2612-30747v1",
+      "title": "BiasBreakers@CC-MMD 2026: Token-Level Graph Reasoning for Single-Culture Misogynous Meme Detection",
+      "authors": "Supriya Chanda, Nilendu Adhikary, Sukomal Pal",
+      "date": "2026-11-04",
+      "url": "https://arxiv.org/abs/2612.30747v1",
+      "abstract": "The increasing spread of harmful memes on social media has made automatic misogyny detection an important challenge due to implicit semantics, sarcasm, and visual-textual interactions. In this paper, team BiasBreakers presents a lightweight multimodal framework for misogynistic meme classification in the CC-MMD shared task https://www.codabench.org/competitions/14187/, Subtask A. The proposed framework integrates transformer-based textual features, visual embeddings, and graph-based linguistic m",
+      "tags": [
+        "features",
+        "safety",
+        "vision",
+        "reasoning"
       ],
       "source": "arXiv",
       "featured": false
