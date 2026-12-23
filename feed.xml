@@ -5,9 +5,37 @@
     <link>https://izkula.github.io/cc</link>
     <description>Latest research in mechanistic interpretability - understanding how neural networks work internally</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://izkula.github.io/cc/feed.xml" rel="self" type="application/rss+xml"/>
 
+    <item>
+      <title>Measuring and Improving Sparse Autoencoder Monosemanticity</title>
+      <link>https://arxiv.org/abs/2612.36745v1</link>
+      <description><![CDATA[<p><strong>Authors:</strong> Yunhang Yao, Shijie Ren, Haoyang Zhou, Xiting Wang, Zongwei Wang, et al.</p><p>Sparse autoencoders (SAEs) have recently attracted substantial attention in the field of mechanistic interpretability as a promising tool for interpreting the internal representations of large language models (LLMs), due to their ability to decompose dense LLM activations into more monosemantic and interpretable features. However, the training objectives of most existing SAEs primarily focus on reconstruction fidelity and sparsity, without explicitly encouraging semantic disentanglement. As a re</p><p><strong>Tags:</strong> SAE, features</p>]]></description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.36745v1</guid>
+    </item>
+    <item>
+      <title>Who Modulates Verbatim Memorization? Identifying One Single Neuron to Reduce It yet Preserve LLM Capability</title>
+      <link>https://arxiv.org/abs/2612.36559v1</link>
+      <description><![CDATA[<p><strong>Authors:</strong> Zeyu Zhang, Yutong Ke, Yansu Wang, Weiwei Liu, Kaizhu Huang</p><p>Large language models (LLMs) have demonstrated remarkable progress in various domains, but their increasing capabilities have also introduced various safety concerns. One such concern is verbatim memorization, which can lead to serious risks of privacy and copyright problems. Although previous studies have investigated the mechanisms underlying verbatim memorization and proposed corresponding mitigation strategies, methodological limitations have led prior studies to focus primarily on attention</p><p><strong>Tags:</strong> safety</p>]]></description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.36559v1</guid>
+    </item>
+    <item>
+      <title>SPARK: From foundation-model representations to controllable feedback for creative ideation</title>
+      <link>https://arxiv.org/abs/2612.36348v1</link>
+      <description><![CDATA[<p><strong>Authors:</strong> Jung Han Shin, Sang Ah Lee, Soyeon Jun</p><p>Language models can evaluate open-ended human ideas, but interpreting the internal features behind those evaluations and turning them into controllable feedback remains an open challenge. We introduce SPARK (Sparse-autoencoder Probing for Actionable Representation Keys), a framework that converts a frozen foundation-model readout into a cue selector adapted to a user&#x27;s prior ideas without fine-tuning. SPARK scores ongoing ideas from dense representations and projects readout weights onto frozen </p><p><strong>Tags:</strong> features, probing</p>]]></description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.36348v1</guid>
+    </item>
+    <item>
+      <title>Do Neurons Stay Clean When a Language Model Becomes a Retriever?</title>
+      <link>https://arxiv.org/abs/2612.36120v1</link>
+      <description><![CDATA[<p><strong>Authors:</strong> Benyu Zhang, Jianpeng Cheng, Qiang Zhang, Huiying Li, Yanli Liu, et al.</p><p>Search and recommendation systems increasingly build retrievers from large language models, often as encoders that turn a request or item into one vector. If such a retriever could be understood by reading its neurons, one could check why an item was retrieved. \citet{cammarata2026clean} had a model explain neurons in Qwen3-32B, and 89.6\% of explanations passed a test: a tester, seeing only an explanation, generates examples that should activate the neuron and near misses that should not, and, </p>]]></description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.36120v1</guid>
+    </item>
     <item>
       <title>Revisiting and Expanding Circuit Overlap Metrics via a Compositional Penguins Task</title>
       <link>https://arxiv.org/abs/2612.35319v1</link>
@@ -63,6 +91,13 @@
       <description><![CDATA[<p><strong>Authors:</strong> Homaira Huda Shomee, Dong Cao, Sourav Medya</p><p>Large language models (LLMs) exhibit distinct internal computation patterns across different input types, yet these patterns remain difficult to characterize due to complex interactions among distributed attention heads and feed-forward neurons. Our goal is to understand whether these component interactions contain behavior-specific patterns and whether these patterns can be expressed in an interpretable form. To achieve this, we propose Graph2Rule, a framework to represent the computation of a </p><p><strong>Tags:</strong> attention</p>]]></description>
       <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
       <guid>https://arxiv.org/abs/2612.35501v1</guid>
+    </item>
+    <item>
+      <title>Evolutionary Search for Epistatic Circuits in LLMs</title>
+      <link>https://arxiv.org/abs/2612.35760v1</link>
+      <description><![CDATA[<p><strong>Authors:</strong> Aviral Chawla, Giorgio Boccarella, Juniper Lovato</p><p>We show that simple evolutionary search is an effective tool for discovering sparse, faithful circuits in language models. Attribution-based circuit discovery scores each edge while the model is largely intact, then assembles a circuit from the highest-scoring edges. However, an edge&#x27;s importance can change substantially once other edges are removed. Such interactions call for evaluating each circuit as a whole, yet the space of candidate subgraphs is too vast to search exhaustively. We find tha</p><p><strong>Tags:</strong> circuits</p>]]></description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.35760v1</guid>
     </item>
     <item>
       <title>Towards Scalable Discovery and Explanation of Sparse Neurons That Shape Model Behavior</title>
@@ -182,41 +217,6 @@
       <description><![CDATA[<p><strong>Authors:</strong> Yangfu Zhu, Hang Feng, Pengpeng Zhou, Yuan Xie, Jiachen Tan, et al.</p><p>Sycophancy is a tendency of Large Language Models (LLMs) to cater to users at the expense of truthfulness. LLM activation steering is emerging as a prominent sycophancy-mitigation approach that modifies internal activations at inference time. Yet due to superposition and polysemanticity of neurons in LLMs, sycophancy and capabilities-relevant signals can overlap in the same activation components, so suppressing sycophancy by activation steering inevitably disrupts other task-relevant representat</p><p><strong>Tags:</strong> superposition, features, probing, steering</p>]]></description>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <guid>https://arxiv.org/abs/2612.21710v1</guid>
-    </item>
-    <item>
-      <title>SIEVE: Scalable Interpretability &amp; EValuation Engine</title>
-      <link>https://arxiv.org/abs/2612.24307v1</link>
-      <description><![CDATA[<p><strong>Authors:</strong> Jonathan F. Jao, Victoria R. Li, Yuxin Xie, Edward Sun, Nattaput Namchittai, et al.</p><p>Studying, developing, and deploying large language models (LLMs) requires analyzing their behavior and internal representations. As LLMs are deployed widely, even rare model failure modes can have outsized impact, and researchers need scalable systems for LLM safety and alignment research. We present SIEVE (Scalable Interpretability \&amp; EValuation Engine): open source infrastructure that supports diverse research workflows, ranging from red-team LLM auditing to real-time model observability. SIEV</p><p><strong>Tags:</strong> safety</p>]]></description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://arxiv.org/abs/2612.24307v1</guid>
-    </item>
-    <item>
-      <title>CircuitPERTURB: certifying circuit claims in LLMs beyond their prompt set</title>
-      <link>https://arxiv.org/abs/2612.20402v1</link>
-      <description><![CDATA[<p><strong>Authors:</strong> Lang Liu, Minghui Lu, Xin Heng</p><p>Mechanistic interpretability explains LLM behavior through circuit claims, such as ``attention head 9.9 matters more than head 10.0&#x27;&#x27;. Existing techniques give each component one importance score, measured on one prompt set. Yet on an LLM&#x27;s real traffic, a different component can matter more. CircuitPERTURB checks a claim on every traffic mix the request logs allow. It certifies the claim, or abstains and names what to log next. With perturbation theory from quantum physics, it predicts how the </p><p><strong>Tags:</strong> circuits, attention, theory</p>]]></description>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://arxiv.org/abs/2612.20402v1</guid>
-    </item>
-    <item>
-      <title>Audio Event Retrieval using Latent Sparse Terms</title>
-      <link>https://arxiv.org/abs/2612.20996v1</link>
-      <description><![CDATA[<p><strong>Authors:</strong> Reihaneh Iranmanesh, Debashish Chakraborty, Andrew Yates, Eugene Yang, William Walden, et al.</p><p>Text-to-audio event retrieval matches natural-language queries against audio recordings. Current systems rely on dense embeddings, which standard inverted-index search cannot serve. We introduce Retrieval Over Audio using latent Sparse Terms, a post-hoc method that extracts a shared sparse vocabulary from a frozen audio-text encoder. We train a top-k sparse autoencoder (SAE) on the encoder&#x27;s embeddings and read each active feature as a latent term for BM25 retrieval. Despite training only on tex</p><p><strong>Tags:</strong> SAE, features</p>]]></description>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://arxiv.org/abs/2612.20996v1</guid>
-    </item>
-    <item>
-      <title>Predictive Sparse Autoencoders: A JEPA Objective for Mechanistic Interpretability of Time-Series Foundation Models</title>
-      <link>https://arxiv.org/abs/2612.19921v1</link>
-      <description><![CDATA[<p><strong>Authors:</strong> Mohamed Zaouidi, Amel Bouzeghoub, Sophie Chabridon</p><p>Time-series foundation models (TSFMs) are powerful zero-shot forecasters, yet their internal mechanisms remain poorly understood. Sparse autoencoders (SAEs) are a promising method to decompose the internal activations of a large model into human-interpretable features. Existing SAEs, however, fail to uncover all TSFMs&#x27; representations as they reconstruct activations one position at a time, ignoring the temporal structure that a forecaster&#x27;s internal state is designed to carry. We introduce JEPA-</p><p><strong>Tags:</strong> SAE, features</p>]]></description>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://arxiv.org/abs/2612.19921v1</guid>
-    </item>
-    <item>
-      <title>Turning AI success on human benchmarks into cognitive discovery</title>
-      <link>https://arxiv.org/abs/2612.19611v1</link>
-      <description><![CDATA[<p><strong>Authors:</strong> Vanessa Hadid, Antoine Bellemare-Pépin, Thomas L. Griffiths, Karim Jerbi</p><p>AI systems are increasingly succeeding on tests of mathematics, reasoning and creativity, while the urgent need to understand their behaviour is driving advances in mechanistic interpretability. This convergence creates an opportunity for behavioural science and cognitive neuroscience. A high score records an outcome, but does not by itself reveal the process that generated it, as identical solutions may arise through different routes. We argue that by combining tools for probing model computati</p><p><strong>Tags:</strong> probing, reasoning</p>]]></description>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://arxiv.org/abs/2612.19611v1</guid>
     </item>
   </channel>
 </rss>
