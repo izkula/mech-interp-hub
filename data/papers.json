@@ -1,6 +1,58 @@
 {
-  "lastUpdated": "2026-12-22",
+  "lastUpdated": "2026-12-23",
   "papers": [
+    {
+      "id": "arxiv-2612-36745v1",
+      "title": "Measuring and Improving Sparse Autoencoder Monosemanticity",
+      "authors": "Yunhang Yao, Shijie Ren, Haoyang Zhou, Xiting Wang, Zongwei Wang, et al.",
+      "date": "2026-12-22",
+      "url": "https://arxiv.org/abs/2612.36745v1",
+      "abstract": "Sparse autoencoders (SAEs) have recently attracted substantial attention in the field of mechanistic interpretability as a promising tool for interpreting the internal representations of large language models (LLMs), due to their ability to decompose dense LLM activations into more monosemantic and interpretable features. However, the training objectives of most existing SAEs primarily focus on reconstruction fidelity and sparsity, without explicitly encouraging semantic disentanglement. As a re",
+      "tags": [
+        "SAE",
+        "features"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2612-36559v1",
+      "title": "Who Modulates Verbatim Memorization? Identifying One Single Neuron to Reduce It yet Preserve LLM Capability",
+      "authors": "Zeyu Zhang, Yutong Ke, Yansu Wang, Weiwei Liu, Kaizhu Huang",
+      "date": "2026-12-22",
+      "url": "https://arxiv.org/abs/2612.36559v1",
+      "abstract": "Large language models (LLMs) have demonstrated remarkable progress in various domains, but their increasing capabilities have also introduced various safety concerns. One such concern is verbatim memorization, which can lead to serious risks of privacy and copyright problems. Although previous studies have investigated the mechanisms underlying verbatim memorization and proposed corresponding mitigation strategies, methodological limitations have led prior studies to focus primarily on attention",
+      "tags": [
+        "safety"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2612-36348v1",
+      "title": "SPARK: From foundation-model representations to controllable feedback for creative ideation",
+      "authors": "Jung Han Shin, Sang Ah Lee, Soyeon Jun",
+      "date": "2026-12-22",
+      "url": "https://arxiv.org/abs/2612.36348v1",
+      "abstract": "Language models can evaluate open-ended human ideas, but interpreting the internal features behind those evaluations and turning them into controllable feedback remains an open challenge. We introduce SPARK (Sparse-autoencoder Probing for Actionable Representation Keys), a framework that converts a frozen foundation-model readout into a cue selector adapted to a user's prior ideas without fine-tuning. SPARK scores ongoing ideas from dense representations and projects readout weights onto frozen ",
+      "tags": [
+        "features",
+        "probing"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2612-36120v1",
+      "title": "Do Neurons Stay Clean When a Language Model Becomes a Retriever?",
+      "authors": "Benyu Zhang, Jianpeng Cheng, Qiang Zhang, Huiying Li, Yanli Liu, et al.",
+      "date": "2026-12-22",
+      "url": "https://arxiv.org/abs/2612.36120v1",
+      "abstract": "Search and recommendation systems increasingly build retrievers from large language models, often as encoders that turn a request or item into one vector. If such a retriever could be understood by reading its neurons, one could check why an item was retrieved. \\citet{cammarata2026clean} had a model explain neurons in Qwen3-32B, and 89.6\\% of explanations passed a test: a tester, seeing only an explanation, generates examples that should activate the neuron and near misses that should not, and, ",
+      "tags": [],
+      "source": "arXiv",
+      "featured": false
+    },
     {
       "id": "arxiv-2612-35319v1",
       "title": "Revisiting and Expanding Circuit Overlap Metrics via a Compositional Penguins Task",
@@ -107,6 +159,19 @@
       "abstract": "Large language models (LLMs) exhibit distinct internal computation patterns across different input types, yet these patterns remain difficult to characterize due to complex interactions among distributed attention heads and feed-forward neurons. Our goal is to understand whether these component interactions contain behavior-specific patterns and whether these patterns can be expressed in an interpretable form. To achieve this, we propose Graph2Rule, a framework to represent the computation of a ",
       "tags": [
         "attention"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2612-35760v1",
+      "title": "Evolutionary Search for Epistatic Circuits in LLMs",
+      "authors": "Aviral Chawla, Giorgio Boccarella, Juniper Lovato",
+      "date": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.35760v1",
+      "abstract": "We show that simple evolutionary search is an effective tool for discovering sparse, faithful circuits in language models. Attribution-based circuit discovery scores each edge while the model is largely intact, then assembles a circuit from the highest-scoring edges. However, an edge's importance can change substantially once other edges are removed. Such interactions call for evaluating each circuit as a whole, yet the space of candidate subgraphs is too vast to search exhaustively. We find tha",
+      "tags": [
+        "circuits"
       ],
       "source": "arXiv",
       "featured": false
