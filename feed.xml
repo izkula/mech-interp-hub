@@ -5,9 +5,23 @@
     <link>https://izkula.github.io/cc</link>
     <description>Latest research in mechanistic interpretability - understanding how neural networks work internally</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://izkula.github.io/cc/feed.xml" rel="self" type="application/rss+xml"/>
 
+    <item>
+      <title>Finding the Zeitgeist in Time Series Foundation Models</title>
+      <link>https://arxiv.org/abs/2612.39630v1</link>
+      <description><![CDATA[<p><strong>Authors:</strong> Felix Divo, Paul Rabich, Maurice Kraus, Ruben Härle, Simon Kohaut, et al.</p><p>Time series foundation models (TSFMs) achieve strong zero-shot and transfer performance across diverse tasks, yet their internal representations remain poorly understood. Although sparse autoencoders (SAEs) have emerged as a powerful tool for mechanistic interpretability in language and vision models, this has not yet been established with TSFMs. We conduct the first large-scale exploration of their internal representations using SAEs, uncovering sparse features that align with interpretable tem</p><p><strong>Tags:</strong> SAE, features, vision</p>]]></description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.39630v1</guid>
+    </item>
+    <item>
+      <title>What the logit lens shows about continuous thoughts, and what it misses</title>
+      <link>https://arxiv.org/abs/2612.38452v1</link>
+      <description><![CDATA[<p><strong>Authors:</strong> Mohamed Amine Merzouk, Adam Oberman</p><p>Latent reasoning models reason in continuous hidden states instead of text. Their reasoning cannot be read, so overseeing it depends on tools that decode those states, most often the logit lens. On arithmetic problems the lens reads many of these thoughts as the intermediate results of a worked solution. We test whether such a readout shows what the model uses. We copy the thought in which the lens reads an intermediate result from one problem into another, and check whether the answer computes </p><p><strong>Tags:</strong> reasoning</p>]]></description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.38452v1</guid>
+    </item>
     <item>
       <title>Measuring and Improving Sparse Autoencoder Monosemanticity</title>
       <link>https://arxiv.org/abs/2612.36745v1</link>
@@ -203,20 +217,6 @@
       <description><![CDATA[<p><strong>Authors:</strong> Han Zheng, Jiaqi Weng, Xuekun Zhang, Jialing Tao, Yitong Yang, et al.</p><p>Safety alignment of large language models remains inconsistent across languages: while attack success rates in English stay near zero, the same models can exceed 50% ASR in low-resource languages such as Swahili. Prior approaches mitigate this gap through output-level objectives or multilingual collinearity of hidden states, while recent work studies sparse weight editing and shared safety neurons. We introduce SAEVoting, which makes multilingual safety alignment auditable at the feature level. </p><p><strong>Tags:</strong> SAE, features, safety</p>]]></description>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <guid>https://arxiv.org/abs/2612.21562v1</guid>
-    </item>
-    <item>
-      <title>Looped Transformers Share One Feature Space and Repair Removed Features</title>
-      <link>https://arxiv.org/abs/2612.21288v1</link>
-      <description><![CDATA[<p><strong>Authors:</strong> Anqi Li, Zhixuan Ge, Jiarong Qian, Wei Qiu</p><p>Looped transformers run the same block of layers several times, and pretrained looped models now exist for text (Ouro) and proteins (recAMPLIFY). Sparse autoencoders (SAEs), which split activations into interpretable features, are usually trained separately for each layer and tested by removing a feature at one layer. In a looped model the same layers run at every iteration, which raises two questions: do the iterations need separate SAEs, and does a removed feature stay removed? Comparing Ouro-</p><p><strong>Tags:</strong> SAE, features, biology</p>]]></description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://arxiv.org/abs/2612.21288v1</guid>
-    </item>
-    <item>
-      <title>Sparse-Probe Activation Steering for Capability-Preserving Sycophancy Mitigation in LLMs</title>
-      <link>https://arxiv.org/abs/2612.21710v1</link>
-      <description><![CDATA[<p><strong>Authors:</strong> Yangfu Zhu, Hang Feng, Pengpeng Zhou, Yuan Xie, Jiachen Tan, et al.</p><p>Sycophancy is a tendency of Large Language Models (LLMs) to cater to users at the expense of truthfulness. LLM activation steering is emerging as a prominent sycophancy-mitigation approach that modifies internal activations at inference time. Yet due to superposition and polysemanticity of neurons in LLMs, sycophancy and capabilities-relevant signals can overlap in the same activation components, so suppressing sycophancy by activation steering inevitably disrupts other task-relevant representat</p><p><strong>Tags:</strong> superposition, features, probing, steering</p>]]></description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://arxiv.org/abs/2612.21710v1</guid>
     </item>
   </channel>
 </rss>
