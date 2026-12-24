@@ -1,6 +1,34 @@
 {
-  "lastUpdated": "2026-12-23",
+  "lastUpdated": "2026-12-24",
   "papers": [
+    {
+      "id": "arxiv-2612-39630v1",
+      "title": "Finding the Zeitgeist in Time Series Foundation Models",
+      "authors": "Felix Divo, Paul Rabich, Maurice Kraus, Ruben H\u00e4rle, Simon Kohaut, et al.",
+      "date": "2026-12-23",
+      "url": "https://arxiv.org/abs/2612.39630v1",
+      "abstract": "Time series foundation models (TSFMs) achieve strong zero-shot and transfer performance across diverse tasks, yet their internal representations remain poorly understood. Although sparse autoencoders (SAEs) have emerged as a powerful tool for mechanistic interpretability in language and vision models, this has not yet been established with TSFMs. We conduct the first large-scale exploration of their internal representations using SAEs, uncovering sparse features that align with interpretable tem",
+      "tags": [
+        "SAE",
+        "features",
+        "vision"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2612-38452v1",
+      "title": "What the logit lens shows about continuous thoughts, and what it misses",
+      "authors": "Mohamed Amine Merzouk, Adam Oberman",
+      "date": "2026-12-23",
+      "url": "https://arxiv.org/abs/2612.38452v1",
+      "abstract": "Latent reasoning models reason in continuous hidden states instead of text. Their reasoning cannot be read, so overseeing it depends on tools that decode those states, most often the logit lens. On arithmetic problems the lens reads many of these thoughts as the intermediate results of a worked solution. We test whether such a readout shows what the model uses. We copy the thought in which the lens reads an intermediate result from one problem into another, and check whether the answer computes ",
+      "tags": [
+        "reasoning"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
     {
       "id": "arxiv-2612-36745v1",
       "title": "Measuring and Improving Sparse Autoencoder Monosemanticity",
@@ -865,6 +893,20 @@
       "abstract": "Automated interpretability methods use natural-language descriptions to characterize the concepts encoded by neural network features. However, methods for vision models typically assign a single description to each neuron, without accounting for neuron polysemanticity, which refers to neurons encoding multiple, potentially unrelated concepts. Existing single-description approaches therefore can provide an incomplete account of polysemantic neurons. We introduce PRISM-V, an unsupervised, architec",
       "tags": [
         "features",
+        "vision"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2612-39152v1",
+      "title": "Investigating Shared Safety Representations Across Languages and Modalities via Mechanistic Interpretability",
+      "authors": "Abdulhady Abas Abdulla, Fatemeh Daneshfar, Mourad Oussalah, Hussein Mohammed Ali",
+      "date": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.39152v1",
+      "abstract": "Preference alignment techniques enhance language model safety, yet the internal representational mechanics governing zero-shot cross-lingual and cross-modal safety transfer remain poorly understood. In this work, we investigate whether preference alignment executed on high-resource English text produces a shared safety representation in multimodal models, an internal subspace that transfers across languages and speech modalities without explicit multilingual safety supervision (though exploiting",
+      "tags": [
+        "safety",
         "vision"
       ],
       "source": "arXiv",
