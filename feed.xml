@@ -5,9 +5,30 @@
     <link>https://izkula.github.io/cc</link>
     <description>Latest research in mechanistic interpretability - understanding how neural networks work internally</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://izkula.github.io/cc/feed.xml" rel="self" type="application/rss+xml"/>
 
+    <item>
+      <title>The LLM as Social Actor: Toward a Dyadic Psychology of Conversational AI</title>
+      <link>https://arxiv.org/abs/2612.40457v1</link>
+      <description><![CDATA[<p><strong>Authors:</strong> Luke Nicholls, Cheryl L. Carmichael</p><p>Large language models (LLMs) represent an unprecedented extension of our social worlds, participating in domains of relationship and influence previously reserved for humans. Unlike earlier technologies, which could passively elicit social cognition, LLMs have become social actors in their own right, capable of perceiving and adapting to us in return. Whereas prior psychological research primarily focused on the user, we argue that explaining their impact requires an account of both sides of the</p>]]></description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.40457v1</guid>
+    </item>
+    <item>
+      <title>How Visual Encoder Features Shape Interpretations of Ambiguous Figures</title>
+      <link>https://arxiv.org/abs/2612.40730v1</link>
+      <description><![CDATA[<p><strong>Authors:</strong> Junfei Lin, Jiehui Qian</p><p>Ambiguous figures offer a way to examine how features in the vision transformer (ViT) visual encoder contribute to competing interpretations in vision-language models (VLMs). We analyzed nine VLM configurations across 13 stimulus families using layerwise sparse autoencoders (SAEs). Unambiguous control images identified feature pools associated with each interpretation. We traced these pools across visual layers, ranked features by their standardized activation on an anchor image, and compared st</p><p><strong>Tags:</strong> SAE, features, vision</p>]]></description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.40730v1</guid>
+    </item>
+    <item>
+      <title>Dual-Contrastive Sparse Autoencoders Reveal Features of Musical Interpretation</title>
+      <link>https://arxiv.org/abs/2612.41246v1</link>
+      <description><![CDATA[<p><strong>Authors:</strong> Jan Chen, Manuel Cherep, Pattie Maes, Nikhil Singh</p><p>For decades, philosophers and musicologists have debated which features of a performance are constitutive of the work and which express how it is being interpreted. Computational evidence has been hard to assemble: audio embedding models conflate work identity with performance style, and existing interpretability tools for music generators recover flat dictionaries that mix the two. We address this gap with the dual-contrastive sparse autoencoder (DC-SAE), a two-branch sparse autoencoder that us</p><p><strong>Tags:</strong> SAE, features</p>]]></description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.41246v1</guid>
+    </item>
     <item>
       <title>Finding the Zeitgeist in Time Series Foundation Models</title>
       <link>https://arxiv.org/abs/2612.39630v1</link>
@@ -196,27 +217,6 @@
       <description><![CDATA[<p><strong>Authors:</strong> Wenrui Xu, Gabriel Agostini, Joshua Blumenstock, Lu Liang, Emma Pierson</p><p>Earth embeddings encode rich geospatial information, but their dimensions are not interpretable, hampering downstream applications. Here, we translate Earth embeddings into interpretable, sparse representations by (1) training a sparse autoencoder on the embeddings and (2) developing an agentic approach to describe each sparse dimension from satellite imagery (e.g., fields crossed by &quot;dark, winding hedgerows&quot;). We show, on two widely used Earth embeddings (AlphaEarth and TESSERA), that our spars</p><p><strong>Tags:</strong> SAE, vision</p>]]></description>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <guid>https://arxiv.org/abs/2612.27330v1</guid>
-    </item>
-    <item>
-      <title>Interpretability (Propositional and Mechanistic) Needs Behavior</title>
-      <link>https://arxiv.org/abs/2612.22864v1</link>
-      <description><![CDATA[<p><strong>Authors:</strong> Daniel C. Friedman, Eamon Duede</p><p>As LLMs become more capable, researchers have turned to ``under-the-hood&#x27;&#x27; methods, using mechanistic interpretability techniques to test whether LLMs learn and maintain internal representations that function as beliefs, desires, or intentions. We argue that, as currently practiced, attitude attributions drawn from these methods rest on insevere tests. By probing LLM representations in isolation, they remain insensitive to the ecological contexts in which such states are actually deployed, and s</p><p><strong>Tags:</strong> probing</p>]]></description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://arxiv.org/abs/2612.22864v1</guid>
-    </item>
-    <item>
-      <title>Matryoshka Transcoders and Hierarchy Misalignment: When SAE Absorption Protection Does Not Transfer</title>
-      <link>https://arxiv.org/abs/2612.21282v1</link>
-      <description><![CDATA[<p><strong>Authors:</strong> Quoc Dat Ngo, Hung Nguyen</p><p>Sparse autoencoders (SAEs) decompose activations into sparse, interpretable features and have become a central tool for mechanistic interpretability. Transcoders extend this approach to computation by mapping MLP inputs to MLP outputs, making them attractive for circuit-level analysis. We ask whether a prominent SAE reliability fix, Matryoshka nested-prefix training, transfers to transcoders. In SAEs, Matryoshka training reduces feature absorption by encouraging broad features to appear in early</p><p><strong>Tags:</strong> SAE, circuits, features, safety</p>]]></description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://arxiv.org/abs/2612.21282v1</guid>
-    </item>
-    <item>
-      <title>SAEVoting: Auditable Feature-Level Cross-Lingual Safety Alignment via Sparse Autoencoders</title>
-      <link>https://arxiv.org/abs/2612.21562v1</link>
-      <description><![CDATA[<p><strong>Authors:</strong> Han Zheng, Jiaqi Weng, Xuekun Zhang, Jialing Tao, Yitong Yang, et al.</p><p>Safety alignment of large language models remains inconsistent across languages: while attack success rates in English stay near zero, the same models can exceed 50% ASR in low-resource languages such as Swahili. Prior approaches mitigate this gap through output-level objectives or multilingual collinearity of hidden states, while recent work studies sparse weight editing and shared safety neurons. We introduce SAEVoting, which makes multilingual safety alignment auditable at the feature level. </p><p><strong>Tags:</strong> SAE, features, safety</p>]]></description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://arxiv.org/abs/2612.21562v1</guid>
     </item>
   </channel>
 </rss>
