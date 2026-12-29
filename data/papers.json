@@ -1,6 +1,31 @@
 {
-  "lastUpdated": "2026-12-28",
+  "lastUpdated": "2026-12-29",
   "papers": [
+    {
+      "id": "arxiv-2612-43057v1",
+      "title": "Do RWKV Models Pivot Through English? A Calibrated and Causal Study",
+      "authors": "Vrishab Anurag Venkataraghavan, Ali Sakour, Yong Kang Lim",
+      "date": "2026-12-26",
+      "url": "https://arxiv.org/abs/2612.43057v1",
+      "abstract": "Transformer-based Large Language Models (LLMs) process non-English inputs through an intermediate English representation, raising questions about explainability and model bias in multilingual settings. It is unclear if this phenomenon also applies to linear RNNs. We test RWKV-6 (1.6B, 3B), RWKV-7 (1.5B, 2.9B), and Gemma-2-2B for factual recall on N=4,000 facts from the mLAMA dataset across five languages. We perform bias-adjusted latent representation analysis using Calibrated Boundary Pointwise",
+      "tags": [],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2612-42127v1",
+      "title": "Sparse Autoencoders Reveal Temporally Stable Medical Semantics During Diffusion Recovery",
+      "authors": "Ji Rao, Ye Luo, Tai Ning, Lu Wang",
+      "date": "2026-12-25",
+      "url": "https://arxiv.org/abs/2612.42127v1",
+      "abstract": "Sparse Autoencoders (SAEs) decompose neural activations into reusable sparse directions, but diffusion activations shift sharply across denoising timesteps. An SAE trained on raw multi-timestep activations mixes medical structure with noise-stage variation, so the same sparse direction becomes unstable over time. We introduce Piecewise DoD-SAE (P-DoD-SAE), a simple training recipe for interpreting diffusion image recovery from observed clean scans. Instead of reconstructing raw hidden states, P-",
+      "tags": [
+        "SAE",
+        "vision"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
     {
       "id": "arxiv-2612-40457v1",
       "title": "The LLM as Social Actor: Toward a Dyadic Psychology of Conversational AI",
