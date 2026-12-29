@@ -5,9 +5,23 @@
     <link>https://izkula.github.io/cc</link>
     <description>Latest research in mechanistic interpretability - understanding how neural networks work internally</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://izkula.github.io/cc/feed.xml" rel="self" type="application/rss+xml"/>
 
+    <item>
+      <title>Do RWKV Models Pivot Through English? A Calibrated and Causal Study</title>
+      <link>https://arxiv.org/abs/2612.43057v1</link>
+      <description><![CDATA[<p><strong>Authors:</strong> Vrishab Anurag Venkataraghavan, Ali Sakour, Yong Kang Lim</p><p>Transformer-based Large Language Models (LLMs) process non-English inputs through an intermediate English representation, raising questions about explainability and model bias in multilingual settings. It is unclear if this phenomenon also applies to linear RNNs. We test RWKV-6 (1.6B, 3B), RWKV-7 (1.5B, 2.9B), and Gemma-2-2B for factual recall on N=4,000 facts from the mLAMA dataset across five languages. We perform bias-adjusted latent representation analysis using Calibrated Boundary Pointwise</p>]]></description>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.43057v1</guid>
+    </item>
+    <item>
+      <title>Sparse Autoencoders Reveal Temporally Stable Medical Semantics During Diffusion Recovery</title>
+      <link>https://arxiv.org/abs/2612.42127v1</link>
+      <description><![CDATA[<p><strong>Authors:</strong> Ji Rao, Ye Luo, Tai Ning, Lu Wang</p><p>Sparse Autoencoders (SAEs) decompose neural activations into reusable sparse directions, but diffusion activations shift sharply across denoising timesteps. An SAE trained on raw multi-timestep activations mixes medical structure with noise-stage variation, so the same sparse direction becomes unstable over time. We introduce Piecewise DoD-SAE (P-DoD-SAE), a simple training recipe for interpreting diffusion image recovery from observed clean scans. Instead of reconstructing raw hidden states, P-</p><p><strong>Tags:</strong> SAE, vision</p>]]></description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.42127v1</guid>
+    </item>
     <item>
       <title>The LLM as Social Actor: Toward a Dyadic Psychology of Conversational AI</title>
       <link>https://arxiv.org/abs/2612.40457v1</link>
@@ -203,20 +217,6 @@
       <description><![CDATA[<p><strong>Authors:</strong> Yuya Masuda, Tatsuya Harada</p><p>Recent vision-language models (VLMs) ground all objects of a given category by writing bounding boxes as text, one box at a time. They have no explicit step for removing duplicates, such as non-maximum suppression. On images with many objects, they sometimes fail to stop and keep writing the same box. Mechanistic interpretability studies have found localization heads that read object locations from the image. But the image does not change during generation, and the same heads are used for every </p><p><strong>Tags:</strong> vision</p>]]></description>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <guid>https://arxiv.org/abs/2612.25911v1</guid>
-    </item>
-    <item>
-      <title>Object-side Representation Engineering: Social Representations and their Function in Large Language Models</title>
-      <link>https://arxiv.org/abs/2612.27167v1</link>
-      <description><![CDATA[<p><strong>Authors:</strong> Jiaxing Wu, Wenqi Zhang, Yucheng Wang, Rui Lin, Guancheng Zhou, et al.</p><p>Large language models increasingly interact with humans and other AI agents, raising concerns for multi-agent safety. Yet little is known about how they internally represent their social counterparts and how such representations shape their behavior. We study social representations: a model&#x27;s internal social impressions of other entities. We introduce object-side representation engineering (ORepE), which extracts linear directions in activation space that encode how models perceive a given objec</p><p><strong>Tags:</strong> safety</p>]]></description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://arxiv.org/abs/2612.27167v1</guid>
-    </item>
-    <item>
-      <title>SAEarth: Interpreting Earth Embeddings with Sparse Representations and LLM Agents</title>
-      <link>https://arxiv.org/abs/2612.27330v1</link>
-      <description><![CDATA[<p><strong>Authors:</strong> Wenrui Xu, Gabriel Agostini, Joshua Blumenstock, Lu Liang, Emma Pierson</p><p>Earth embeddings encode rich geospatial information, but their dimensions are not interpretable, hampering downstream applications. Here, we translate Earth embeddings into interpretable, sparse representations by (1) training a sparse autoencoder on the embeddings and (2) developing an agentic approach to describe each sparse dimension from satellite imagery (e.g., fields crossed by &quot;dark, winding hedgerows&quot;). We show, on two widely used Earth embeddings (AlphaEarth and TESSERA), that our spars</p><p><strong>Tags:</strong> SAE, vision</p>]]></description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://arxiv.org/abs/2612.27330v1</guid>
     </item>
   </channel>
 </rss>
