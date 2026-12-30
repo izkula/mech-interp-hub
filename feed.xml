@@ -5,9 +5,30 @@
     <link>https://izkula.github.io/cc</link>
     <description>Latest research in mechanistic interpretability - understanding how neural networks work internally</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://izkula.github.io/cc/feed.xml" rel="self" type="application/rss+xml"/>
 
+    <item>
+      <title>Read Where the Model Reads: Causal Anatomy of ViT Classification and Its Instruments</title>
+      <link>https://arxiv.org/abs/2612.46727v1</link>
+      <description><![CDATA[<p><strong>Authors:</strong> Junhyeok Kim, Jinyeong Kim, Seil Kang, Seong Jae Hwang</p><p>In language models, the logit lens interprets intermediate representations by applying the final unembedding directly to the current token state. This is natural because the current token stream ultimately reaches the unembedding. However, in Vision Transformers (ViTs), the classifier reads only the CLS stream, while image information resides in the patch tokens. Despite this structural difference, direct projection of intermediate representations through the final classifier is routinely used t</p><p><strong>Tags:</strong> probing, vision</p>]]></description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.46727v1</guid>
+    </item>
+    <item>
+      <title>REVEAL: Vision-Language Models Encode More Graph Information Than Their Answers Suggest</title>
+      <link>https://arxiv.org/abs/2612.46100v1</link>
+      <description><![CDATA[<p><strong>Authors:</strong> Yosef Yehoshua, Moshe Eliasof</p><p>A wrong answer from a vision-language model about a graph image does not tell whether the information was missing from the image, not extracted by the model, or extracted but left out of the answer. To separate these cases, we render graphs as covariance maps, whose content we characterize mathematically, and measure on the same images what can be read from the pixels, from the features of the model, and from its answers. On synthetic graphs, simple image statistics recover this information, and</p><p><strong>Tags:</strong> features, vision</p>]]></description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.46100v1</guid>
+    </item>
+    <item>
+      <title>ViT Attention Weight as a Hierarchical Tree</title>
+      <link>https://arxiv.org/abs/2612.46668v1</link>
+      <description><![CDATA[<p><strong>Authors:</strong> Junhyeok Kim, Minseo Kim, Seil Kang, Youngmin Kim, Seong Jae Hwang</p><p>While attention weights in Vision Transformers (ViTs) have become a central signal for tasks such as object localization, segmentation, and attribution, they still remain noisy and difficult to interpret. To address this, we analyze attention at the level of individual query-key pairs rather than aggregated attention weights. By defining the concatenation of query and key vectors as a QK feature, we first show that QK features exhibit structured patterns rather than forming a single homogeneous </p><p><strong>Tags:</strong> features, vision</p>]]></description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.46668v1</guid>
+    </item>
     <item>
       <title>Do RWKV Models Pivot Through English? A Calibrated and Causal Study</title>
       <link>https://arxiv.org/abs/2612.43057v1</link>
@@ -196,27 +217,6 @@
       <description><![CDATA[<p><strong>Authors:</strong> Sagar Uprety, Amit Kumar Jaiswal, Prayag Tiwari, Haiming Liu, Dawei Song</p><p>Large Language Models are reported to reproduce human cognitive biases, but far less is known about how. We study this question through order effects: cases where a judgement changes when the same information is presented in a different order. A model whose behaviour matches a human order effect may be computing something like the human mechanism, or may simply be exhibiting a generic order effect unrelated to it. We examine two independent paradigms: Tversky and Gati&#x27;s similarity judgements, wh</p>]]></description>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
       <guid>https://arxiv.org/abs/2612.29082v1</guid>
-    </item>
-    <item>
-      <title>Ungrounded Spans and Unverified Claims: Auditing and Aligning Explain-then-Decide Models for Partial Audio Deepfake Detection</title>
-      <link>https://arxiv.org/abs/2612.28147v1</link>
-      <description><![CDATA[<p><strong>Authors:</strong> Yunlong Wang, Zengqiang Shang, Li Wang, Pengyuan Zhang</p><p>Standard metrics for partial speech deepfake detection do not assess whether models can recognize a mismatch between reported and actual edit locations. We audited two explain-then-decide audio-language models, VeriSpoof and ThinkOmni. Linear probes distinguished edited from unedited regions using final-layer audio-token representations. Yet on PartialSpoof, even when the first edit lasting at least 200 ms began after 150 ms, over 91% of timestamped reports placed the first edit onset within 50 </p><p><strong>Tags:</strong> probing</p>]]></description>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://arxiv.org/abs/2612.28147v1</guid>
-    </item>
-    <item>
-      <title>Generative Artificial Intelligence</title>
-      <link>https://arxiv.org/abs/2612.26960v1</link>
-      <description><![CDATA[<p><strong>Authors:</strong> Raphaël Millière, Cameron Buckner</p><p>This Element offers a philosophical analysis of generative artificial intelligence, with a focus on language models and their variants. Rather than meeting these systems with uncritical enthusiasm or blanket dismissal, we evaluate them against explicit criteria, drawing on three sources of evidence: facts about how generative models are built and trained, behavioral evidence about what they can and cannot do across tasks, and mechanistic evidence about the internal causal structures that produce</p>]]></description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://arxiv.org/abs/2612.26960v1</guid>
-    </item>
-    <item>
-      <title>Grounding One Object at a Time: History Heads Read Generated Boxes to Avoid Repeating Objects in Vision-Language Models</title>
-      <link>https://arxiv.org/abs/2612.25911v1</link>
-      <description><![CDATA[<p><strong>Authors:</strong> Yuya Masuda, Tatsuya Harada</p><p>Recent vision-language models (VLMs) ground all objects of a given category by writing bounding boxes as text, one box at a time. They have no explicit step for removing duplicates, such as non-maximum suppression. On images with many objects, they sometimes fail to stop and keep writing the same box. Mechanistic interpretability studies have found localization heads that read object locations from the image. But the image does not change during generation, and the same heads are used for every </p><p><strong>Tags:</strong> vision</p>]]></description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://arxiv.org/abs/2612.25911v1</guid>
     </item>
   </channel>
 </rss>
