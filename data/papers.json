@@ -1,6 +1,48 @@
 {
-  "lastUpdated": "2026-12-29",
+  "lastUpdated": "2026-12-30",
   "papers": [
+    {
+      "id": "arxiv-2612-46727v1",
+      "title": "Read Where the Model Reads: Causal Anatomy of ViT Classification and Its Instruments",
+      "authors": "Junhyeok Kim, Jinyeong Kim, Seil Kang, Seong Jae Hwang",
+      "date": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.46727v1",
+      "abstract": "In language models, the logit lens interprets intermediate representations by applying the final unembedding directly to the current token state. This is natural because the current token stream ultimately reaches the unembedding. However, in Vision Transformers (ViTs), the classifier reads only the CLS stream, while image information resides in the patch tokens. Despite this structural difference, direct projection of intermediate representations through the final classifier is routinely used t",
+      "tags": [
+        "probing",
+        "vision"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2612-46100v1",
+      "title": "REVEAL: Vision-Language Models Encode More Graph Information Than Their Answers Suggest",
+      "authors": "Yosef Yehoshua, Moshe Eliasof",
+      "date": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.46100v1",
+      "abstract": "A wrong answer from a vision-language model about a graph image does not tell whether the information was missing from the image, not extracted by the model, or extracted but left out of the answer. To separate these cases, we render graphs as covariance maps, whose content we characterize mathematically, and measure on the same images what can be read from the pixels, from the features of the model, and from its answers. On synthetic graphs, simple image statistics recover this information, and",
+      "tags": [
+        "features",
+        "vision"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2612-46668v1",
+      "title": "ViT Attention Weight as a Hierarchical Tree",
+      "authors": "Junhyeok Kim, Minseo Kim, Seil Kang, Youngmin Kim, Seong Jae Hwang",
+      "date": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.46668v1",
+      "abstract": "While attention weights in Vision Transformers (ViTs) have become a central signal for tasks such as object localization, segmentation, and attribution, they still remain noisy and difficult to interpret. To address this, we analyze attention at the level of individual query-key pairs rather than aggregated attention weights. By defining the concatenation of query and key vectors as a QK feature, we first show that QK features exhibit structured patterns rather than forming a single homogeneous ",
+      "tags": [
+        "features",
+        "vision"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
     {
       "id": "arxiv-2612-43057v1",
       "title": "Do RWKV Models Pivot Through English? A Calibrated and Causal Study",
