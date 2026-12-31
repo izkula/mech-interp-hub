@@ -1,6 +1,32 @@
 {
-  "lastUpdated": "2026-12-30",
+  "lastUpdated": "2026-12-31",
   "papers": [
+    {
+      "id": "arxiv-2612-48374v1",
+      "title": "PrivSpec: Interpretable Privacy Auditing of Text Obfuscation via Sparse Autoencoders",
+      "authors": "Zixuan Zhang, Jinxin Zuo, Jinxiang Pang, Yueming Lu, Fenghua Li",
+      "date": "2026-12-30",
+      "url": "https://arxiv.org/abs/2612.48374v1",
+      "abstract": "As large language models (LLMs) advance in contextual reasoning, publicly released unstructured texts containing sensitive information, such as clinical notes, industrial logs, and social media posts, face growing inference-time privacy risks, demanding reliable measurement of text obfuscation efficacy and residual leakage. However, existing auditing methods, including surface matching, black-box LLM judges, and dense representation probes, generalize poorly to unseen obfuscators or open-vocabul",
+      "tags": [
+        "SAE",
+        "probing",
+        "reasoning"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2612-49041v1",
+      "title": "Recalibrated Routing for LLM Judges: Optimizing Classification Metrics On A Budget",
+      "authors": "Viet Vu, Lihua Lei, Zhenyu Zhao, Xiaoman Luo, Sui Huang",
+      "date": "2026-12-30",
+      "url": "https://arxiv.org/abs/2612.49041v1",
+      "abstract": "Routing is important in LLM-as-a-judge research because it combines models with different comparative strengths in a cost-effective manner. In practice, performance of such routers is often measured using interpretable classification metrics such as precision, recall, and F1 score; however, existing methods typically optimize objectives in the form of average proxy quality that need not align with these deployment metrics. In this paper, we develop ReCal-Route, a budget-aware framework that dire",
+      "tags": [],
+      "source": "arXiv",
+      "featured": false
+    },
     {
       "id": "arxiv-2612-46727v1",
       "title": "Read Where the Model Reads: Causal Anatomy of ViT Classification and Its Instruments",
@@ -37,6 +63,21 @@
       "url": "https://arxiv.org/abs/2612.46668v1",
       "abstract": "While attention weights in Vision Transformers (ViTs) have become a central signal for tasks such as object localization, segmentation, and attribution, they still remain noisy and difficult to interpret. To address this, we analyze attention at the level of individual query-key pairs rather than aggregated attention weights. By defining the concatenation of query and key vectors as a QK feature, we first show that QK features exhibit structured patterns rather than forming a single homogeneous ",
       "tags": [
+        "features",
+        "vision"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2612-47241v1",
+      "title": "GC-CLIP: Deriving the Contrastive Score from a Learned Gaussian Coupling for Medical Vision-Language Models",
+      "authors": "Md Rakibul Haque, KM Arefeen Sultan, Tushar Kataria, Shireen Elhabian",
+      "date": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.47241v1",
+      "abstract": "Medical images and their reports share clinical information, but each also contains information absent from the other. This shared information is central to image--report matching and identifying which visual features language can describe. Cosine similarity, commonly used for both tasks, leaves cross-modal dependence implicit, providing no explicit measure of dimension-wise sharing or feature predictability from text. This limitation is particularly relevant to sparse autoencoders (SAEs), where",
+      "tags": [
+        "SAE",
         "features",
         "vision"
       ],
