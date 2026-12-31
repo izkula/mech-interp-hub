@@ -5,9 +5,23 @@
     <link>https://izkula.github.io/cc</link>
     <description>Latest research in mechanistic interpretability - understanding how neural networks work internally</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://izkula.github.io/cc/feed.xml" rel="self" type="application/rss+xml"/>
 
+    <item>
+      <title>PrivSpec: Interpretable Privacy Auditing of Text Obfuscation via Sparse Autoencoders</title>
+      <link>https://arxiv.org/abs/2612.48374v1</link>
+      <description><![CDATA[<p><strong>Authors:</strong> Zixuan Zhang, Jinxin Zuo, Jinxiang Pang, Yueming Lu, Fenghua Li</p><p>As large language models (LLMs) advance in contextual reasoning, publicly released unstructured texts containing sensitive information, such as clinical notes, industrial logs, and social media posts, face growing inference-time privacy risks, demanding reliable measurement of text obfuscation efficacy and residual leakage. However, existing auditing methods, including surface matching, black-box LLM judges, and dense representation probes, generalize poorly to unseen obfuscators or open-vocabul</p><p><strong>Tags:</strong> SAE, probing, reasoning</p>]]></description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.48374v1</guid>
+    </item>
+    <item>
+      <title>Recalibrated Routing for LLM Judges: Optimizing Classification Metrics On A Budget</title>
+      <link>https://arxiv.org/abs/2612.49041v1</link>
+      <description><![CDATA[<p><strong>Authors:</strong> Viet Vu, Lihua Lei, Zhenyu Zhao, Xiaoman Luo, Sui Huang</p><p>Routing is important in LLM-as-a-judge research because it combines models with different comparative strengths in a cost-effective manner. In practice, performance of such routers is often measured using interpretable classification metrics such as precision, recall, and F1 score; however, existing methods typically optimize objectives in the form of average proxy quality that need not align with these deployment metrics. In this paper, we develop ReCal-Route, a budget-aware framework that dire</p>]]></description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.49041v1</guid>
+    </item>
     <item>
       <title>Read Where the Model Reads: Causal Anatomy of ViT Classification and Its Instruments</title>
       <link>https://arxiv.org/abs/2612.46727v1</link>
@@ -28,6 +42,13 @@
       <description><![CDATA[<p><strong>Authors:</strong> Junhyeok Kim, Minseo Kim, Seil Kang, Youngmin Kim, Seong Jae Hwang</p><p>While attention weights in Vision Transformers (ViTs) have become a central signal for tasks such as object localization, segmentation, and attribution, they still remain noisy and difficult to interpret. To address this, we analyze attention at the level of individual query-key pairs rather than aggregated attention weights. By defining the concatenation of query and key vectors as a QK feature, we first show that QK features exhibit structured patterns rather than forming a single homogeneous </p><p><strong>Tags:</strong> features, vision</p>]]></description>
       <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
       <guid>https://arxiv.org/abs/2612.46668v1</guid>
+    </item>
+    <item>
+      <title>GC-CLIP: Deriving the Contrastive Score from a Learned Gaussian Coupling for Medical Vision-Language Models</title>
+      <link>https://arxiv.org/abs/2612.47241v1</link>
+      <description><![CDATA[<p><strong>Authors:</strong> Md Rakibul Haque, KM Arefeen Sultan, Tushar Kataria, Shireen Elhabian</p><p>Medical images and their reports share clinical information, but each also contains information absent from the other. This shared information is central to image--report matching and identifying which visual features language can describe. Cosine similarity, commonly used for both tasks, leaves cross-modal dependence implicit, providing no explicit measure of dimension-wise sharing or feature predictability from text. This limitation is particularly relevant to sparse autoencoders (SAEs), where</p><p><strong>Tags:</strong> SAE, features, vision</p>]]></description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.47241v1</guid>
     </item>
     <item>
       <title>Do RWKV Models Pivot Through English? A Calibrated and Causal Study</title>
@@ -196,27 +217,6 @@
       <description><![CDATA[<p><strong>Authors:</strong> Aditya N. Singh</p><p>Sparse autoencoder (SAE) features are used in practice through their descriptions. While features fire at a prevalence of $10^{-4}$, LLM descriptions are evaluated on balanced accuracy. Rescored at natural prevalence, descriptions collapse to 0.01-0.05 $F_1$ and describe concepts that are 40-200$\times$ more prevalent than the feature. In this work, we show that annotating a feature is equivalent to learning a Boolean function over the one-hot encoding of a token and its context. We annotate eve</p><p><strong>Tags:</strong> SAE, features</p>]]></description>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
       <guid>https://arxiv.org/abs/2612.29416v1</guid>
-    </item>
-    <item>
-      <title>Where Does the Alignment Lie? What Language Models and Reading Brains Actually Share</title>
-      <link>https://arxiv.org/abs/2612.28320v1</link>
-      <description><![CDATA[<p><strong>Authors:</strong> Maria K. Tzevelekou, Alexandros Barmperis, George K. Matsopoulos</p><p>Language models can predict neural activity recorded during reading, and this is frequently interpreted as evidence that models and human brains process language in similar ways. However, prediction alone does not explain what is being shared. We therefore ask which model features are responsible for this predictive alignment, testing the question at the word level where semantic effects can be distinguished from sentence-level topic. We evaluate Pythia and Gemma-3 against word-level EEG recorde</p><p><strong>Tags:</strong> features, safety</p>]]></description>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://arxiv.org/abs/2612.28320v1</guid>
-    </item>
-    <item>
-      <title>Interpretable backdoor detection using sparse concept representations</title>
-      <link>https://arxiv.org/abs/2612.28526v1</link>
-      <description><![CDATA[<p><strong>Authors:</strong> Eirik Reiestad, Jacob Lysnæs-Larsen, Inga Strümke</p><p>Inference-time backdoor detection methods aim to identify model inputs that contain a hidden trigger. However, few explain why an input is flagged as poisoned. Without such explanations, the detector&#x27;s decisions are difficult to audit, contest, and learn from. To address this, we propose VARDE (Verdict Attribution via Representation DEcomposition), a backdoor detection method that uses human-interpretable concepts. VARDE transforms the activations into such concepts using a sparse autoencoder at</p><p><strong>Tags:</strong> SAE</p>]]></description>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://arxiv.org/abs/2612.28526v1</guid>
-    </item>
-    <item>
-      <title>Specific or Generic? Localising Order Effects in LLM Judgements Across Two Cognitive Paradigms</title>
-      <link>https://arxiv.org/abs/2612.29082v1</link>
-      <description><![CDATA[<p><strong>Authors:</strong> Sagar Uprety, Amit Kumar Jaiswal, Prayag Tiwari, Haiming Liu, Dawei Song</p><p>Large Language Models are reported to reproduce human cognitive biases, but far less is known about how. We study this question through order effects: cases where a judgement changes when the same information is presented in a different order. A model whose behaviour matches a human order effect may be computing something like the human mechanism, or may simply be exhibiting a generic order effect unrelated to it. We examine two independent paradigms: Tversky and Gati&#x27;s similarity judgements, wh</p>]]></description>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://arxiv.org/abs/2612.29082v1</guid>
     </item>
   </channel>
 </rss>
