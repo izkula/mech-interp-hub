@@ -5,9 +5,23 @@
     <link>https://izkula.github.io/cc</link>
     <description>Latest research in mechanistic interpretability - understanding how neural networks work internally</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://izkula.github.io/cc/feed.xml" rel="self" type="application/rss+xml"/>
 
+    <item>
+      <title>SLIDE: Semantic Layout Information Decodability and Evolution in Vision-Language Models for Document Understanding</title>
+      <link>https://arxiv.org/abs/2612.51009v1</link>
+      <description><![CDATA[<p><strong>Authors:</strong> Rayane Bencharef, Mohamed Cheriet</p><p>Despite the growing capabilities of Vision-Language Models (VLMs) in document understanding, how they internally represent document layout remains poorly understood. We investigate the layer-wise decodability of geometric and logical layout information across all core modules of three VLMs using dense, question-independent linear probing at the individual patch level on DocLayNet and PubLayNet. Our results reveal distinct representational dynamics: geometric components become decodable from earl</p><p><strong>Tags:</strong> probing, vision</p>]]></description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.51009v1</guid>
+    </item>
+    <item>
+      <title>Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning</title>
+      <link>https://arxiv.org/abs/2612.51117v1</link>
+      <description><![CDATA[<p><strong>Authors:</strong> Zixiang Xu, Yuyang Peng, Chenxiao Yu, Jiate Li, Yue Zhao</p><p>State tracking asks a model to answer questions about the state that a sequence of updates produces. A multimodal large language model can answer such a question correctly under two orders of the same updates even when the relative likelihood of the correct answer differs between them, which accuracy does not reveal. We introduce final-state sufficiency as a requirement on state tracking: once the final state is reached, the answer distribution depends on that state alone. We also introduce a co</p><p><strong>Tags:</strong> vision, reasoning</p>]]></description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.51117v1</guid>
+    </item>
     <item>
       <title>PrivSpec: Interpretable Privacy Auditing of Text Obfuscation via Sparse Autoencoders</title>
       <link>https://arxiv.org/abs/2612.48374v1</link>
@@ -21,6 +35,13 @@
       <description><![CDATA[<p><strong>Authors:</strong> Viet Vu, Lihua Lei, Zhenyu Zhao, Xiaoman Luo, Sui Huang</p><p>Routing is important in LLM-as-a-judge research because it combines models with different comparative strengths in a cost-effective manner. In practice, performance of such routers is often measured using interpretable classification metrics such as precision, recall, and F1 score; however, existing methods typically optimize objectives in the form of average proxy quality that need not align with these deployment metrics. In this paper, we develop ReCal-Route, a budget-aware framework that dire</p>]]></description>
       <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
       <guid>https://arxiv.org/abs/2612.49041v1</guid>
+    </item>
+    <item>
+      <title>CIMA: Toolkit for Circuit Investigation and Model Analysis</title>
+      <link>https://arxiv.org/abs/2612.49266v1</link>
+      <description><![CDATA[<p><strong>Authors:</strong> Nura Aljaafari, André Freitas</p><p>Mechanistic investigations of language models require coordination across task construction, circuit discovery, causal validation and representation analysis. Existing tools typically address these stages independently, making systematic comparison and reproducibility difficult. We introduce CIMA, an open-source toolkit that integrates these stages into one experimental workflow. Users can generate or import contrastive prompts, filter them for a model, discover candidate circuits with eight met</p><p><strong>Tags:</strong> circuits</p>]]></description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.49266v1</guid>
     </item>
     <item>
       <title>Read Where the Model Reads: Causal Anatomy of ViT Classification and Its Instruments</title>
@@ -196,27 +217,6 @@
       <description><![CDATA[<p><strong>Authors:</strong> Yuejia Li, Chenhao Yang, Xiyuan Yang</p><p>Fine-tuning is widely used to adapt large language models to specific domains and downstream tasks. Yet even fine-tuning on seemingly benign data can induce unexpected behaviors in settings unrelated to the training task. Existing mechanistic approaches typically characterize these behavioral shifts using coarse layer-wise residual vectors or rely on costly sparse autoencoders trained separately for each checkpoint. An open question is whether these unintended side effects can be localized, cont</p><p><strong>Tags:</strong> SAE</p>]]></description>
       <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
       <guid>https://arxiv.org/abs/2612.31979v1</guid>
-    </item>
-    <item>
-      <title>A Neuron Is Not a Feature, and a Feature Has No Edge: Building Elements in One Block of FLUX.2</title>
-      <link>https://arxiv.org/abs/2612.31026v1</link>
-      <description><![CDATA[<p><strong>Authors:</strong> Daniel Koehler</p><p>Whether the hidden neurons of a large network can be read one by one is disputed: one account, superposition, holds that features are directions shared among polysemantic neurons, another that most neurons have one job. We put both to the native MLP neurons of an image generator, FLUX.2 [dev], in one early block, with a building element that can be marked in the image from outside the model: the chimney. Read from its strongest images, a neuron looks like a chimney neuron; counted from 503 marke</p><p><strong>Tags:</strong> superposition, features, vision</p>]]></description>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://arxiv.org/abs/2612.31026v1</guid>
-    </item>
-    <item>
-      <title>EditForensics: Detection and Extraction of Edits in LLMs</title>
-      <link>https://arxiv.org/abs/2612.30760v1</link>
-      <description><![CDATA[<p><strong>Authors:</strong> Tommaso Paladini, Marc Damie, Federico Mazzone, Andrea Continella, Thijs van Ede</p><p>As Large Language Models (LLMs) are increasingly trusted by users and companies, and employed in automated pipelines, undisclosed modifications to their parameters can have serious consequences. In particular, recent model editing techniques enable low-cost, targeted modifications to an LLM&#x27;s behavior, making them an attractive mechanism for injecting misinformation or triggering targeted outputs upon specific queries. Existing countermeasures rely on prior knowledge about the editing process th</p><p><strong>Tags:</strong> editing</p>]]></description>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://arxiv.org/abs/2612.30760v1</guid>
-    </item>
-    <item>
-      <title>Executable annotations of SAE features</title>
-      <link>https://arxiv.org/abs/2612.29416v1</link>
-      <description><![CDATA[<p><strong>Authors:</strong> Aditya N. Singh</p><p>Sparse autoencoder (SAE) features are used in practice through their descriptions. While features fire at a prevalence of $10^{-4}$, LLM descriptions are evaluated on balanced accuracy. Rescored at natural prevalence, descriptions collapse to 0.01-0.05 $F_1$ and describe concepts that are 40-200$\times$ more prevalent than the feature. In this work, we show that annotating a feature is equivalent to learning a Boolean function over the one-hot encoding of a token and its context. We annotate eve</p><p><strong>Tags:</strong> SAE, features</p>]]></description>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://arxiv.org/abs/2612.29416v1</guid>
     </item>
   </channel>
 </rss>
