@@ -1,6 +1,34 @@
 {
-  "lastUpdated": "2026-12-31",
+  "lastUpdated": "2027-01-01",
   "papers": [
+    {
+      "id": "arxiv-2612-51009v1",
+      "title": "SLIDE: Semantic Layout Information Decodability and Evolution in Vision-Language Models for Document Understanding",
+      "authors": "Rayane Bencharef, Mohamed Cheriet",
+      "date": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.51009v1",
+      "abstract": "Despite the growing capabilities of Vision-Language Models (VLMs) in document understanding, how they internally represent document layout remains poorly understood. We investigate the layer-wise decodability of geometric and logical layout information across all core modules of three VLMs using dense, question-independent linear probing at the individual patch level on DocLayNet and PubLayNet. Our results reveal distinct representational dynamics: geometric components become decodable from earl",
+      "tags": [
+        "probing",
+        "vision"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2612-51117v1",
+      "title": "Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning",
+      "authors": "Zixiang Xu, Yuyang Peng, Chenxiao Yu, Jiate Li, Yue Zhao",
+      "date": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.51117v1",
+      "abstract": "State tracking asks a model to answer questions about the state that a sequence of updates produces. A multimodal large language model can answer such a question correctly under two orders of the same updates even when the relative likelihood of the correct answer differs between them, which accuracy does not reveal. We introduce final-state sufficiency as a requirement on state tracking: once the final state is reached, the answer distribution depends on that state alone. We also introduce a co",
+      "tags": [
+        "vision",
+        "reasoning"
+      ],
+      "source": "arXiv",
+      "featured": false
+    },
     {
       "id": "arxiv-2612-48374v1",
       "title": "PrivSpec: Interpretable Privacy Auditing of Text Obfuscation via Sparse Autoencoders",
@@ -24,6 +52,19 @@
       "url": "https://arxiv.org/abs/2612.49041v1",
       "abstract": "Routing is important in LLM-as-a-judge research because it combines models with different comparative strengths in a cost-effective manner. In practice, performance of such routers is often measured using interpretable classification metrics such as precision, recall, and F1 score; however, existing methods typically optimize objectives in the form of average proxy quality that need not align with these deployment metrics. In this paper, we develop ReCal-Route, a budget-aware framework that dire",
       "tags": [],
+      "source": "arXiv",
+      "featured": false
+    },
+    {
+      "id": "arxiv-2612-49266v1",
+      "title": "CIMA: Toolkit for Circuit Investigation and Model Analysis",
+      "authors": "Nura Aljaafari, Andr\u00e9 Freitas",
+      "date": "2026-12-30",
+      "url": "https://arxiv.org/abs/2612.49266v1",
+      "abstract": "Mechanistic investigations of language models require coordination across task construction, circuit discovery, causal validation and representation analysis. Existing tools typically address these stages independently, making systematic comparison and reproducibility difficult. We introduce CIMA, an open-source toolkit that integrates these stages into one experimental workflow. Users can generate or import contrastive prompts, filter them for a model, discover candidate circuits with eight met",
+      "tags": [
+        "circuits"
+      ],
       "source": "arXiv",
       "featured": false
     },
